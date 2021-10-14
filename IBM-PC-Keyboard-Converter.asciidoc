@@ -369,11 +369,13 @@ Keyboards with this feature may have incompatibility with some of converters and
 === Copam K-430
 https://deskthority.net/wiki/Copam_K-430
 
-This realizes protocol auto-switching by sending `AA` with parity error on AT protocol first. If host/converter doesn't detect and recover the error with `FE`(Resend) command, the keyboard switches to XT protocol immediately and no longer receive AT command.
-
-As of now TMK converter communicates with the keyboard on XT protocol.
+This realizes protocol auto-switching by sending `AA` with parity error on AT protocol first. If host/converter doesn't detect and recover the error with Resend command(`FE`), the keyboard switches to XT protocol immediately and no longer receive AT command.
 
 This keyboard can work with some of PS/2 converters in the market at least.
+
+Sending Reset command(`FF`) doesn't work just after the parity error, the keyboard ingores it and switches to XT protocol. As of now TMK converter communicates with the keyboard on XT protocol.
+
+https://geekhack.org/index.php?topic=111510.msg3088086#msg3088086
 
 .Debug log
 [%collapsible]
