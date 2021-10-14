@@ -22,14 +22,13 @@ https://github.com/felis/USB_Host_Shield_2.0/blob/master/hidescriptorparser.cpp#
 
 
 # How to get Report Descriptor
-See this also.
-https://github.com/tmk/tmk_keyboard/wiki/USB:-Descriptor#how-to-get-descriptor
-
-
 ## USB Descriptor Dumper
-If you have TMK USB-USB converter try this first.
+If you have TMK USB-USB converter you can use this to dump Report descriptor.
+See https://github.com/tmk/tmk_keyboard/wiki/USB:-Descriptor#usb-descriptor-dumper
 
-https://github.com/tmk/tmk_keyboard/wiki/USB:-Descriptor#usb-descriptor-dumper
+## lshid
+- https://pypi.org/project/lshid/
+- https://github.com/FFY00/lshid
 
 ## report_desc_parse.sh
 You can use this script on Linux and it requires `hidrd-convert` and `od` command.
