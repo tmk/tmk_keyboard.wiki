@@ -544,6 +544,8 @@ https://web.archive.org/web/20090206085854/http://download.microsoft.com/downloa
 http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
 
 ### Zenith Z-150 XT(black label):
+Came with IBM PC/XT compatible; Z-138, Z-140, Z-158, Z-160, Easy PC?
+- https://www.1000bit.it/database2.asp?id=35
 - discussion: https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html
 - namato's Z-150 converter repo: https://github.com/namato/tmk_z150 ([my thought](https://github.com/tmk/tmk_keyboard/pull/437))
 
