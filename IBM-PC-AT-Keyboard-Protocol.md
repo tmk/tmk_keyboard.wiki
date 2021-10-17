@@ -974,6 +974,10 @@ It works somewhat with some converter or PS/2 port on PC while not at all with o
 
 See [wafeform](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#zenith-z-150-beige) above. It is obviously violation of IBM AT protocol.
 
+It seems that the keybaord came with Zengith Z-240 AT compatible computer.
+- https://www.1000bit.it/js/web/viewer.html?file=%2Fad%2Fbro%2Fzenith%2Fzenithpc-z248col%2Epdf
+
+
 ### TMK IBMPC Converter
 The converter can read scan code from the keyboard without stop bit check but it fails to send commands when lock indicator is updated.
 
