@@ -7,6 +7,14 @@ This converts Apple ADB keyboard/mouse protocol to USB, you can use it to plug o
 - Prebuilt TMK ADB-USB converter: https://geekhack.org/index.php?topic=72052.0
 
 
+# Microspeed MacTrac
+Trackball with 3 buttons
+- https://web.archive.org/web/20020124235248/http://www.microspeed.com/pages/support/supdown.html
+- https://mail-index.netbsd.org/port-mac68k/1996/04/30/0004.html
+- https://github.com/NetBSD/src/blob/64b8a48e1288eb3902ed73113d157af50b2ec596/sys/arch/macppc/dev/ams.c#L226-L260
+- https://elixir.bootlin.com/linux/v4.4/source/drivers/macintosh/adbhid.c#L1212
+- https://geekhack.org/index.php?topic=14290.msg3085381#msg3085381
+
 # Griffin iMate
 My iMate indicates device version "3.70" in Device descriptor and its PCB has revision mark "2010 Rev 6 (iMate)".
 
