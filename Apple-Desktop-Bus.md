@@ -8,7 +8,13 @@ This converts Apple ADB keyboard/mouse protocol to USB, you can use it to plug o
 
 
 # Microspeed MacTrac
-Trackball with 3 buttons
+Trackball with 3 buttons, which sends data like below after proper setup apparently.
+```
+Byte 0: b00 y06 y05 y04 y03 y02 y01 y00 
+Byte 1: b01 x06 x05 x04 x03 x02 x01 x00
+Byte 2:  1   1   1   1   1  b02 b01 b00
+Byte 3:  1   1   1   1   1  b02 b01 b00
+```
 - https://web.archive.org/web/20020124235248/http://www.microspeed.com/pages/support/supdown.html
 - https://mail-index.netbsd.org/port-mac68k/1996/04/30/0004.html
 - https://github.com/NetBSD/src/blob/64b8a48e1288eb3902ed73113d157af50b2ec596/sys/arch/macppc/dev/ams.c#L226-L260
