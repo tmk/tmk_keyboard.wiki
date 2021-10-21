@@ -21,7 +21,7 @@ Byte 3:  1   1   1   1   1  b02 b01 b00
 - https://elixir.bootlin.com/linux/v4.4/source/drivers/macintosh/adbhid.c#L1212
 - https://geekhack.org/index.php?topic=14290.msg3085381#msg3085381
 
-MacTrac 2.0 with old firmware doesn't seem to support Microspeed specific 3-button protocol above. MacTrac Deluxe and later version of MacTrac 2.0 should support the protocol.
+MacTrac 2.0 with old firmware doesn't seem to support Microspeed specific 3-button protocol above. MacTrac Deluxe and later version(after Dec 1995) of MacTrac 2.0 should support the protocol.
 - https://web.archive.org/web/19970329135742/http://www.microspeed.com/doc8.htm
 
 # Griffin iMate
