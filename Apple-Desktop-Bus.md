@@ -21,6 +21,9 @@ Byte 3:  1   1   1   1   1  b02 b01 b00
 - https://elixir.bootlin.com/linux/v4.4/source/drivers/macintosh/adbhid.c#L1212
 - https://geekhack.org/index.php?topic=14290.msg3085381#msg3085381
 
+MacTrac 2.0 with old firmware doesn't seem to support Microspeed specific 3-button protocol above. MacTrac Deluxe and later version of MacTrac 2.0 should support the protocol.
+- https://web.archive.org/web/19970329135742/http://www.microspeed.com/doc8.htm
+
 # Griffin iMate
 My iMate indicates device version "3.70" in Device descriptor and its PCB has revision mark "2010 Rev 6 (iMate)".
 
