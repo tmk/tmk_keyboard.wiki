@@ -977,6 +977,11 @@ See [wafeform](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Proto
 It seems that the keybaord came with Zenith Z-240 AT compatible computer.
 - https://www.1000bit.it/js/web/viewer.html?file=%2Fad%2Fbro%2Fzenith%2Fzenithpc-z248col%2Epdf
 
+### Send command
+Z-150 AT has start bit error(ERR:11) sometimes and requires some retries. Root cause of the error is unclear.
+
+https://github.com/tmk/tmk_keyboard/commit/67d37ef7b312ccd40e8e82c0cb1444b36b3fbcd9
+
 
 ### TMK IBMPC Converter
 The converter can read scan code from the keyboard without stop bit check but it fails to send commands when lock indicator is updated.
