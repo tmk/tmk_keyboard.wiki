@@ -1,6 +1,13 @@
-# Discussion Threads
+# Soarer's Converter
+## Discussion threads
+**'XT/AT/PS2/Terminal to USB Converter with NKRO'**
 - https://geekhack.org/index.php?topic=17458.0
 - https://deskthority.net/viewtopic.php?t=2510
+
+## 64-bit Tools for MacOS
+The original tools for Mac are Intel 32-bit executable binary files and recent versions of MacOS(>=10.15) doens't support Intel 32-bit anymore. You will have to compile binary files from srouce codes with Xcode yourself or you can find them here.
+
+- https://deskthority.net/viewtopic.php?f=7&t=25309
 
 # Wiring
 ```
