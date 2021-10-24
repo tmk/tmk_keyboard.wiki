@@ -900,7 +900,7 @@ https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850761559
 ```
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#ss10.3
 
-Translation table at 0x0300 of keyboard controller 8042 ROM on IBM 5170(1983).
+Translation table is found at 0x0300 and 0x017F of keyboard controller 8042 ROM on IBM 5170(1983).
 
 http://www.halicery.com/8042/8042_1503033.TXT
 
