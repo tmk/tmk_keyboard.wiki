@@ -519,3 +519,21 @@ https://geekhack.org/index.php?topic=88397.0
 > In fact, I've got an 102-key IBM PS/2 keyboard (Model M, 1391409) from 1991, and it actually worked in my early-BIOS XT too! However, as expected, the LED's doesn't work.
 
 https://www.vcfed.org/forum/forum/genres/pcs-and-clones/17898-ibm-model-m-on-a-ibm-xt-machine
+
+
+= Notes
+== Confusing historical Keys
+=== SysRq
+The key was introduced as a dedicated key on AT(84-key) keyboard and assinged to scan code 0x84.
+The SysRq key dispappeared and remained as sub legend of PrintScreen key on Enhanced(101-key) keyboard later.
+
+TMK converter translates the key into PrintScreen on USB HID.
+
+https://en.wikipedia.org/wiki/System_request
+
+=== KeyPad* / PrtScr
+The key exists on PC/XT(83-key) and AT(84-key) keyboard but not on Enhanced keyboard.
+Main role of the key is Keypad* and recognized as PrintScreen funtion by computer of those days when modified with Shift.
+This key should be recognized just as Keypad* on modern computer, and it doesn't act as PrintScreen anyway.
+
+TMK converter translates the key into Keypad* on USB HID.
