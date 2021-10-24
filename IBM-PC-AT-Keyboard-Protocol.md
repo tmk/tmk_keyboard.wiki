@@ -258,7 +258,7 @@ Note that **stop bit is low and this is clearly violation of IBM AT protocol**.
 
 https://geekhack.org/index.php?topic=103648.msg2895701#msg2895701
 
-But keyboard controller 8042 of IBM 5170 doesn't check stop bit state actually.(03C0 03C4) Its invalid stop bit won't matter there.
+But keyboard controller 8042 of IBM 5170 doesn't check stop bit state actually.(03C0 03C4) Its invalid stop bit won't be detected as an error there.
 
 http://www.halicery.com/8042/8042_1503033.TXT  
 
