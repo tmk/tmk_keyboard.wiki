@@ -394,6 +394,12 @@ https://www.seasip.info/VintagePC/ibm_6450225.html
 
 But it doesn't response with ID atfter receiving the command.
 
+## Zenith Z-150 AT
+It just ignore the command and reply nothing. The keyboard doesn't even reply with 0xFA.
+
+https://deskthority.net/viewtopic.php?p=495196#p495196
+
+
 ## AB83
 Most of PS/2 Keyboards has this ID.
 - Cherry G80-3600
