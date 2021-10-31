@@ -684,6 +684,10 @@ Keyboard ID: AB83
 
 https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527
 
+### AX keyboard
+[OADG B-3](https://ia801604.us.archive.org/21/items/OADG1991/%EF%BC%AF%EF%BC%A1%EF%BC%A4%EF%BC%A7%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB%E3%83%AB%E3%83%BB%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%20%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2%E7%B7%A8%201991%E5%B9%B4.pdf)
+
+
 
 ## Scan Code Set 3
 The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
