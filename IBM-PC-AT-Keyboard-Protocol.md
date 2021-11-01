@@ -685,6 +685,14 @@ Keyboard ID: AB83
 https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527
 
 ### AX keyboard
+|AX     |Scan Code|TMK    |                                                                                                                                                                                                                 
+|-      |-        |-      |                                                                                                                                                                                                                 
+|AX     |27       |End    |                                                                                                                                                                                                                 
+|無変換 |17       |RCtrl* |                                                                                                                                                                                                                 
+|変換   |1F       |RGUI   |                                                                                                                                                                                                                 
+|漢字   |E0 11    |RAlt   |                                                                                                                                                                                                                 
+|カナ   |E0 14    |RCtrl* |
+
 [OADG B-3](https://ia801604.us.archive.org/21/items/OADG1991/%EF%BC%AF%EF%BC%A1%EF%BC%A4%EF%BC%A7%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB%E3%83%AB%E3%83%BB%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%20%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2%E7%B7%A8%201991%E5%B9%B4.pdf)
 
 
