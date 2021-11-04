@@ -456,7 +456,7 @@ http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
 ### Televideo 990/995
-The keyboard uses AT interface and has three layout variants: {AT|ASCII|DEC} style
+The keyboard uses AT interface with PS/2 connector and has three layout variants: {AT|ASCII|DEC} style
 - https://github.com/tmk/tmk_keyboard/pull/711
 - http://www.bitsavers.org/pdf/televideo/990/
 - DEC style https://i.imgur.com/H0fMvRu.png https://i.redd.it/7kba8rjnuoo21.jpg
