@@ -460,6 +460,7 @@ The keyboard uses AT interface with PS/2 connector and has three layout variants
 - https://github.com/tmk/tmk_keyboard/pull/711
 - http://www.bitsavers.org/pdf/televideo/990/
 - DEC style https://i.imgur.com/H0fMvRu.png https://i.redd.it/7kba8rjnuoo21.jpg
+- ASCII style using AT signal with Code Set 1: https://deskthority.net/viewtopic.php?p=427957#p427957
 
 ## AB92
 ### IBM 5576-001
