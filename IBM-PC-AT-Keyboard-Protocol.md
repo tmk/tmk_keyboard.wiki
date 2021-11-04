@@ -407,7 +407,7 @@ Most of PS/2 Keyboards has this ID.
 - Topre Realforce 101 ML0100
 - IBM 5576-A01
 - IBM 101 US English
-- OADG 104/109
+- OADG 104/109 AX Keyboard
 
 ## AB84
 Many short keyboards, like IBM ThinkPads, and Spacesaver keyboards(Tenkeyless)
