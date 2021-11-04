@@ -455,6 +455,12 @@ http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 ### IBM 5576-003
 http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
+### Televideo 990/995
+The keyboard has three variants: {AT|ASCII|DEC} style
+- https://github.com/tmk/tmk_keyboard/pull/711
+- http://www.bitsavers.org/pdf/televideo/990/
+- DEC style https://i.imgur.com/H0fMvRu.png
+
 ## AB92
 ### IBM 5576-001
 ~~Code Set 2 is only supported.~~ Code Set 2 by default and Code Set 3 and 82h also are supported at least.
