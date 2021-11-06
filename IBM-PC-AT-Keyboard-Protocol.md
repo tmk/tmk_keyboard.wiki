@@ -455,12 +455,15 @@ http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 ### IBM 5576-003
 http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
-### Televideo 990/995
-The keyboard uses AT interface with PS/2 connector and has three layout variants: {AT|ASCII|DEC} style
+### Televideo 990/995 DEC Style
+The keyboard has PS/2 connector and it supports 1, 2 and 3 code set.
+
 - https://github.com/tmk/tmk_keyboard/pull/711
 - http://www.bitsavers.org/pdf/televideo/990/
-- DEC style https://i.imgur.com/H0fMvRu.png https://i.redd.it/7kba8rjnuoo21.jpg
-- ASCII style using AT signal with Code Set 1: https://deskthority.net/viewtopic.php?p=427957#p427957
+- Pics: https://i.imgur.com/H0fMvRu.png https://i.redd.it/7kba8rjnuoo21.jpg
+
+Keyboard ID of other styles(AT and ASCII) is unknwon.
+ASCII style seems to use AT signal with Code Set 1: https://deskthority.net/viewtopic.php?p=427957#p427957
 
 ## AB92
 ### IBM 5576-001
@@ -782,6 +785,48 @@ https://geekhack.org/index.php?topic=103648.msg2894921#msg2894921
 
 https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 
+### Televideo 990/995 DEC Style in Code Set 3
+```
+  ,-------------------.  ,-------------------.  ,---------------.   ,-----------. ,---------------.
+  | 07| 0F| 17| 1F| 27|  | 2F| 37| 3F| 47| 4F|  | 56| 5E| 85| 86|   | 87| 88    | | 89| 8A| 8B| 8C|
+  `-------------------'  `-------------------'  `---------------'   `-----------' `---------------'
+,-----------------------------------------------------------------. ,-----------. ,---------------.
+| 08| 0E| 16| 1E| 26| 25| 2E| 36| 3D| 3E| 46| 45| 4E| 55| 66  | 57| | 6E| 67| 64| | 8D| 8E| 8F| 90|
+|-----------------------------------------------------------------| |-----------| |---------------|
+    | 0D  | 15| 1D| 24| 2D| 2C| 35| 3C| 43| 44| 4D| 54| 5B|  5A?|   | 65| 6D| 6F| | 6C| 75| 7D| 84|
+ |----------------------------------------------------------    |   `-----------' |---------------|
+ | 11|  14 | 1C| 1B| 23| 2B| 34| 33| 3B| 42| 4B| 4C| 52| 5C|    |       | 63|     | 6B| 73| 74| 7C|
+ |--------------------------------------------------------------|_  ,-----------. |---------------|
+ |  12  | 13| 1A| 22| 21| 2A| 32| 31| 3A| 41| 49| 4A|    59  | 77 | | 61| 60| 6A| | 69| 72| 7A| 79|
+ `----------------------------------------------------------------' `-----------' |-----------|   |
+      | 91 | 19 |      29                   | 39 | 92 |                           |     70| 71|   |
+      `-----------------------------------------------'                           `---------------'
+```
+- https://github.com/tmk/tmk_keyboard/pull/711#issuecomment-961490027
+- http://www.bitsavers.org/pdf/televideo/990/
+
+<details><summary>Open</summary>
+
+```
+  ,-------------------.  ,-------------------.  ,---------------.   ,-----------. ,---------------.
+  |F1 |F2 |F3 |F4 |F5 |  |F6 |F7 |F8 |F9 |F10|  |F11|F12|F13|F14|   |Hlp|Do     | |F17|F18|F19|F20|
+  `-------------------'  `-------------------'  `---------------'   `-----------' `---------------'
+,-----------------------------------------------------------------. ,-----------. ,---------------.
+|Esc|  `|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|Del  |Bsp| |   |   |   | |NmL|  /|  *|  -|
+|-----------------------------------------------------------------| |-----------| |---------------|
+    |Tab  |  Q|  W|  E|  R|  T|  Y|  U|  I|  O|  P|  [|  ]| Entr|   |   |   |   | |  7|  8|  9|  +|
+ |----------------------------------------------------------    |   `-----------' |---------------|
+ |Ctl|CapsL|  A|  S|  D|  F|  G|  H|  J|  K|  L|  ;|  '| \ |    |       | Up|     |  4|  5|  6|KP,|
+ |--------------------------------------------------------------|_  ,-----------. |---------------|
+ | Shft |  <|  Z|  X|  C|  V|  B|  N|  M|  ,|  .|  /|  Shift |LF  | |Lef|Dow|Rig| |  1|  2|  3|Ent|
+ `----------------------------------------------------------------' `-----------' |-----------|   |
+      |    | alt|      Space                | alt|    |                           |      0|  .|   |
+      `-----------------------------------------------'                           `---------------'
+```
+
+![](https://i.imgur.com/H0fMvRu.png)
+
+</details>
 
 ## IBM 5576 Scan Codes Set
 The 5576 keyboard series supports special code sets. 
