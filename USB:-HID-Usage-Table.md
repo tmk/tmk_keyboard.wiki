@@ -138,11 +138,11 @@ https://www.usb.org/sites/default/files/hut1_22.pdf
 |84             |Keyboard Locking Scroll Lock[12](#note-12)|Sel        |        |      |       | ✓     |            |
 |85             |Keypad Comma[13](#note-13)         |Sel        | 107    |      |       |       |            |
 |86             |Keypad Equal Sign[14](#note-14)    |Sel        |        |      |       | ✓     |            |
-|87             |Keyboard International1[15](#note-15),[16](#note-16)|Sel        | 56     |      |       |       |            |
-|88             |Keyboard International2[17](#note-17)|Sel        | 72     |      |       |       |            |
-|89             |Keyboard International3[18](#note-18)|Sel        | 14     |      |       |       |            |
-|8A             |Keyboard International4[19](#note-19)|Sel        | 71     |      |       |       |            |
-|8B             |Keyboard International5[20](#note-20)|Sel        | 70     |      |       |       |            |
+|87             |Keyboard International1[15](#note-15),[16](#note-16)|Sel        | 56     |      |       |       |ろ          |
+|88             |Keyboard International2[17](#note-17)|Sel        | 72     |      |       |       |かたかな        |
+|89             |Keyboard International3[18](#note-18)|Sel        | 14     |      |       |       |￥         |
+|8A             |Keyboard International4[19](#note-19)|Sel        | 71     |      |       |       |変換       |
+|8B             |Keyboard International5[20](#note-20)|Sel        | 70     |      |       |       |無変換      |
 |8C             |Keyboard International6[21](#note-21)|Sel        |        |      |       |       |            |
 |8D             |Keyboard International7[22](#note-22)|Sel        |        |      |       |       |            |
 |8E             |Keyboard International8[23](#note-23)|Sel        |        |      |       |       |            |
