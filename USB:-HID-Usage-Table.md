@@ -1,6 +1,6 @@
-# Keyboard Keypad Page (0x07)
 https://www.usb.org/sites/default/files/hut1_22.pdf
 
+# Keyboard Keypad Page (0x07)
 |Usage_ID       |Usage_Name                         |Usage_Type |AT-101  |PC-AT |Mac    |Unix   |Boot        |
 |-              |-                                  |-          |-       |-     |-      |-      |-           |
 |00-00          |Reserved                           |           |        |      |       |       |            |
