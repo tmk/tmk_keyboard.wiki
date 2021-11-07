@@ -1,3 +1,5 @@
+https://www.usb.org/sites/default/files/hut1_22.pdf
+
 |Usage_ID       |Usage_Name                         |Usage_Type |AT-101  |PC-AT |Mac    |Unix   |Boot        |
 |-              |-                                  |-          |-       |-     |-      |-      |-           |
 |00-00          |Reserved                           |           |        |      |       |       |            |
@@ -224,4 +226,72 @@
 |E8-FFFF        |Reserved                           |           |        |      |       |       |            |
 
 
-https://www.usb.org/sites/default/files/hut1_22.pdf
+## Notes        
+### Note-[1]    
+Reserved for typical keyboard status or keyboard errors. Sent as a member of the keyboard array. Not a physical key.
+### Note-[2]    
+Typically remapped for other languages in the host system.
+### Note-[3]    
+Keyboard Enter and Keypad Enter generate different Usage codes.
+### Note-[4]    
+Backs up the cursor one position, deleting a character as it goes.
+### Note-[5]    
+Typical language mappings: US: \\|Belg: µ \`£French Canadian: <}>Danish: ’* Dutch: <>French: *µ German: # ’Italian: ù §LatinAmerica: } \`] Norwegian: , * Spain: }Ç Swedish: , * Swiss: $ £UK: # ~
+### Note-[6]    
+Implemented as a non-locking key; sent as member of an array.
+### Note-[7]    
+Usage of keys is not modified by the state of the Control, Alt, Shift or Num Lock keys. That is, a key does not send extra codes to compensate for the state of any Control, Alt, Shift or Num Lock keys.
+### Note-[8]    
+Deletes one character without changing position.    
+### Note-[9]    
+Typical language mappings: Belg: <\\>French Canadian: <°>Danish: <\\>Dutch: ]|[ French: <>German: <|>Italian: <>LatinAmerica: <>Norwegian: <>Spain: <>Swedish: <|>Swiss: <>UK: \\|Brazil: \\|
+### Note-[10]   
+Typically near the Left-Shift key in AT-102 implementations.
+### Note-[11]   
+Windows key for Windows 95, and Compose.
+### Note-[12]   
+Implemented as a locking key; sent as a toggle button. Available for legacy support; however, most systems should use the non-locking version of this key.          
+### Note-[13]   
+Keypad Comma is the appropriate usage for the Brazilian keypad period (.) key. This represents the closest possible match, and system software should do the correct mapping based on the current locale setting.
+### Note-[14]   
+Used on AS/400 keyboards. 
+### Note-[15]   
+See additional footnotes below
+### Note-[16]   
+Keyboard International1 should be identified via footnote as the appropriate usage for the Brazilian forward-slash (/) and question-mark (?) key. This usage should also be renamed to either "Keyboard Non-US / and ?" or to "Keyboard International1" now that it’s become clear that it does not only apply to Kanji keyboards anymore.
+### Note-[17]   
+See additional footnotes below
+### Note-[18]   
+See additional footnotes below
+### Note-[19]   
+See additional footnotes below
+### Note-[20]   
+See additional footnotes below
+### Note-[21]   
+See additional footnotes below
+### Note-[22]   
+Toggle Double-Byte/Single-Byte mode.
+### Note-[23]   
+Undefined, available for other Front End Language Processors.
+### Note-[24]   
+Hangul/English toggle key. This usage is used as an input method editor control key on a Korean language keyboard.
+### Note-[25]   
+Hanja conversion key. This usage is used as an input method editor control key on a Korean language keyboard.
+### Note-[26]   
+Defines the Katakana key for Japanese USB word-processing keyboards.
+### Note-[27]
+Defines the Hiragana key for Japanese USB word-processing keyboards.
+### Note-[28]
+Defines the Zenkaku/Hankaku key for Japanese USB word-processing keyboards.
+### Note-[29]
+Reserved for language-specific functions, such as Front End Processors and Input Method Editors.
+### Note-[30]
+Example, Erase-Eaze™ key.
+### Note-[31]
+The symbol displayed will depend on the current locale settings of the operating system. For example, the US thousands separator would be a comma, and the decimal separator would be a period.
+### Note-[32]
+The symbol displayed will depend on the current locale settings of the operating system. For example the US currency unit would be $ and the sub-unit would be ¢.
+### Note-[33]
+Windowing environment key, examples are Microsoft Left Win key, Mac Left Apple key, Sun Left Meta key
+### Note-[34]
+Windowing environment key, examples are Microsoft®RIGHT WIN key, Macintosh®RIGHT APPLE key, Sun®RIGHT META key.
