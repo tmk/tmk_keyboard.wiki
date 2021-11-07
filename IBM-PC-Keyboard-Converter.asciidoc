@@ -271,7 +271,7 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#scan-codes
 |-------| |-----------------------------------------------------------| `-----------' |-----------|   |
 | 01| 09| | 11  |  | 19  | +85   |  29   | +86   | 39  |        | 58  |     | 60|     |     70| 71|   |
 `-------' `-----'  `-----------------------------------'        `-----'     `---'     `---------------'
-+: different from IBM 122-key Terminal
++: remmaped by converter 13->5D, 5C->51, 76->7E, 7E->76
 ```
 https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#ibm-5576-code-set-3
 
