@@ -4,7 +4,7 @@ https://www.usb.org/sites/default/files/hut1_22.pdf
 |Usage_ID       |Usage_Name                         |Usage_Type |AT-101  |PC-AT |Mac    |Unix   |Boot        |
 |-              |-                                  |-          |-       |-     |-      |-      |-           |
 |00-00          |Reserved                           |           |        |      |       |       |            |
-|01             |Keyboard ErrorRollOver[1](Note-[1])|Sel        | N/A    |✓     | ✓     | ✓     |84/101/104  |
+|01             |Keyboard ErrorRollOver[1](#Note-[1])|Sel        | N/A    |✓     | ✓     | ✓     |84/101/104  |
 |02             |Keyboard POSTFail[1]               |Sel        | N/A    |✓     | ✓     | ✓     |84/101/104  |
 |03             |Keyboard ErrorUndefined1           |Sel        | N/A    |✓     | ✓     | ✓     |84/101/104  |
 |04             |Keyboard a and A[2]                |Sel        | 31     |✓     | ✓     | ✓     |84/101/104  |
