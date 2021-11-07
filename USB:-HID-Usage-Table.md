@@ -328,3 +328,6 @@ The symbol displayed will depend on the current locale settings of the operating
 Windowing environment key, examples are Microsoft Left Win key, Mac Left Apple key, Sun Left Meta key
 ### Note-34
 Windowing environment key, examples are Microsoft®RIGHT WIN key, Macintosh®RIGHT APPLE key, Sun®RIGHT META key.
+
+### Japanese keys
+![](https://i.imgur.com/VB6gJQN.png)
