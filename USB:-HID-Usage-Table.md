@@ -147,8 +147,8 @@ https://www.usb.org/sites/default/files/hut1_22.pdf
 |8D             |Keyboard International7[22](#note-22)|Sel        |        |      |       |       |            |
 |8E             |Keyboard International8[23](#note-23)|Sel        |        |      |       |       |            |
 |8F             |Keyboard International9[23](#note-23)|Sel        |        |      |       |       |            |
-|90             |Keyboard LANG1[24](#note-24)       |Sel        |        |      |       |       |            |
-|91             |Keyboard LANG2[25](#note-25)       |Sel        |        |      |       |       |            |
+|90             |Keyboard LANG1[24](#note-24)       |Sel        |        |      |       |       |Hangul/English |
+|91             |Keyboard LANG2[25](#note-25)       |Sel        |        |      |       |       |Hanja conversion |
 |92             |Keyboard LANG3[26](#note-26)       |Sel        |        |      |       |       |            |
 |93             |Keyboard LANG4[27](#note-27)       |Sel        |        |      |       |       |            |
 |94             |Keyboard LANG5[28](#note-28)       |Sel        |        |      |       |       |            |
