@@ -223,6 +223,7 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#scan-codes
 |^58  |   | 11  |  ^17 |   29  |   ^1F     | *11  |   | *14 | |*6B|*72|*74| | 68| 70| 71|   |                                                     
 `-----'   `---------------------------------------'   `-----' `-----------' `---------------'                                                     
 ^: AX specific
+*: E0-prefixed
 ```
 ====
 
