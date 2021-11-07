@@ -739,7 +739,7 @@ https://www.seasip.info/VintagePC/ibm_1390876.html
 | 11  |   |19  |        29                   |39  |   | 58  | | 61| 60| 6A| | 68| 70| 71| 78|
 `-----'   `---------------------------------------'   `-----' `-----------' `---------------'
 ```
-IBM 1390876 102-key PC Code Set 3:
+IBM 1391406 102-key PC Code Set 3:
 http://www.seasip.info/VintagePC/ibm_1391406.html
 
 IBM 1394204 101-key Terminal Code Set 3:
