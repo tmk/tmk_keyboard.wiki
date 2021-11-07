@@ -726,11 +726,9 @@ https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527
 `-----'   `---------------------------------------'   `-----' `-----------' `---------------'                                                     
 ^: AX specific
 ```
-Current IBMPC converter doesn't support these keys decently. Mapping configuration is needed to be tuned.(as of Nov 2021)
+AX keyboard doesn't comform to standard code set 2 but uses ID:AB83. That makes impossible to discriminate AX from other PS/2 keyboards, in the result converter supports AX specific keys off spot.
 
-AX keyboard doesn't comform to standard code set 2 somewhat but uses ID:AB83. In the result converter can't support AX specific keys completely.
-
-|AX     |Scan Code|TMK    |TMK new|                                                                                                                                                                                                       
+|AX     |Scan Code|TMK old   |TMK new|                                                                                                                                                                                                       
 |-      |-        |-      |-      |                                                                                                                                                                                                         
 |AX     |27       |End*   |App    |                                                                                                                                                                                                                 
 |無変換 |17       |RCtrl*  | LGui |                                                                                                                                                                                                                
