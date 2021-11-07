@@ -725,6 +725,7 @@ https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527
 |^58  |   | 11  | ^17  |   29  |   ^1F     | *11  |   | *14 | |*6B|*72|*74| | 68| 70| 71|   |                                                     
 `-----'   `---------------------------------------'   `-----' `-----------' `---------------'                                                     
 ^: AX specific
+*: E0-prefixed
 ```
 AX keyboard doesn't comform to standard code set 2 but uses ID:AB83. That makes impossible to discriminate AX from other PS/2 keyboards, in the result converter supports AX specific keys off spot.
 
