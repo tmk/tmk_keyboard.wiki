@@ -730,15 +730,15 @@ Current IBMPC converter doesn't support these keys decently. Mapping configurati
 
 AX keyboard doesn't comform to standard code set 2 somewhat but uses ID:AB83. In the result converter can't support AX specific keys completely.
 
-|AX     |Scan Code|TMK    |                                                                                                                                                                                                                 
-|-      |-        |-      |                                                                                                                                                                                                                 
-|AX     |27       |End*   |                                                                                                                                                                                                                 
-|無変換 |17       |RCtrl* |                                                                                                                                                                                                                 
-|変換   |1F       |RGUI   |                                                                                                                                                                                                                 
-|漢字   |E0 11    |RAlt   |                                                                                                                                                                                                                 
-|カナ   |E0 14    |RCtrl* |
-|ロ     |61      |NUBS    |
-|JPY    | 5D     |Backslash  |
+|AX     |Scan Code|TMK    |TMK new|                                                                                                                                                                                                       
+|-      |-        |-      |-      |                                                                                                                                                                                                         
+|AX     |27       |End*   |App    |                                                                                                                                                                                                                 
+|無変換 |17       |RCtrl*  | LGui |                                                                                                                                                                                                                
+|変換   |1F       |RGui   | RGui |                                                                                                                                                                                                                
+|漢字   |E0 11    |RAlt   | RAlt |                                                                                                                                                                                                                
+|カナ   |E0 14    |RCtl   | RCtl |
+|ロ     |61      |NUBS    | NUBS |
+|JPY    | 5D     |Backslash | Backslash |
 
 Keyboard ID: AB83
 
