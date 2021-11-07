@@ -726,8 +726,9 @@ https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527
 `-----'   `---------------------------------------'   `-----' `-----------' `---------------'                                                     
 ^: AX specific
 ```
-Current IBMPC converter doesn't support these keys decently. Mapping configuration is needed to be tuned.
-AX keyboard doesn't comform to standard code set 2 somewhat but uses ID:AB83. In the result converter can't support it completely.
+Current IBMPC converter doesn't support these keys decently. Mapping configuration is needed to be tuned.(as of Nov 2021)
+
+AX keyboard doesn't comform to standard code set 2 somewhat but uses ID:AB83. In the result converter can't support AX specific keys completely.
 
 |AX     |Scan Code|TMK    |                                                                                                                                                                                                                 
 |-      |-        |-      |                                                                                                                                                                                                                 
