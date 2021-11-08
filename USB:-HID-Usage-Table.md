@@ -331,3 +331,16 @@ Windowing environment key, examples are Microsoft®RIGHT WIN key, Macintosh®RIG
 
 ### Japanese keys
 ![](https://i.imgur.com/VB6gJQN.png)
+
+
+# LED Page (0x08)
+|Usage ID    |Usage Name         |Usage Types    |Description|   
+|------------|-------------------|---------------|-----------|
+|00          |Undefined          |               |           |
+|01          |Num Lock           |OOC            |Indicates that Number Lock is enabled.    |
+|02          |Caps Lock          |OOC            |Indicates that Capital Lock is enabled.   |
+|03          |Scroll Lock        |OOC            |Indicates that Scroll Lock is enabled.    |
+|04          |Compose            |OOC            |Indicates that composition mode is enabled.|
+|05          |Kana               |OOC            |Indicates that Kana mode is enabled.      |
+|06          |Power              |OOC            |Indicates that the device is powered.|
+|07          |Shift              |OOC            |Indicates that the Shift function is enabled.| 
