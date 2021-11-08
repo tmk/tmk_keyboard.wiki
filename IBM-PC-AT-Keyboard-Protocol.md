@@ -405,9 +405,10 @@ Most of PS/2 Keyboards has this ID.
 - Cherry G80-3600
 - Cherry G84-4100
 - Topre Realforce 101 ML0100
-- IBM 5576-A01
 - IBM 101 US English
-- OADG 104/109 AX Keyboard
+- IBM 5576-A01
+- OADG 104/109
+- AX Keyboard
 
 ## AB84
 Many short keyboards, like IBM ThinkPads, and Spacesaver keyboards(Tenkeyless)
