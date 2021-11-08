@@ -893,13 +893,30 @@ https://www.win.tue.nl/~aeb/linux/kbd/scancodes-8.html#ss8.3
 
 ### IBM 5576 Keyboard Layout
 
-5576-001: http://zigsow.jp/img.php?a=a&filename=mi_100977_1359272740_1521804289.jpg
+5576-001: 
+<details><summary>Open</summary>
 
-5576-002: https://upload.wikimedia.org/wikipedia/commons/8/83/IBM_5576_002_Keyboard.jpg
+![](http://zigsow.jp/img.php?a=a&filename=mi_100977_1359272740_1521804289.jpg)
+![](https://i.imgur.com/eCXqjzM.jpg)
+</details>
 
-5576-003: https://pbs.twimg.com/media/EOSuNygUUAISROB?format=jpg&name=4096x4096
+5576-002: 
+<details><summary>Open</summary>
 
-5576-A01: http://blog-imgs-75.fc2.com/k/c/g/kcg0319/securedownload_20150302100522d30.jpg
+![](https://upload.wikimedia.org/wikipedia/commons/8/83/IBM_5576_002_Keyboard.jpg)
+</details>
+
+5576-003:
+<details><summary>Open</summary>
+
+![](https://pbs.twimg.com/media/EOSuNygUUAISROB?format=jpg&name=4096x4096)
+</details>
+
+5576-A01:
+<details><summary>Open</summary>
+
+![](http://blog-imgs-75.fc2.com/k/c/g/kcg0319/securedownload_20150302100522d30.jpg)
+</details>
 
 ### IBM 5576 Code Set 82h
 #### 5576-002/003
@@ -924,7 +941,11 @@ IBM 5576-002 Code Set 82h:
 +: Special scan code sequence
 -: 5576 specific
 Speculation from 5576-001 CS82h and Quckey! translation table.
+```
 
+<details><summary>Open</summary>
+
+```
 5576-002 Key:
 ,---.   ,---------------. ,---------------. ,---------------. ,-----------.
 |Esc|   |F1 |F2 |F3 |F4 | |F5 |F6 |F7 |F8 | |F9 |F10|F11|F12| |PrS|ScL|Pau|
@@ -976,6 +997,8 @@ Quckey! Converter sets 82h Code Set and translates some of 5576-002/003 codes to
                                                       
 - http://www.soramimi.jp/quckey2/
 - https://www.soramimi.jp/quckey/index.html
+
+</details>
 
 
 #### 5576-001
