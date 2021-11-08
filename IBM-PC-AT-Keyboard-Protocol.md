@@ -667,11 +667,10 @@ Scan Code Set 2:
 https://gist.github.com/tmk/22b381c13f9a87b2e314d4caf578ac8d
 
 ### Cherry G80-2551 in Code Set 2
-The keyobard stars up with Code Set 2 and can be switched to Code Set 3.
+The keyobard stars up with Code Set 2 and can be switched to Code Set 3. Code Set 2 mapping doesn't seeem to be useful.
 
-https://geekhack.org/index.php?topic=103648.msg2894275#msg2894275
-
-https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
+- https://geekhack.org/index.php?topic=103648.msg2894275#msg2894275
+- https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 
 ### Siemens S26381-K257-L120
 Should be confirmed and fixed.
