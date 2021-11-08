@@ -443,6 +443,8 @@ TMK Converter displays it  as `ISR:AA90` on debug console.
 - AT host is expected to detetect its parity error and response with `FE`(Resend) or `FF`(Reset).
 - XT host is expected to ignore two preceding 0 before start bit and recognize it as `AA`.
 
+The TMK converter can't handle the 'two preceding 0' in XT, it is always interpreted as AT protocol signal.
+
 Keyboards with this feature may have incompatibility with some of converters and hosts.
 
 
@@ -476,7 +478,7 @@ ID:FFFF(XT)
 https://geekhack.org/index.php?topic=111510.msg3086764#msg3086764
 ====
 
-Keyboard ID: None
+.Keyboard ID: None
 It emulates behaviour of AT 84-key by replying `F2` command with `FA` but no ID.
 
 .Debug log
@@ -498,19 +500,15 @@ https://geekhack.org/index.php?topic=111510.msg3088289#msg3088289
 
 
 === BTC-5161
-BTC-5161 seems to require command(Reset or Resend) to start AT mode.
+BTC-5161 requires command(Reset or Resend) to start AT mode.
+The keyboard sends sends the `AA` reapeadly at very high rate until receiving a command from host and this can makes converter buffer full.
 
-The keyboard sends AA with parity error repeatedly at startup to be recognized by both AT and XT host.
-
-- AT host reads the AA with detecting parity error and should send FE resend(or FF reset) command to recover the error.
-- XT host reads the data as AA with ingoring two preceding 0.
-
-It sends the AA reapeadly at very high rate until receiving a command from host and this makes converter buffer full.
-
-The keyboard speaks normal AT protocol after receiving FF command.
+The keyboard speaks normal AT protocol after receiving `FF` command.
 It is not clear about how to turn it into XT protocol, XT reset is needed perhaps.
 
 TMK converter communicates with the keyboard on AT protocol.
+
+Keyboard ID: AB83
 
 .Debug log
 [%collapsible.result]
