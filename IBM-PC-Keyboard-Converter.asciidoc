@@ -476,6 +476,26 @@ ID:FFFF(XT)
 https://geekhack.org/index.php?topic=111510.msg3086764#msg3086764
 ====
 
+Keyboard ID: None
+It emulates behaviour of AT 84-key by replying `F2` command with `FA` but no ID.
+
+.Debug log
+[%collapsible]
+====
+```
+TMK:111e8c/LUFA:d6a7df
+
+USB configured.
+
+Loop start.
+I776
+777 ERR:02 ISR:AA90 P778 wFE rAA r00AA e00 iEA90 E781 I781 A3782 wFF rFA
+3785 PRT:10 ISR:FE90 rAA W4168 wF2 rFA R5171
+ID:0000(AT_AT84) S5171 wED rFA w00 rFA L5178 r84 rF0 r84 r0E rF0 r0E r0E rF0 r0E 
+```
+https://geekhack.org/index.php?topic=111510.msg3088289#msg3088289
+====
+
 
 === BTC-5161
 BTC-5161 seems to require command(Reset or Resend) to start AT mode.
