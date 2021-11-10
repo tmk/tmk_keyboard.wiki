@@ -8,6 +8,7 @@
         - [Zenith Z-150 beige](#zenith-z-150-beige)
 - [Commands from the System](#commands-from-the-system)
 - [Commands to the System](#commands-to-the-system)
+- [Error handling](#error-handling)
 - [Keyboard ID](#keyboard-id)
 - [Scan Codes](#scan-codes)
     - [Scan Code Set 1](#scan-code-set-1)
@@ -65,6 +66,7 @@ p.212 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86
 
 p.4-27 http://bitsavers.trailing-edge.com/pdf/ibm/pc/industrial_computer/6522361_IBM_7531_7532_Industrial_Computer_Technical_Reference_System_Unit_Jul85.pdf
 
+<details><summary>Open</summary>
 
 The keyboard and system communicate over the 'clock' and
 'data' lines. The source of each of these lines is an
@@ -219,7 +221,7 @@ IBM AT(and PS/2) keyboard controller checks data line only, not clock for ACK. (
 027B: 46 7B   JNT1 $027B   ; wiat for Data Hi
 027D: 65      STOP TCNT
 ```
-
+</details>
 
 
 ## Waveform
