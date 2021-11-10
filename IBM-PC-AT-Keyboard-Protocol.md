@@ -1515,22 +1515,18 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-Keyboard-Converter#atxt-auto-swi
 
 
 # Weirdness
-## Zenith Z-150 AT
-https://deskthority.net/wiki/Zenith_Z-150
-
-This keyboard's compatibility to AT protocol seems to be very bad.
-It works somewhat with some converter or PS/2 port on PC while not at all with others. 
-
-See [wafeform](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#zenith-z-150-beige) above. It is obviously violation of IBM AT protocol.
-
+## Incompatibilities of Zenith Z-150 AT
 It seems that the keybaord came with Zenith Z-240 AT compatible computer.
+- https://deskthority.net/wiki/Zenith_Z-150
 - https://www.1000bit.it/js/web/viewer.html?file=%2Fad%2Fbro%2Fzenith%2Fzenithpc-z248col%2Epdf
 
-### Send command
-Z-150 AT has start bit error(ERR:11) sometimes and requires some retries. Root cause of the error is unclear.
+This keyboard is sometimes referred as 'white badge' or 'beige' due to its enclosure and it's compatibility with AT protocol seems to be very bad. It works somewhat with some converter or PS/2 port on PC while not at all with others. 
 
-https://github.com/tmk/tmk_keyboard/commit/67d37ef7b312ccd40e8e82c0cb1444b36b3fbcd9
+See [wafeform](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#zenith-z-150-beige) above. It is obviously violation of IBM AT protocol signal.
 
+TMK IBMPC Converter can support the keyboard including Lock indicators as of 2021-10.
+
+<details><summary>Open</summary>
 
 ### TMK IBMPC Converter
 The converter can read scan code from the keyboard without stop bit check but it fails to send commands when lock indicator is updated.
@@ -1540,6 +1536,10 @@ The converter can read scan code from the keyboard without stop bit check but it
 - https://geekhack.org/index.php?topic=103648.msg2896196#msg2896196
 - IBMPC: Send Command - Zenith Z-150 AT beige: https://github.com/tmk/tmk_keyboard/issues/661
 
+#### Send command
+Z-150 AT has start bit error(ERR:11) sometimes and requires some retries. Root cause of the error is unclear.
+
+https://github.com/tmk/tmk_keyboard/commit/67d37ef7b312ccd40e8e82c0cb1444b36b3fbcd9
 
 
 ### Lock Indicators
@@ -1602,6 +1602,8 @@ It had partial function by mashing the caps lock key many times on an old Dell X
 It didn't work at all on any other computer I tried.
 
 https://geekhack.org/index.php?topic=103648.msg2896728#msg2896728
+</details>
+
 
 ## Break on Unicomp PS/2
 Control + Pause doesn't seems to be handled correctly.
