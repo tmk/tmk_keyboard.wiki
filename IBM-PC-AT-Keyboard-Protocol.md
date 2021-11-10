@@ -1124,11 +1124,289 @@ Translation table is found at 0x0300 and 0x017F of keyboard controller 8042 ROM 
 
 http://www.halicery.com/8042/8042_1503033.TXT
 
-0x7F(SysRq on Zenith Z-150 AT) and 0x84(SysRq, Alt+PrtSc) of CS2 are translated into 0x54(Alt+PrtSc*) of CS1.
+0x7F(SysRq on Zenith Z-150 AT) and 0x84(SysRq on 84-key, Alt+PrtSc) of CS2 are translated into 0x54(Alt+PrtSc*) of CS1.
+0x02(not used) and 0x83(F7) of CS2 are translated into 0x41(F7) of CS1.
 
 https://geekhack.org/index.php?topic=103648.msg2897404#msg2897404
 
-0x02(not used) and 0x83(F7) of CS2 are translated into 0x41(F7) of CS1.
+<details><summary>Open</summary>
+
+```
+CS2      CS2 Key                    CS1     CS1 Key
+-----------------------------------------------------------------------
+00       Pause(TMK)                 ff      ??
+01       F9                         43
+02       F7(TMK)                    41      F7
+03       F5                         3f
+04       F3                         3d
+05       F1                         3b
+06       F2                         3c
+07       F12                        58
+08       F13                        64
+09       F10                        44
+0a       F8                         42
+0b       F6                         40
+0c       F4                         3e
+0d       Tab                        0f
+0e       ` ~                        29
+0f       Keypad =                   59
+10       F14                        65
+11       Left Alt                   38
+12       Left Shift                 2a
+13       Katakana/Hiragana          70      Kana(TMK)
+14       Left Control               1d
+15       q Q                        10
+16       1 !                        02
+17       LGui(TMK)                  5a      LGui(TMK)
+18       F15                        66
+19       RCtrl(TMK)                 71      Insert(TMK)
+1a       z Z                        2c
+1b       s S                        1f
+1c       a A                        1e
+1d       w W                        11
+1e       2 @                        03
+1f       RGui(TMK)                  5b      RGui(TMK)
+20       F16                        67
+21       c C                        2e
+22       x X                        2d
+23       d D                        20
+24       e E                        12
+25       4 $                        05
+26       3 #                        04
+27       (PC9800 Keypad , )         5c
+28       F17                        68
+29       Space                      39
+2a       v V                        2f
+2b       f F                        21
+2c       t T                        14
+2d       r R                        13
+2e       5 %                        06
+2f       Home(TMK)                  5d      Mute(TMK)
+30       F18                        69
+31       n N                        31
+32       b B                        30
+33       h H                        23
+34       g G                        22
+35       y Y                        15
+36       6 ^                        07
+37       Delete(TMK)                5e      VolDown(TMK)
+38       F19                        6a
+39       Insert(TMK)                72      Delete(TMK)
+3a       m M                        32
+3b       j J                        24
+3c       u U                        16
+3d       7 &                        08
+3e       8 *                        09
+3f       Down(TMK)                  5f      VolUp(TMK)
+40       F20                        6b
+41       , <                        33
+42       k K                        25
+43       i I                        17
+44       o O                        18
+45       0 )                        0b
+46       9 (                        0a
+47       Right(TMK)                 60      Up(TMK)
+48       F21                        6c
+49       . >                        34
+4a       / ?                        35
+4b       l L                        26
+4c       ; :                        27
+4d       p P                        19
+4e       - _                        0c
+4f       Up(TMK)                    61      Left(TMK)
+50       F22                        6d
+51       ろ (Ro)                    73
+52       ' "                        28
+53       Left(TMK)                  74      Home(TMK)
+54       [ {                        1a
+55       = +                        0d
+56       PageDown(TMK)              62      Down(TMK)
+57       F23                        6e      F23(TMK)
+58       Caps Lock                  3a
+59       Right Shift                36
+5a       Return                     1c
+5b       ] }                        1b
+5c       End(TMK)                   75      End(TMK)
+5d       \ | (or Europe 1)          2b
+5e       PageUp(TMK)                63      Right(TMK)
+5f       F24 (or 半角/全角)         76
+60       Keypad /(TMK)              55      Pause(TMK)
+61       Europe 2 (Note 2)          56
+62       Keypad Enter(TMK)          77      PageUp(TMK)
+63       Keypad =(TMK)              78      PageDown(TMK)
+64       変換(Henkan)               79      Henkan(TMK)
+65       VolDown(TMK)               7a      RCtrl(TMK)
+66       Backspace                  0e
+67       無変変(Muhenkan)           7b      Muhenkan(TMK)
+68       Non-US #(TMK)              7c      RAlt(TMK)
+69       Keypad 1 End               4f
+6a       ¥ (Yen)                    7d      JYEN(TMK)
+6b       Keypad 4 Left              4b
+6c       Keypad 7 Home              47
+6d       Keypad ,                   7e
+6e       VolUp(TMK)                 7f      Keypad /(TMK)
+6f       Mute(TMK)                  6f      Keypad Enter(TMK)
+70       Keypad 0 Insert            52
+71       Keypad . Delete            53
+72       Keypad 2 Down              50
+73       Keypad 5                   4c
+74       Keypad 6 Right             4d
+75       Keypad 8 Up                48
+76       Escape                     01
+77       Num Lock                   45
+78       F11                        57
+79       Keypad +                   4e
+7a       Keypad 3 PageDn            51
+7b       Keypad -                   4a
+7c       Keypad *                   37
+7d       Keypad 9 PageUp            49
+7e       Scroll Lock                46
+7f       PrintScreen(TMK)           54      PrintScreen(TMK)
+80       ??                         --
+81       ??                         --
+82       ??                         --
+83       F7                         41      F7(TMK), 83(CS1)
+84       SysReq(AT 84-key)          54      PrintScreen(TMK)
+
+
+
+CS1     CS1 Key                    CS2      CS2 Key                    
+-----------------------------------------------------------------------
+01                                 76       Escape                     
+02                                 16       1 !                        
+03                                 1e       2 @                        
+04                                 26       3 #                        
+05                                 25       4 $                        
+06                                 2e       5 %                        
+07                                 36       6 ^                        
+08                                 3d       7 &                        
+09                                 3e       8 *                        
+0a                                 46       9 (                        
+0b                                 45       0 )                        
+0c                                 4e       - _                        
+0d                                 55       = +                        
+0e                                 66       Backspace                  
+0f                                 0d       Tab                        
+10                                 15       q Q                        
+11                                 1d       w W                        
+12                                 24       e E                        
+13                                 2d       r R                        
+14                                 2c       t T                        
+15                                 35       y Y                        
+16                                 3c       u U                        
+17                                 43       i I                        
+18                                 44       o O                        
+19                                 4d       p P                        
+1a                                 54       [ {                        
+1b                                 5b       ] }                        
+1c                                 5a       Return                     
+1d                                 14       Left Control               
+1e                                 1c       a A                        
+1f                                 1b       s S                        
+20                                 23       d D                        
+21                                 2b       f F                        
+22                                 34       g G                        
+23                                 33       h H                        
+24                                 3b       j J                        
+25                                 42       k K                        
+26                                 4b       l L                        
+27                                 4c       ; :                        
+28                                 52       ' "                        
+29                                 0e       ` ~                        
+2a                                 12       Left Shift                 
+2b                                 5d       \ | (or Europe 1)          
+2c                                 1a       z Z                        
+2d                                 22       x X                        
+2e                                 21       c C                        
+2f                                 2a       v V                        
+30                                 32       b B                        
+31                                 31       n N                        
+32                                 3a       m M                        
+33                                 41       , <                        
+34                                 49       . >                        
+35                                 4a       / ?                        
+36                                 59       Right Shift                
+37      Keypad *                   7c       Keypad *                   
+38                                 11       Left Alt                   
+39                                 29       Space                      
+3a                                 58       Caps Lock                  
+3b      F1                         05       F1                         
+3c      F2                         06       F2                         
+3d      F3                         04       F3                         
+3e      F4                         0c       F4                         
+3f      F5                         03       F5                         
+40      F6                         0b       F6                         
+41      F7                         02       F7(TMK)                    
+41      F7(TMK), 83(CS1)           83       F7                         
+42                                 0a       F8                         
+43                                 01       F9                         
+44                                 09       F10                        
+45                                 77       Num Lock                   
+46                                 7e       Scroll Lock                
+47                                 6c       Keypad 7 Home              
+48                                 75       Keypad 8 Up                
+49                                 7d       Keypad 9 PageUp            
+4a                                 7b       Keypad -                   
+4b                                 6b       Keypad 4 Left              
+4c                                 73       Keypad 5                   
+4d                                 74       Keypad 6 Right             
+4e                                 79       Keypad +                   
+4f                                 69       Keypad 1 End               
+50                                 72       Keypad 2 Down              
+51                                 7a       Keypad 3 PageDn            
+52                                 70       Keypad 0 Insert            
+53                                 71       Keypad . Delete            
+54      PrintScreen(TMK)           7f       PrintScreen(TMK)           
+54      PrintScreen(TMK)           84       SysReq(AT 84-key)          
+55      Pause(TMK)                 60       Keypad /(TMK)              
+56      NUBS(TMK)                  61       Europe 2 (Note 2) NUBS     
+57      F11(TMK)                   78       F11                        
+58      F12(TMK)                   07       F12                        
+59      Keypad =(TMK)              0f       Keypad =                   
+5a      LGui(TMK)                  17       LGui(TMK)                  
+5b      RGui(TMK)                  1f       RGui(TMK)                  
+5c      App(TMK)                   27       (PC9800 Keypad , )  App(TMK)
+5d      Mute(TMK)                  2f       Home(TMK)                  
+5e      VolDown(TMK)               37       Delete(TMK)                
+5f      VolUp(TMK)                 3f       Down(TMK)                  
+60      Up(TMK)                    47       Right(TMK)                 
+61      Left(TMK)                  4f       Up(TMK)                    
+62      Down(TMK)                  56       PageDown(TMK)              
+63      Right(TMK)                 5e       PageUp(TMK)                
+64      F13(TMK)                   08       F13                        
+65      F14(TMK)                   10       F14                        
+66      F15(TMK)                   18       F15                        
+67      F16(TMK)                   20       F16                        
+68      F17(TMK)                   28       F17                        
+69      F18(TMK)                   30       F18                        
+6a      F19(TMK)                   38       F19                        
+6b      F20(TMK)                   40       F20                        
+6c      F21(TMK)                   48       F21                        
+6d      F22(TMK)                   50       F22                        
+6e      F23(TMK)                   57       F23                        
+6f      Keypad Enter(TMK)          6f       Mute(TMK)                  
+70      Kana(TMK)                  13       Katakana/Hiragana          
+71      Insert(TMK)                19       RCtrl(TMK)                 
+72      Delete(TMK)                39       Insert(TMK)                
+73      Ro(TK)                     51       ろ (Ro)                    
+74      Home(TMK)                  53       Left(TMK)                  
+75      End(TMK)                   5c       End(TMK)                   
+76      F24(TMK)                   5f       F24 (or 半角/全角)         
+77      PageUp(TMK)                62       Keypad Enter(TMK)          
+78      PageDown(TMK)              63       Keypad =(TMK)              
+79      Henkan(TMK)                64       変換(Henkan)               
+7a      RCtrl(TMK)                 65       VolDown(TMK)               
+7b      Muhenkan(TMK)              67       無変変(Muhenkan)           
+7c      RAlt(TMK)                  68       Non-US #(TMK)              
+7d      JYEN(TMK)                  6a       ¥ (Yen)                    
+7e      Keypad ,(TMK)              6d       Keypad ,                   
+7f      Keypad /(TMK)              6e       VolUp(TMK)                 
+--                                 80       ??                         
+--                                 81       ??                         
+--                                 82       ??                         
+ff      ??                         00       Pause(TMK)                 
+```
+</details>
 
 
 ## Translation to HID usages of Microsoft
