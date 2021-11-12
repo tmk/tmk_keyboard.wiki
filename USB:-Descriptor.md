@@ -551,8 +551,10 @@ https://gist.github.com/tmk/7d41f0ca49a21a6c0b2f910d43e9660d
 ## Soarer's Converter
 https://gist.github.com/tmk/40a0cc79072a0e5afcd36a599de42bbd
 
-## Apple Magic Keyboard model A1644
+## Apple Magic Keyboard model A1644 - 05ac:0267
 https://gist.github.com/tmk/0626b78f73575d5c1efa86470c4cdb18
+
+https://github.com/tmk/tmk_keyboard/issues/606
 
 ## Wacom Intuos S Pen(056a:0374)
 https://gist.github.com/tmk/5f2c2fb14fcef03689a21a66f2607ccc
@@ -615,10 +617,7 @@ https://gist.github.com/tmk/2a4026e322a561687485c2537ad4421b#file-usbtreeview_re
 ## RealForce R2
 https://gist.github.com/tmk/7c089602ce7eb70b9be64c7e822be3b9
 
-## Apple Magic Keyboard model A1644
-https://gist.github.com/tmk/0626b78f73575d5c1efa86470c4cdb18
 
-https://github.com/tmk/tmk_keyboard/issues/606
 
 
 
@@ -659,7 +658,7 @@ https://gist.github.com/tmk/5a8dcd84801a33f286c6677f1fa7e914
 ## IK Multimedia iRig Keys
 https://gist.github.com/tmk/f6ad630003a3052500384188c536a439
 
-## Apple Keyboard A1243
+## Apple Keyboard A1243 - 05ac:0250
 https://gist.github.com/tmk/db28c9b5cb417780fd24077a729c7f2a
 
 The keyobard has a USB hub.
