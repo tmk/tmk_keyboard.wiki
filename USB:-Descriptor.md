@@ -658,7 +658,7 @@ https://gist.github.com/tmk/5a8dcd84801a33f286c6677f1fa7e914
 ## IK Multimedia iRig Keys
 https://gist.github.com/tmk/f6ad630003a3052500384188c536a439
 
-## Apple Keyboard A1243 - 05ac:0250
+## Apple Aluminium Keyboard A1243 - 05ac:0250
 https://gist.github.com/tmk/db28c9b5cb417780fd24077a729c7f2a
 
 The keyobard has a USB hub.
@@ -721,7 +721,7 @@ https://gist.github.com/tmk/472e52c9502302be173790c5e5fa0829
 ## CORSAIR K70 RGB MK.2 LOW PROFILE - 1B1C:1B55
 https://gist.github.com/tmk/fb0d3f35271596b4771495a837205859
 
-## Aluminum Mini Keyboard A1242? - 05ac:021e
+## Apple Aluminum Mini Keyboard A1242? - 05ac:021e
 https://gist.github.com/tmk/e80cf735e55c86c68536decf8931c3b3
 
 https://deskthority.net/viewtopic.php?p=110621&sid=9b33a6d18da5f727dc11a615fdc207fe#p110621
