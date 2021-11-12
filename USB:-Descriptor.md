@@ -720,3 +720,8 @@ https://gist.github.com/tmk/472e52c9502302be173790c5e5fa0829
 
 ## CORSAIR K70 RGB MK.2 LOW PROFILE - 1B1C:1B55
 https://gist.github.com/tmk/fb0d3f35271596b4771495a837205859
+
+## Apple Keyboard - 05ac:021e
+https://gist.github.com/tmk/e80cf735e55c86c68536decf8931c3b3
+
+https://deskthority.net/viewtopic.php?p=110621&sid=9b33a6d18da5f727dc11a615fdc207fe#p110621
