@@ -526,6 +526,11 @@ These commands may give useuful info, perhaps?
 
 Both commands don't seem to give useful informaions so much unfortuantely. Use Windows or Linux for the purpose if possible.
 
+### Other tools
+- https://github.com/arsdraconis/HID-Explorer
+- https://github.com/vulgo/IORegistryExplorer
+
+
 </details>
 
 
