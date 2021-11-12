@@ -431,42 +431,18 @@ https://github.com/DIGImend/hidrd
 </details>
 
 
-## Other tools
-Check below if you don't have USB-USB converter or it doesn't work for you.
-
-<details><summary>Open</summary>
-
 ## Wireshark - USB Capture
 https://wiki.wireshark.org/CaptureSetup/USB
 
 This works on Linux, MacOS and Windows. You need to check `GET_DESCRIPTOR` responses from captured data.
 
-## USB Tree Viewer
-Use [USB Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download) on Windows. 
-
-You may have to **run it as administrator** to get HID Report descriptor.
-
-Just select your USB device in tree view, the tool shows USB descriptor in right pane.
-
-![](https://i.imgur.com/SdX7uZil.jpg)
-
-USB Tree Viewer shows Report Descriptor successfully with some devices but error like below with other devices. This seems to depend on device implementation.
-
-    Error reading descriptor : ERROR_INVALID_PARAMETER (due to a obscure limitation of the Win32 USB API, see UsbTreeView.txt)
-
-
-## Alternative tools on Windows
-Tools below may be useful on Windows. Not confirmed.
-- https://www.thesycon.de/eng/usb_descriptordumper.shtml (doesn't dump Report Descriptor)
-- [win-hid-dump](https://github.com/todbot/win-hid-dump)
-- [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
-- https://www.eltima.com/products/usb-port-monitor/ (14-day free tiral)
-
-
-## lsusb
+## Linux
+### lsusb
 You can use `lsusb -v` to get descriptor on Linux. To designate your device give vendor and product ID to `-d` option.
 
     lsusb -v -d feed:cafe
+
+<details><summary>Open</summary>
 
 You will see output like below.
 
@@ -513,7 +489,32 @@ Device Descriptor:
 Also check this to get HID Report Descriptor.
 
 https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor#lsusb-on-linux
+</details>
 
+
+## Windows
+### USB Tree Viewer
+Use [USB Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download) on Windows. 
+
+<details><summary>Open</summary>
+
+You may have to **run it as administrator** to get HID Report descriptor.
+
+Just select your USB device in tree view, the tool shows USB descriptor in right pane.
+
+![](https://i.imgur.com/SdX7uZil.jpg)
+
+USB Tree Viewer shows Report Descriptor successfully with some devices but error like below with other devices. This seems to depend on device implementation.
+
+    Error reading descriptor : ERROR_INVALID_PARAMETER (due to a obscure limitation of the Win32 USB API, see UsbTreeView.txt)
+</details>
+
+### Alternative tools for Windows
+Tools below may be useful on Windows. Not confirmed.
+- https://www.thesycon.de/eng/usb_descriptordumper.shtml (doesn't dump Report Descriptor)
+- [win-hid-dump](https://github.com/todbot/win-hid-dump)
+- [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
+- https://www.eltima.com/products/usb-port-monitor/ (14-day free tiral)
 
 ## MacOS
 Good method to get USB descriptor on MacOS is not known yet.
@@ -526,7 +527,7 @@ These commands may give useuful info, perhaps?
 
 Both commands don't seem to give useful informaions so much unfortuantely. Use Windows or Linux for the purpose if possible.
 
-### Other tools
+### Alternative tools for MacOS
 - https://github.com/arsdraconis/HID-Explorer
 - https://github.com/vulgo/IORegistryExplorer
 
