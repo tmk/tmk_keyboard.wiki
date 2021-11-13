@@ -590,9 +590,13 @@ http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 ## Scan Code Set 1
 
 ### IBM XT 83-key
+https://www.seasip.info/VintagePC/ibm_1501105.html
+
+<details><summary>Open</summary>
+
 ![](https://www.seasip.info/VintagePC/Images/1501105_keytops.svg)
 ![](https://www.seasip.info/VintagePC/Images/1501105_xlated.svg)
-https://www.seasip.info/VintagePC/ibm_1501105.html
+</details>
 
 
 ## Scan Code Set 2
@@ -611,16 +615,68 @@ The 'System Request' key(0x84) was introduced on IBM PC/AT 84-key and integrated
 https://en.wikipedia.org/wiki/System_request
 
 ### IBM AT 84-key
-As the page below refers, this is completely subset of Code Set 3 in terms of key positions including hidden keys. It is correspond to Code Set 2 in terms of key ledgends. It may be straight to handle this as Code Set 3.
+As the page below refers, this is completely subset of Code Set 3 in terms of key positions including hidden keys. It is correspond to Code Set 2 in terms of key ledgends.
+
+https://www.seasip.info/VintagePC/ibm_6450225.html
+
+<details><summary>Open</summary>
 
 ![](https://www.seasip.info/VintagePC/Images/6450225.svg)
 ![](https://www.seasip.info/VintagePC/Images/6450225_raw.svg)
-https://www.seasip.info/VintagePC/ibm_6450225.html
+</details>
+
 
 ### IBM 102-key
+https://www.seasip.info/VintagePC/ibm_1391406.html
+
+<details><summary>Open</summary>
+
 ![](https://www.seasip.info/VintagePC/Images/1391406_keytops.svg)
 ![](https://www.seasip.info/VintagePC/Images/1391406_raw2.svg)
-https://www.seasip.info/VintagePC/ibm_1391406.html
+</details>
+
+
+### Tandberg TDV 5020
+https://i.imgur.com/JSKyRMX.jpeg
+
+<details><summary>Open</summary>
+
+```
+,---.   ,---------------.  ,---------------.  ,---------------. ,-----------. ,---------------.
+|Esc|   |F1 |F2 |F3 |F4 |  |F5 |F6 |F7 |F8 |  |F9 |F10|F11|F12| |PrS|ScL|Pau| |   |   |   |   |
+`---'   `---------------'  `---------------'  `---------------' |-----------| |---------------|
+                                                                |   |   |   | |   |   |   |   |
+,-------------------------------------------------------------. |-----------| |---------------|
+|    `|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|   |Bsp| |Ins|Hom|PgU| |NmL|  /|  *|  -|
+|-------------------------------------------------------------| |-----------| |---------------|
+|   |Tab|  Q|  W|  E|  R|  T|  Y|  U|  I|  O|  P|  [|  ] |    | |Del|End|PgD| |  7|  8|  9|  +|
+|--------------------------------------------------------|    | |-----------| |-----------|   |
+|   |Caps|  A|  S|  D|  F|  G|  H|  J|  K|  L|  ;|  '|  \|Entr| |   |   |   | |  4|  5|  6|   |
+|-------------------------------------------------------------| |-----------| |---------------|
+|Shift |  <|  Z|  X|  C|  V|  B|  N|  M|  ,|  .|  /| Shift|   | |   |Up |   | |  1|  2|  3|Ent|
+|-------------------------------------------------------------| |-----------| |-----------|   |
+|Ctl|    |Alt| |            Space              | |Alt|    |Ctl| |Lef|Dow|Rig| |      0|  .|   |
+`---'    `---' `-------------------------------' `---'    `---' `-----------' `---------------'
+ 
+,---.   ,---------------.  ,---------------.  ,---------------. ,-----------. ,---------------.
+| 76|   | 05| 06| 04| 0C|  | 03| 0B| 83| 0A|  | 01| 09| 78| 07| |+7C| 7E|+77| |   |   |   |   |
+`---'   `---------------'  `---------------'  `---------------' |-----------| |---------------|
+                                                                |   |   |   | |   |   |   |   |
+,-------------------------------------------------------------. |-----------| |---------------|
+|   0E| 16| 1E| 26| 25| 2E| 36| 3D| 3E| 46| 45| 4E| 55|   | 66| |*70|*6C|*7D| | 77|*4A| 7C| 7B|
+|-------------------------------------------------------------| |-----------| |---------------|
+|   | 0D| 15| 1D| 24| 2D| 2C| 35| 3C| 43| 44| 4D| 54| 5B |    | |*71|*69|*7A| | 6C| 75| 7D| 79|
+|--------------------------------------------------------|    | |-----------| |-----------|   |
+|   | 58 | 1C| 1B| 23| 2B| 34| 33| 3B| 42| 4B| 4C| 52| 5D| 5A | |   |   |   | | 6B| 73| 74|   |
+|-------------------------------------------------------------| |-----------| |---------------|
+| 12   | 61| 1A| 22| 21| 2A| 32| 31| 3A| 41| 49| 4A|  59  |   | |   |*75|   | | 69| 72| 7A|*5A|
+|-------------------------------------------------------------| |-----------| |-----------|   |
+| 14|    | 11| |             29                | |*11|    |*14| |*6B|*72|*74| |     70| 71|   |
+`---'    `---' `-------------------------------' `---'    `---' `-----------' `---------------'
+*: E0-prefixed codes
+^: 80-prefixed codes
+```
+</details>
 
 ### Universal 128-key
 This is colleciton of common scan codes form variaous available resources.
@@ -660,13 +716,16 @@ Scan Code Set 2:
 | 14|*1F| 11| 67 |     29         | 64 | 13 |*11|*27|*2F|*14| |*6B|*72|*74| | 68| 70| 71| 63|
 `-----------------------------------------------------------' `-----------' `---------------'
 *: E0-prefixed codes
-+: Special codes sequence
++7C: E0 12 E0 7C
++77: E1 14 77 E1 F0 14 F0 77
 ^: ISO hash key uses identical scancode 5D to US backslash.
 51, 63, 68, 6A, 6D: Hidden keys in IBM model M [6]
 ```
 
 ### SKIDATA2-DE(KCX50BK02-DE) by TIPRO
 https://gist.github.com/tmk/22b381c13f9a87b2e314d4caf578ac8d
+
+Unusual codes 0x80-D9 are not supported by TMK IBMPC covnerter.
 
 ### Cherry G80-2551 in Code Set 2
 The keyobard stars up with Code Set 2 and can be switched to Code Set 3. Code Set 2 mapping doesn't seeem to be useful.
@@ -675,6 +734,11 @@ The keyobard stars up with Code Set 2 and can be switched to Code Set 3. Code Se
 - https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 
 ### Siemens S26381-K257-L120
+https://geekhack.org/index.php?topic=103648.msg3033910#msg3033910
+- Keyboard ID: AB83
+
+<details><summary>Open</summary>
+
 Should be confirmed and fixed.
 ```
 ,-------. ,-------------------------------------------------------------------------------------------.
@@ -711,7 +775,6 @@ Should be confirmed and fixed.
 | 01| 09| | 14  | 27| 11  |      29                   | *11 | *14 | 48| |*6B|*72|*74| |     70| 71|   |
 `-------' `-----------------------------------------------------------' `-----------' `---------------'
 ```
-<details><summary>Open</summary>
 
 Scan codes for the second row from the top:
 
@@ -727,15 +790,16 @@ Scan codes for bottom row:
 |Scan code:|r14|r27|r11|r29|rE0+r11|rE0+r14|r48|
 |TMK unimap:|LCTL|APP|LALT Alt|SPACE|RALT|RCTL|F21|
 
-https://geekhack.org/index.php?topic=103648.msg3033910#msg3033910
-
-Keyboard ID: AB83
-
 https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527
 </details>
 
 
 ### AX keyboard
+[OADG B-3](https://ia801604.us.archive.org/21/items/OADG1991/%EF%BC%AF%EF%BC%A1%EF%BC%A4%EF%BC%A7%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB%E3%83%AB%E3%83%BB%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%20%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2%E7%B7%A8%201991%E5%B9%B4.pdf)
+- Keyboard ID: AB83
+
+<details><summary>Open</summary>
+
 ```
 ,---.   ,---------------. ,---------------. ,---------------. ,-----------.
 |AX |   |F1 |F2 |F3 |F4 | |F5 |F6 |F7 |F8 | |F9 |F10|F11|F12| |PrS|ScL|Pau| 
@@ -781,13 +845,7 @@ https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527
 
 AX keyboard doesn't comform to standard code set 2 and uses ID:AB83 as other normal keyboards.
 
-
-[OADG B-3](https://ia801604.us.archive.org/21/items/OADG1991/%EF%BC%AF%EF%BC%A1%EF%BC%A4%EF%BC%A7%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB%E3%83%AB%E3%83%BB%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%20%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2%E7%B7%A8%201991%E5%B9%B4.pdf)
-
-<details><summary>photo</summary>
-
-![](https://i.imgur.com/dhCaTfN.jpg?1)
-
+https://i.imgur.com/dhCaTfN.jpg?1
 </details>
 
 
