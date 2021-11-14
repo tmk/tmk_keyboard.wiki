@@ -411,7 +411,7 @@ Most of PS/2 Keyboards has this ID.
 - OADG 104/109
 - AX Keyboard
 - Siemens S26381-K257-L120
-- [Tandberg TDV5020](https://imgur.com/a/DW9KFXk) (with 0x80-prefix codes)
+- [Tandberg TDV 5020](https://i.imgur.com/VMa39Vu.jpg?1) (with 0x80-prefix codes)
 
 ## AB84
 Many short keyboards, like IBM ThinkPads, and Spacesaver keyboards(Tenkeyless)
@@ -679,7 +679,7 @@ https://www.seasip.info/VintagePC/ibm_1391406.html
 
 
 ### Tandberg TDV 5020
-https://i.imgur.com/JSKyRMX.jpeg
+https://i.imgur.com/VMa39Vu.jpg?1
 
 <details><summary>Open</summary>
 
