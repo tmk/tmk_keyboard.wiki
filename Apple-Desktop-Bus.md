@@ -7,162 +7,6 @@ This converts Apple ADB keyboard/mouse protocol to USB, you can use it to plug o
 - Prebuilt TMK ADB-USB converter: https://geekhack.org/index.php?topic=72052.0
 
 
-# Microspeed MacTrac
-Trackball with 3 buttons, which sends data like below after proper setup apparently.
-```
-Byte 0: b00 y06 y05 y04 y03 y02 y01 y00 
-Byte 1: b01 x06 x05 x04 x03 x02 x01 x00
-Byte 2:  1   1   1   1   1  b02 b01 b00
-Byte 3:  1   1   1   1   1  b02 b01 b00
-```
-- https://web.archive.org/web/20020124235248/http://www.microspeed.com/pages/support/supdown.html
-- https://mail-index.netbsd.org/port-mac68k/1996/04/30/0004.html
-- https://github.com/NetBSD/src/blob/64b8a48e1288eb3902ed73113d157af50b2ec596/sys/arch/macppc/dev/ams.c#L226-L260
-- https://elixir.bootlin.com/linux/v4.4/source/drivers/macintosh/adbhid.c#L1212
-- https://geekhack.org/index.php?topic=14290.msg3085381#msg3085381
-
-MacTrac 2.0 with old firmware doesn't seem to support Microspeed specific 3-button protocol above. MacTrac Deluxe and later version(after Dec 1995) of MacTrac 2.0 should support the protocol.
-- https://web.archive.org/web/19970329135742/http://www.microspeed.com/doc8.htm
-
-# Griffin iMate
-My iMate indicates device version "3.70" in Device descriptor and its PCB has revision mark "2010 Rev 6 (iMate)".
-
-- VID:077d PID:0405
-- USB Descriptor: https://gist.github.com/tmk/472e52c9502302be173790c5e5fa0829
-
-Technical Specifications:
-- https://web.archive.org/web/20021204033415/http://www.griffintechnology.com/products/imate/techspecs.html
-
-Compatibility:
-- https://web.archive.org/web/20021204031040/http://www.griffintechnology.com/products/imate/compatibility.html
-
-Driver:
-- https://web.archive.org/web/20050210084438/http://www.griffintechnology.com/software/software_imate.html
-
-OS 9 Driver Archive:
-- https://web.archive.org/web/20050308140110/http://www.griffintechnology.com/software/software_imate_archive.html
-
-FAQ:
-- https://web.archive.org/web/20070814104158/http://www.griffintechnology.com/support/imate/index.php
-- https://web.archive.org/web/20060221140419/http://www.griffintechnology.com/support/imate/index.php
-
-## Test - TODO
-### multi button mouse support(Extended protocol)
-Not confirmed yet.
-
-- iMate supports Classic2 protocol(200cpi).
-- With iMate Kensington Turbo Mouse sends button1 for all buttons.
-- Kensington Turbo Mouse sends button1 for all buttons even in Extended protocol.(Confirmed with TMK ADB-USB)
-
-
-### Extended keyboard support
-iMate itself doesn't support Extended keyboard unfortunately. This means right modifiers always send key code as same as left modifiers on modern OS.
-
-It was supported by Griffin driver and Apple ADB driver probably at the time of OS9 and early OSX.
-
-
-### hot-plug support
-No. Mouse is initialized only when iMate is plugged.
-
-Classic mouse and Turbo Mouse works in 200cpi when cold start but in 100cpi when hot-plug.
-
-
-## Power/Keypad =
-iMate sends 0x66 and 0x67 for the keys correctly but its Report descriptor declares wrong range of value as 0-101(0x00-0x65) unfortunately. Not sure that it is a stupid bug or intentional design.
-
-In the result Linux and Windows10 don't recognize the keys at least but not confirmed on MacOS.
-You can't use the keys at all 
-
-```
-0x95, 0x06,        //   Report Count (6)
-0x75, 0x08,        //   Report Size (8)
-0x15, 0x00,        //   Logical Minimum (0)
-0x25, 0x65,        //   Logical Maximum (101)
-0x05, 0x07,        //   Usage Page (Kbrd/Keypad)
-0x19, 0x00,        //   Usage Minimum (0x00)
-0x29, 0x65,        //   Usage Maximum (0x65)
-0x81, 0x00,        //   Input (Data,Array,Abs,No Wrap,Linear,Preferred State,No Null Position)
-```
-
-## Other Quirks
-- ISO keyboard: https://geekhack.org/index.php?topic=4185.0
-
-## How Griffin driver works
-I guess that:
-Griffin iMate driver just provides a virtual ADB port on OSX(up to 10.3.x)/OS9, which can be used by ADB drivers supplied by vendors. Checking source codes of imate-osx iMate seems to receive vendor-specific request including ADB command at control endpoint0 and reply in IN-interrupt endpoint1(which is used for keyboard in usual operation).
-
-- https://code.google.com/archive/p/imate-osx/
-- https://github.com/tufty/imate-osx/
-
-TBD
-
-
-## Battery
-iMate works without problem without the coin battery(CR1225).
-
-It is needed only for some old G3(G4) PowerMac/iMac to be powered on from keyboard power key.
-
-https://www.instructables.com/Intro-31/
-
-
-# Newmotion uKey
-The USB/ADB Adapter is compatible with Apple's ADB devices such as: keyboards, mice, joysticks, trackballs, and hardware dongles.
-
-https://web.archive.org/web/20010303190438/http://www.newmotion.com.tw/products/ukey.html
-
-Dirvers:
-https://web.archive.org/web/20010205052600/http://www.newmotion.com.tw/download/index.html
-
-Compatibility list:
-https://web.archive.org/web/20010218003234/http://www.newmotion.com.tw/support/compatibility/adb.html
-
-version 1.5 fialure:
-https://web.archive.org/web/20070311231412/http://www.reudo.co.jp/usb2adb/us2a_sup.html
-
-keyboard quirks:
-https://geekhack.org/index.php?topic=4185.0
-
-
-# Kensington Turbo Mouse
-NetBSD driver:
-- https://github.com/NetBSD/src/blob/8966d5b1cf335756dd9bba3331e84c659bf917e1/sys/dev/adb/adb_ktm.c
-- https://github.com/NetBSD/src/blob/64b8a48e1288eb3902ed73113d157af50b2ec596/sys/arch/macppc/dev/ams.c#L261
-
-Linux driver:
-- https://elixir.bootlin.com/linux/v4.4/source/drivers/macintosh/adbhid.c#L1176
-
-## Configuration Bytes
-```
-/*
- * byte 0
- - 0x80 enables EMP output
- - 0x08 seems to map both buttons together
- - 0x04 enables the 2nd button
- - initialized to 0x20 on power up, no idea what that does
- 
- * byte 1 assigns what which button does
- - 0x08 - button 1 - 1, button 2 - nothing
- - 0x09 - both buttons - 1
- - 0x0a - butoon 1 - 1, button 2 - toggle 1
- - 0x0b - button 1 - 1, button 2 - nothing
- - 0x0c - button 1 - 1, button 2 - 2
- - 0x0e - button 1 - 1, button 2 - 3
- - 0x0f - button 1 - 1, button 2 - toggle 3
- - 0x10 - button 1 toggle 1, button 2 nothing
- - 0x11 - button 1 - toggle 1, button 2 - 1
- - 0x12 - both toggle 1
- - 0x14 - button 1 toggle 1, button 2 - 2
- - 0x21 - button 1 - 2, button 2 - 1
- - 0x31 - button 1 - 3, button 2 - 1
- * byte 2 - 0x40 on powerup, seems to do nothing
- * byte 3 - 0x01 on powerup, seems to do nothing
- * byte 4 programs a delay for button presses, apparently in 1/100 seconds
- * byte 5 and 6 init to 0xff
- * byte 7 is a simple XOR checksum, writes will only stick if it's valid
-          as in, b[7] = (b[0] ^ b[1] ^ ... ^ b[6]) ^ 0xff
- */
-```
-https://github.com/NetBSD/src/blob/8966d5b1cf335756dd9bba3331e84c659bf917e1/sys/dev/adb/adb_ktm.c#L181-L209
 
 
 Address Resolution
@@ -481,12 +325,7 @@ http://lxr.free-electrons.com/source/drivers/macintosh/adbhid.c?v=4.4#L802
 
 Scan codes
 ==========
-<details><summary>Click</summary>
-
-Unimap Default Mapping
-----------------------
-<details><summary>Click</summary>
-
+## Unimap Default Mapping
 ```
 ,---.   .---------------. ,---------------. ,---------------. ,-----------.             ,---.
 |Esc|   |F1 |F2 |F3 |F4 | |F5 |F6 |F7 |F8 | |F9 |F10|F11|F12| |PrS|ScL|Pau|             |F24|
@@ -520,7 +359,6 @@ Unimap Default Mapping
 Not used: F14, F15, F21, F22, KP_EQUAL
 Not mapped: 0x46, 0x4D, 0x6C, 0x70 
 ```
-</details>
 
 ## Apple Extended Keyboard M0115:
 <details><summary>Click</summary>
@@ -747,7 +585,6 @@ https://geekhack.org/index.php?topic=14290.msg2998949#msg2998949
 ```
 </details>
 
-</details>
 
 
 
@@ -792,3 +629,156 @@ Service request(5-17)
 - http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1824&appnote=en011062
 ### AVR ATtiny2131 ADB to PS/2 converter(Japanese)
 - http://hp.vector.co.jp/authors/VA000177/html/KeyBoardA5DEA5CBA5A2II.html
+
+
+
+# Griffin iMate
+My iMate indicates device version "3.70" in Device descriptor and its PCB has revision mark "2010 Rev 6 (iMate)".
+
+- VID:077d PID:0405
+- USB Descriptor: https://gist.github.com/tmk/472e52c9502302be173790c5e5fa0829
+
+Archived Griffin pages:
+<details><summary>Open</summary>
+
+Technical Specifications:
+- https://web.archive.org/web/20021204033415/http://www.griffintechnology.com/products/imate/techspecs.html
+
+Compatibility:
+- https://web.archive.org/web/20021204031040/http://www.griffintechnology.com/products/imate/compatibility.html
+
+Driver:
+- https://web.archive.org/web/20050210084438/http://www.griffintechnology.com/software/software_imate.html
+
+OS 9 Driver Archive:
+- https://web.archive.org/web/20050308140110/http://www.griffintechnology.com/software/software_imate_archive.html
+
+FAQ:
+- https://web.archive.org/web/20070814104158/http://www.griffintechnology.com/support/imate/index.php
+- https://web.archive.org/web/20060221140419/http://www.griffintechnology.com/support/imate/index.php
+</details>
+
+## multi button mouse support(Extended protocol)
+Not supported by itself and device specific driver is needed.
+
+- Classic2 protocol(200cpi) is supported.
+- Unclear if Extended protocol is supported.
+- Kensington Turbo Mouse sends button1 for all buttons with iMate.
+
+## Extended keyboard support
+iMate itself doesn't support Extended keyboard unfortunately. This means right modifiers always send key code as same as left modifiers on modern OS.
+
+It was supported by Griffin driver and Apple ADB driver probably at the time of OS9 and early OSX.
+
+
+## hot-plug support
+No. Mouse is initialized only when iMate is plugged.
+
+Classic mouse and Turbo Mouse works in 200cpi when cold start but in 100cpi when hot-plug.
+
+
+## Power/Keypad =
+iMate sends HID Usage 0x66 and 0x67 for the keys correctly but its [Report descriptor](https://gist.github.com/tmk/472e52c9502302be173790c5e5fa0829) declares wrong range of value as 0-101(0x00-0x65) unfortunately. Not sure that it is a stupid bug or intentional design.
+
+In the result Linux and Windows10 don't recognize the keys at least but not confirmed on MacOS. You can't use the keys at all.
+
+## ISO keyboard Quirks
+https://geekhack.org/index.php?topic=4185.0
+
+## How Griffin driver works
+I guess that:
+Griffin iMate driver just provides a virtual ADB port on OSX(up to 10.3.x)/OS9, which can be used by ADB drivers supplied by vendors. Checking source codes of imate-osx iMate seems to receive vendor-specific request including ADB command at control endpoint0 and reply in IN-interrupt endpoint1(which is used for keyboard in usual operation).
+
+- https://code.google.com/archive/p/imate-osx/
+- https://github.com/tufty/imate-osx/
+
+TBD
+
+## Battery
+iMate works without problem without the coin battery(CR1225).
+
+It is needed only for some old G3(G4) PowerMac/iMac to be powered on from keyboard power key.
+
+https://www.instructables.com/Intro-31/
+
+
+
+# Newmotion uKey
+The USB/ADB Adapter is compatible with Apple's ADB devices such as: keyboards, mice, joysticks, trackballs, and hardware dongles.
+
+https://web.archive.org/web/20010303190438/http://www.newmotion.com.tw/products/ukey.html
+
+Dirvers:
+https://web.archive.org/web/20010205052600/http://www.newmotion.com.tw/download/index.html
+
+Compatibility list:
+https://web.archive.org/web/20010218003234/http://www.newmotion.com.tw/support/compatibility/adb.html
+
+version 1.5 fialure:
+https://web.archive.org/web/20070311231412/http://www.reudo.co.jp/usb2adb/us2a_sup.html
+
+keyboard quirks:
+https://geekhack.org/index.php?topic=4185.0
+
+
+
+ADB Deivce Specific Info
+========================
+## Microspeed MacTrac
+Trackball with 3 buttons, which sends data like below after proper setup apparently.
+```
+Byte 0: b00 y06 y05 y04 y03 y02 y01 y00 
+Byte 1: b01 x06 x05 x04 x03 x02 x01 x00
+Byte 2:  1   1   1   1   1  b02 b01 b00
+Byte 3:  1   1   1   1   1  b02 b01 b00
+```
+- https://web.archive.org/web/20020124235248/http://www.microspeed.com/pages/support/supdown.html
+- https://mail-index.netbsd.org/port-mac68k/1996/04/30/0004.html
+- https://github.com/NetBSD/src/blob/64b8a48e1288eb3902ed73113d157af50b2ec596/sys/arch/macppc/dev/ams.c#L226-L260
+- https://elixir.bootlin.com/linux/v4.4/source/drivers/macintosh/adbhid.c#L1212
+- https://geekhack.org/index.php?topic=14290.msg3085381#msg3085381
+
+MacTrac 2.0 with old firmware doesn't seem to support Microspeed specific 3-button protocol above. MacTrac Deluxe and later version(after Dec 1995) of MacTrac 2.0 should support the protocol.
+- https://web.archive.org/web/19970329135742/http://www.microspeed.com/doc8.htm
+
+
+## Kensington Turbo Mouse
+NetBSD driver:
+- https://github.com/NetBSD/src/blob/8966d5b1cf335756dd9bba3331e84c659bf917e1/sys/dev/adb/adb_ktm.c
+- https://github.com/NetBSD/src/blob/64b8a48e1288eb3902ed73113d157af50b2ec596/sys/arch/macppc/dev/ams.c#L261
+
+Linux driver:
+- https://elixir.bootlin.com/linux/v4.4/source/drivers/macintosh/adbhid.c#L1176
+
+### Configuration Bytes
+```
+/*
+ * byte 0
+ - 0x80 enables EMP output
+ - 0x08 seems to map both buttons together
+ - 0x04 enables the 2nd button
+ - initialized to 0x20 on power up, no idea what that does
+ 
+ * byte 1 assigns what which button does
+ - 0x08 - button 1 - 1, button 2 - nothing
+ - 0x09 - both buttons - 1
+ - 0x0a - butoon 1 - 1, button 2 - toggle 1
+ - 0x0b - button 1 - 1, button 2 - nothing
+ - 0x0c - button 1 - 1, button 2 - 2
+ - 0x0e - button 1 - 1, button 2 - 3
+ - 0x0f - button 1 - 1, button 2 - toggle 3
+ - 0x10 - button 1 toggle 1, button 2 nothing
+ - 0x11 - button 1 - toggle 1, button 2 - 1
+ - 0x12 - both toggle 1
+ - 0x14 - button 1 toggle 1, button 2 - 2
+ - 0x21 - button 1 - 2, button 2 - 1
+ - 0x31 - button 1 - 3, button 2 - 1
+ * byte 2 - 0x40 on powerup, seems to do nothing
+ * byte 3 - 0x01 on powerup, seems to do nothing
+ * byte 4 programs a delay for button presses, apparently in 1/100 seconds
+ * byte 5 and 6 init to 0xff
+ * byte 7 is a simple XOR checksum, writes will only stick if it's valid
+          as in, b[7] = (b[0] ^ b[1] ^ ... ^ b[6]) ^ 0xff
+ */
+```
+https://github.com/NetBSD/src/blob/8966d5b1cf335756dd9bba3331e84c659bf917e1/sys/dev/adb/adb_ktm.c#L181-L209
