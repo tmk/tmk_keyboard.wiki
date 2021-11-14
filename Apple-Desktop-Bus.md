@@ -308,6 +308,7 @@ http://lxr.free-electrons.com/source/drivers/macintosh/adbhid.c?v=4.4#L802
 Scan codes
 ==========
 ## Unimap Default Mapping
+TMK ADB-USB Converter default mapping
 ```
 ,---.   .---------------. ,---------------. ,---------------. ,-----------.             ,---.
 |Esc|   |F1 |F2 |F3 |F4 | |F5 |F6 |F7 |F8 | |F9 |F10|F11|F12| |PrS|ScL|Pau|             |F24|
