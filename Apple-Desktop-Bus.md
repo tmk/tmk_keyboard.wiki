@@ -35,98 +35,14 @@ Check default address for mouse 3 with `mouse_init()` every 1 second.
 5. Move device to poll address 10 to read data.
 
 
-Command
--------
-### Talk
-The ADB Manager sends a Talk command to a device to fetch user input (or
-other data) from the device. The Talk command requests that a specified device send
-the contents of a specified device register across the bus. After the device sends the
-data from the specified register, the ADB Manager places the data into a buffer in
-RAM, which the ADB Manager makes available for use by device handlers or (in rare
-cases) applications. In the case of a Talk Register 0 command, the ADB device should
-respond to the ADB Manager only if it has new data to send. 
-### Listen
-The ADB Manager sends a Listen command to a device to instruct it to
-prepare to receive additional data. The Listen command indicates which data register
-is to receive the data. After sending a Listen command, the ADB Manager then
-transfers data from a buffer in RAM to the device. The device must overwrite the
-existing contents of the specified register with the new data.
-### Flush
-The ADB Manager sends a Flush command to a device to force it to flush any
-existing user-input data from a specified device register. The device should prepare
-itself to receive any further input from the user. 
-### SendReset
-The ADB Manager uses a SendReset command to force all devices on
-the bus to reset themselves to their startup states. Each device should clear any of its
-pending device actions and prepare to accept new ADB commands and user input
-data immediately. Note that the ADB device does not actually receive the SendReset
-command but recognizes that it should reset itself when the bus is driven low by the 3
-millisecond reset pulse. Your application should never send the SendReset command.
 
-
-### Address
-|Addr|Description|
-|----|-----------|
-|0|Reserved|
-|1|Dongle|
-|2|keyboard|
-|3|Mouse|
-|4|Tablet|
-|5|Reserved|
-|6|Reserved|
-|7|Appliance|
-|8-15|Soft Address|
-
-### Handler ID
-|ID|Description|
-|--|-----------|
-|FF|Self Test|
-|FE|Change address if no collision|
-|FD|Change address if activated|
-|00|Change address and field|
 
 
 Protocol
 ========
 - Code: https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/protocol/adb.c
 
-Bit Cell
---------
-    bit cell time: 70-130us
-    low part of bit0: 60-70% of bit cell
-    low part of bit1: 30-40% of bit cell
- 
-       bit cell time         70us        130us
-       --------------------------------------------
-       low  part of bit0     42-49       78-91
-       high part of bit0     21-28       39-52
-       low  part of bit1     21-28       39-52
-       high part of bit1     42-49       78-91
 
-
-    bit0:
-       70us bit cell:
-                     ______
-         ____________
-         42-49        21-28
-
-       130us bit cell:
-                     ______
-         ____________
-         78-91        39-52
-
-    bit1:
-       70us bit cell:
-               ____________
-         ______
-         21-28        42-49
-
-       130us bit cell:
-               ____________
-         ______
-         39-52        78-91
-
-[from Apple IIgs Hardware Reference Second Edition p.136](https://archive.org/details/Apple_IIgs_Hardware_Reference_HiRes/page/n159/mode/2up)
 
 
 Communication
@@ -146,18 +62,10 @@ Communication
     Bit cells:
                 ___
     bit0: ______
-          65    :35us
+          65us  35us
              ______
     bit1: ___
-          35 :65us
-
-    bit0 low time: 60-70% of bit cell(42-91us)
-    bit1 low time: 30-40% of bit cell(21-52us)
-    bit cell time: 70-130us
-    [from Apple IIgs Hardware Reference Second Edition]
-
-    Criterion for bit0/1:
-    After 55us if line is low/high then bit is 0/1.
+          35us  65us
 
     Attention & start bit:
     Host asserts low in 560-1040us then places start bit(1).
@@ -171,6 +79,28 @@ Communication
     Service request from device(Srq):
     Device can request to send at commad(Global only?) stop bit.
     Requesting device keeps low for 140-260us at stop bit of command.
+
+
+### Bit Cell
+    bit cell time: 70-130us
+    bit0 low time: 60-70% of bit cell time
+    bit1 low time: 30-40% of bit cell time
+ 
+    bit0:
+                     ______
+         ____________
+         60-70%
+
+
+    bit1:
+               ____________
+         ______
+         30-40%
+
+    if (low_time > hi_time) then "0" else "1"
+
+[from Apple IIgs Hardware Reference Second Edition p.136](https://archive.org/details/Apple_IIgs_Hardware_Reference_HiRes/page/n159/mode/2up)
+
 
 ### Service Request
 ```
@@ -255,7 +185,59 @@ Commands
     2: application(keyboard uses this for LEDs and state of modifiers)
     3: status and command
 
+### Talk
+The ADB Manager sends a Talk command to a device to fetch user input (or
+other data) from the device. The Talk command requests that a specified device send
+the contents of a specified device register across the bus. After the device sends the
+data from the specified register, the ADB Manager places the data into a buffer in
+RAM, which the ADB Manager makes available for use by device handlers or (in rare
+cases) applications. In the case of a Talk Register 0 command, the ADB device should
+respond to the ADB Manager only if it has new data to send. 
 
+### Listen
+The ADB Manager sends a Listen command to a device to instruct it to
+prepare to receive additional data. The Listen command indicates which data register
+is to receive the data. After sending a Listen command, the ADB Manager then
+transfers data from a buffer in RAM to the device. The device must overwrite the
+existing contents of the specified register with the new data.
+
+### Flush
+The ADB Manager sends a Flush command to a device to force it to flush any
+existing user-input data from a specified device register. The device should prepare
+itself to receive any further input from the user. 
+
+### SendReset
+The ADB Manager uses a SendReset command to force all devices on
+the bus to reset themselves to their startup states. Each device should clear any of its
+pending device actions and prepare to accept new ADB commands and user input
+data immediately. Note that the ADB device does not actually receive the SendReset
+command but recognizes that it should reset itself when the bus is driven low by the 3
+millisecond reset pulse. Your application should never send the SendReset command.
+
+
+### Address
+|Addr|Description|
+|----|-----------|
+|0|Reserved|
+|1|Dongle|
+|2|keyboard|
+|3|Mouse|
+|4|Tablet|
+|5|Reserved|
+|6|Reserved|
+|7|Appliance|
+|8-15|Soft Address|
+
+### Handler ID
+|ID|Description|
+|--|-----------|
+|FF|Self Test|
+|FE|Change address if no collision|
+|FD|Change address if activated|
+|00|Change address and field|
+
+Keyboard Registers
+------------------
 ### Keyboard Data(Register0)
 
     This 16bit data can contains two keycodes and two released flags.
