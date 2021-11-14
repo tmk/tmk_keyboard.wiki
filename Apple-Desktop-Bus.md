@@ -708,6 +708,8 @@ https://geekhack.org/index.php?topic=4185.0
 ADB Deivce Specific Info
 ========================
 ## Microspeed MacTrac
+TMK ADB-USB Converter supports this device.
+
 Trackball with 3 buttons, which sends data like below after proper setup apparently.
 ```
 Byte 0: b00 y06 y05 y04 y03 y02 y01 y00 
@@ -726,6 +728,8 @@ MacTrac 2.0 with old firmware doesn't seem to support Microspeed specific 3-butt
 
 
 ## Kensington Turbo Mouse
+TMK ADB-USB Converter supports this trackball and its 4 buttons can be used.
+
 NetBSD driver:
 - https://github.com/NetBSD/src/blob/8966d5b1cf335756dd9bba3331e84c659bf917e1/sys/dev/adb/adb_ktm.c
 - https://github.com/NetBSD/src/blob/64b8a48e1288eb3902ed73113d157af50b2ec596/sys/arch/macppc/dev/ams.c#L261
