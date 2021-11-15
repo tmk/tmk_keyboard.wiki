@@ -717,6 +717,27 @@ https://i.imgur.com/VMa39Vu.jpg?1
 `---'    `---' `-------------------------------' `---'    `---' `-----------' `---------------'
 *: E0-prefixed codes
 ^: 80-prefixed codes
+
+MERK  (mark)
+ANGRE (undo)
+SKRIV (print)
+SLUTT (end)
+STRYK (cut)
+KOPI  (copy)
+FLYTT (move)
+FELT  (cell)
+AVSN  (paragraph)
+SETN  (sentence)
+ORD   (word)
+⮎     (?)
+HJELP (help)
+^^^   (?)
+>>/<< (left/right adjust)
+JUST  (adjust)
+>< <> (center/block)
+⇟     (three lines down)
+⇤     (start of line)
+⇥     (end of line)
 ```
 </details>
 
