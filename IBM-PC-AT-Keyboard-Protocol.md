@@ -745,6 +745,8 @@ Data    1   -   4
 Gnd     3   -   5
 Vcc     4   -   1
 Clock   5   -   3
+
+You need original keyboard cable and **usual PS/2 cable doesn't work**.
 ```
 </details>
 
