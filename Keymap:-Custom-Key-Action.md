@@ -6,8 +6,26 @@ You can define your custom Action using [Function action](https://github.com/tmk
 ## `ACTION_FUNCTION`
 You can define your own action.
 
+`ACTION_FUNCTION(id, opt)`
+
+- **id**: ID of action(0-255)
+- **opt**: Optional value(0-15)
+
+These parmeters actually can be used for any purpose in `action_function()` depending on you need.
+
 ## `ACTION_FUNCTION_TAP`
 You can define your own action using tapping feature.
+
+`ACTION_FUNCTION_TAP(id, opt)`
+
+## Function
+Custom actions are implemented in C function `action_function()`.
+
+`action_function()` is called with parameters
+when key is pressed and released.
+
+Prototype:
+`void action_function(keyrecord_t *record, uint8_t id, uint8_t opt);`
 
 ### Tap Function Example
 - Left Shift key registers left parenthesis '(' when it is tapped. See [this](https://stevelosh.com/blog/2012/10/a-modern-space-cadet/#s17-shift-parentheses).
