@@ -303,6 +303,24 @@ Keyboard Registers
 
 http://lxr.free-electrons.com/source/drivers/macintosh/adbhid.c?v=4.4#L802
 
+## Polling Interval
+[12ms interval](https://github.com/tmk/tmk_keyboard/blob/a76a3ee9147ac9ec912f0799a816e4c99587ab8c/converter/adb_usb/matrix.c#L440-L441
+) is good compromise in consideration of unresponsive keyboards including M0116 and IIgs keyboard. (as of 2021-11)
+
+Extended keyboard can go with far lower interval but it(<8ms?) will causes problem of missing key strokes on some keyboards.
+https://geekhack.org/index.php?topic=14290.msg1068919#msg1068919
+
+Polling interval of other ADB host implementations:
+```
+ADB polling periods
+PowerBook 520c: 11.7 ms
+PowerMac 8500 11.2 ms
+Belkin ADB-USB adapter: 8.34 ms
+
+Since this isn't for gaming, I'd say 11.5 ms is a good level. Clearly lower values are risky.
+```
+https://geekhack.org/index.php?topic=14290.msg1070139#msg1070139
+
 
 
 Scan codes
