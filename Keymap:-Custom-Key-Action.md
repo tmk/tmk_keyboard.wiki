@@ -1,7 +1,7 @@
 Work in progress
 
 # Function action
-You can define your custom Action using [Function action](https://github.com/tmk/tmk_core/blob/master/doc/keymap.md#24-function-action).
+You can define your custom Action using [Function action](https://github.com/tmk/tmk_keyboard/wiki/Keymap#24-function-action).
 
 ## `ACTION_FUNCTION`
 You can define your own action.
