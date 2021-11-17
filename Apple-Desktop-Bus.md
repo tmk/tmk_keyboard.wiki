@@ -641,6 +641,12 @@ FAQ:
 - https://web.archive.org/web/20060221140419/http://www.griffintechnology.com/support/imate/index.php
 </details>
 
+
+## Locking Keys
+Mechanical locking CapsLock keys are supported.
+It can be out of sync with state on host computer but iMate doesn't resync it.
+
+
 ## multi button mouse support(Extended protocol)
 Not supported by itself and device specific driver is needed.
 
