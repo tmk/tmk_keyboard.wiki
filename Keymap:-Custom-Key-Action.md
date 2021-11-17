@@ -27,6 +27,36 @@ when key is pressed and released.
 Prototype:
 `void action_function(keyrecord_t *record, uint8_t id, uint8_t opt);`
 
+### Key Record
+`record` provides info for key event.
+
+```
+typedef struct {
+    keyevent_t  event;
+    uint8_t     tap_count;
+} keyrecord_t;
+```
+- `tap_count` indicates how many times key was tapped in total.
+
+```
+typedef struct {
+    key_t    key;
+    bool     pressed;
+    uint16_t time;
+} keyevent_t;
+```
+- `pressed` is `true` when key is pressed.
+- `time` indicates when this key event occurred.(millisecond)
+
+```
+typedef struct {
+    uint8_t col;
+    uint8_t row;
+} key_t;
+```
+- `col` and `row` indicates key location in matrix.
+
+
 ### Tap Function Example
 - Left Shift key registers left parenthesis '(' when it is tapped. See [this](https://stevelosh.com/blog/2012/10/a-modern-space-cadet/#s17-shift-parentheses).
 - Right Shift key toggle Layer1 when it is tapped twice.
