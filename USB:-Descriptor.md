@@ -665,11 +665,13 @@ https://gist.github.com/tmk/5a8dcd84801a33f286c6677f1fa7e914
 https://gist.github.com/tmk/f6ad630003a3052500384188c536a439
 
 ## Apple Aluminium Keyboard A1243 - 05ac:0250
+Keyboard report is compatible to Boot protocol except for the last byte. The last byte is used for Apple vendor specific use, probably related to 'Fn' key.
+
+https://gist.github.com/tmk/34ba298598aa376346ded28144f99a9c
+
 https://gist.github.com/tmk/db28c9b5cb417780fd24077a729c7f2a
 
-The keyobard has a USB hub.
-
-https://gist.github.com/tmk/88dd53305e788937fc78fecc7870c470
+Hub in Aluminum Keyboard: https://gist.github.com/tmk/88dd53305e788937fc78fecc7870c470
 
 ## Cambridge Silicon Radio, Ltd Bluetooth Dongle (HCI mode)
 https://gist.github.com/tmk/787a00f23874d7d1e2bf3a64618eb8c6
