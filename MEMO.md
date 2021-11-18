@@ -1,3 +1,21 @@
+# Integer Overflow/Rollover
+https://arduino.stackexchange.com/a/12588
+
+Arduino Timer:
+- `unsigned long millis()`
+- `unsigned long micros()`
+
+`unsigned long` is 32-bit size on AVR. `millis()` rollovers in 49.7 days and `micros()` in 71.58 secs.
+
+- https://www.norwegiancreations.com/2017/09/arduino-tutorial-using-millis-instead-of-delay/
+
+
+# AVR Integer Size
+https://gcc.gnu.org/wiki/avr-gcc#Type_Layout
+
+https://www.nongnu.org/avr-libc/user-manual/group__avr__stdint.html
+
+
 # IDEA
 ## Minmal firmware Build
 for non-keyboard project
