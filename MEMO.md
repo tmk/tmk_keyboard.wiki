@@ -9,6 +9,27 @@ Arduino Timer:
 
 - https://www.norwegiancreations.com/2017/09/arduino-tutorial-using-millis-instead-of-delay/
 
+# C Integer
+- http://www.idryman.org/blog/2012/11/21/integer-promotion/
+
+
+## Integer Promotion
+- https://stackoverflow.com/questions/46073295/implicit-type-promotion-rules
+
+> With the exception of a few special cases like ++ and sizeof operators, the integer promotions apply to almost all operations in C, no matter if unary, binary (or ternary) operators are used.
+
+C11 6.3.1.1:
+> If an int can represent all values of the original type (as restricted by the width, for a bit-field), the value is converted to an int; otherwise, it is converted to an unsigned int. These are called the integer promotions.
+
+## Usual arithmetic conversions
+> Whenever a binary operation (an operation with 2 operands) is done in C, both operands of the operator have to be of the same type. Therefore, in case the operands are of different types, C enforces an implicit conversion of one operand to the type of the other operand. The rules for how this is done are named the usual artihmetic conversions (sometimes informally referred to as "balancing"). These are specified in C11 6.3.18:
+
+> Notable here is that the usual arithmetic conversions apply to both floating point and integer variables. In case of integers, we can also note that the integer promotions are invoked from within the usual arithmetic conversions. And after that, when both operands have at least the rank of int, the operators are balanced to the same type, with the same signedness.
+
+
+
+
+
 
 # AVR Integer Size
 https://gcc.gnu.org/wiki/avr-gcc#Type_Layout
