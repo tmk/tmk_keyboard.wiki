@@ -206,9 +206,13 @@ wPortStatus:
 wPortChange:
 |bit|Desc|
 |-|-|
-|0|Local Power Status Change: ( C_HUB_LOCAL_POWER)|
-|1|Over-Current Change: ( C_HUB_OVER_CURRENT )|
-|2-15|Reserved|
+|0|Connect Status Change: ( C_PORT_CONNECTION )|
+|1|Port Enable/Disable Change: ( C_PORT_ENABLE )|
+|2|Suspend Change: ( C_PORT_SUSPEND )|
+|3|Over-Current Indicator Change: ( C_PORT_OVER_CURRENT )|
+|4|Reset Change: ( C_PORT_RESET )|
+|5-15|Reserved These bits return 0 when read.|
+
 
 ### Clear Port Feature
 11.24.2.2
