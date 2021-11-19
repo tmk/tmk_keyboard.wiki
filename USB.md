@@ -155,3 +155,41 @@ wPortChange:
 |1|Over-Current Change: ( C_HUB_OVER_CURRENT )|
 |2-15|Reserved|
 
+### Clear Port Feature
+11.24.2.2
+|bmRequestType |bRequest |wValue |wIndex |wLength |Data|
+|-|-|-|-|-|-|
+|00100011B |CLEAR_ FEATURE |Feature Selector| Selector, Port |Zero |None|
+
+Clearing a feature disables that feature or starts a process associated with the feature; refer to Table 11-17
+for the feature selector definitions. If the feature selector is associated with a status change, clearing that
+status change acknowledges the change. This request format is used to clear the following features:
+
+- PORT_ENABLE
+- PORT_SUSPEND
+- PORT_POWER
+- PORT_INDICATOR
+- C_PORT_CONNECTION
+- C_PORT_RESET
+- C_PORT_ENABLE
+- C_PORT_SUSPEND
+- C_PORT_OVER_CURRENT
+
+||Recipient|Valuel
+|-|-|-|
+|C_HUB_LOCAL_POWER |Hub |0|
+|C_HUB_OVER_CURRENT |Hub |1|
+|PORT_CONNECTION |Port |0|
+|PORT_ENABLE |Port |1|
+|PORT_SUSPEND |Port |2|
+|PORT_OVER_CURRENT |Port |3|
+|PORT_RESET |Port |4|
+|PORT_POWER |Port |8|                                                                                                                                                                                                                       
+|PORT_LOW_SPEED |Port |9|                                                                                                                                                                                                                   
+|C_PORT_CONNECTION |Port |16|                                                                                                                                                                                                               
+|C_PORT_ENABLE |Port |17|                                                                                                                                                                                                                   
+|C_PORT_SUSPEND |Port |18|
+|C_PORT_OVER_CURRENT |Port |19|                                                                                                                                                                                                             
+|C_PORT_RESET |Port |20|
+|PORT_TEST |Port |21|
+|PORT_INDICATOR |Port |22|
