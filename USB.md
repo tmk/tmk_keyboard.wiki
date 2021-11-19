@@ -126,7 +126,26 @@ https://www.microchip.com/forums/m688392.aspx
 
 
 # Hub
-## Request
+## Class-specific Requests
+11.24.2
+
+Hub Class Requests:
+|Request |bmRequestType |bRequest |wValue |wIndex |wLength |Data |
+|- |- |- |- |- |- |- |
+|ClearHubFeature |00100000B |CLEAR_ FEATURE |Feature Selector |Zero |Zero |None|
+|ClearPortFeature |00100011B |CLEAR_ FEATURE |Feature Selector |Selector, Port |Zero |None|
+|ClearTTBuffer |00100011B |CLEAR_TT_BUFFER |Dev_Addr, EP_Num |TT_port |Zero |None|
+|GetHubDescriptor |10100000B |GET_DESCRIPTOR |Descriptor Type and Descriptor Index |Zero or Language ID |Descriptor Length |Descriptor|
+|GetHubStatus |10100000B |GET_ STATUS |Zero |Zero |Four |Hub Status and Change Status|
+|GetPortStatus |10100011B |GET_ STATUS |Zero |Port |Four |Port Status and Change Status|
+|ResetTT |00100011B |RESET_TT |Zero |Port |Zero |None|
+|SetHubDescriptor |00100000B |SET_DESCRIPTOR |Descriptor Type and Descriptor Index |Zero or Language ID |Descriptor Length |Descriptor|
+|SetHubFeature |00100000B |SET_ FEATURE |Feature Selector |Zero |Zero |None|
+|SetPortFeature |00100011B |SET_ FEATURE |Feature Selector |Selector, Port |Zero |None|
+|GetTTState |10100011B |GET_TT_STATE |TT_Flags |Port |TT State Length |TT State|
+|StopTT |00100011B |STOP_TT |Zero |Port |Zero |None|
+
+
 Hub Class Request Codes:
 |bRequest | Value |
 |-|-|
