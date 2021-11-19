@@ -1,7 +1,9 @@
 # Specification
 https://www.usb.org/documents
+
 ## HID
 https://www.usb.org/document-library/device-class-definition-hid-111
+
 ## HID Usage Tables
 https://www.usb.org/document-library/hid-usage-tables-122
 
@@ -120,3 +122,36 @@ Device Descriptor bcdUSB field is greater than or equal to 0x200, the hub driver
 The successful completion of the request indicates the device can support USB 2.0 high-speed operation."
 
 https://www.microchip.com/forums/m688392.aspx
+
+
+
+# Hub
+### Get Port Status
+11.24.2.7
+|bmRequestType |bRequest |wValue |wIndex |wLength |Data|
+|-|-|-|-|-|-|
+|10100011B |GET_STATUS |Zero |Port |Four |Port Status and Change Status|
+
+wPortStatus:
+|bit|Desc|
+|-|-|
+|0| Current Connect Status: ( PORT_CONNECTION )|
+|1| Port Enabled/Disabled: ( PORT_ENABLE )|
+|2| Suspend: ( PORT_SUSPEND )|
+|3| Over-current: ( PORT_OVER_CURRENT )|
+|4| Reset : ( PORT_RESET )|
+|5-7| Reserved|
+|8| Port Power: ( PORT_POWER )|
+|9| Low- Speed Device Attached: ( PORT_LOW_SPEED )|
+|10| High-speed Device Attached: ( PORT_HIGH_SPEED )|
+|11| Port Test Mode : ( PORT_TEST )|
+|12| Port Indicator Control: (PORT_INDICATOR)|
+|13-15| Reserved|
+
+wPortChange:
+|bit|Desc|
+|-|-|
+|0|Local Power Status Change: ( C_HUB_LOCAL_POWER)|
+|1|Over-Current Change: ( C_HUB_OVER_CURRENT )|
+|2-15|Reserved|
+
