@@ -20,6 +20,10 @@ Arduino Timer:
 
 C11 6.3.1.1:
 > If an int can represent all values of the original type (as restricted by the width, for a bit-field), the value is converted to an int; otherwise, it is converted to an unsigned int. These are called the integer promotions.
+>
+> The integer promotions are applied only: as part of the usual arithmetic conversions, to certain argument expressions, to the operands of the unary +, -, and ~ operators, and to both operands of the shift operators, as specified by their respective subclauses.
+
+https://port70.net/~nsz/c/c11/n1570.html#6.3.1.1
 
 ## Usual arithmetic conversions
 > Whenever a binary operation (an operation with 2 operands) is done in C, both operands of the operator have to be of the same type. Therefore, in case the operands are of different types, C enforces an implicit conversion of one operand to the type of the other operand. The rules for how this is done are named the usual artihmetic conversions (sometimes informally referred to as "balancing"). These are specified in C11 6.3.18:
@@ -27,8 +31,15 @@ C11 6.3.1.1:
 > Notable here is that the usual arithmetic conversions apply to both floating point and integer variables. In case of integers, we can also note that the integer promotions are invoked from within the usual arithmetic conversions. And after that, when both operands have at least the rank of int, the operators are balanced to the same type, with the same signedness.
 
 
+C11 6.3.1.8 Usual arithmetic conversions
+- Otherwise, the integer promotions are performed on both operands. Then the following rules are applied to the promoted operands:
+    - If both operands have the same type, then no further conversion is needed.
+    - Otherwise, if both operands have signed integer types or both have unsigned integer types, the operand with the type of lesser integer conversion rank is converted to the type of the operand with greater rank.
+    - Otherwise, if the operand that has unsigned integer type has rank greater or equal to the rank of the type of the other operand, then the operand with signed integer type is converted to the type of the operand with unsigned integer type.
+    - Otherwise, if the type of the operand with signed integer type can represent all of the values of the type of the operand with unsigned integer type, then the operand with unsigned integer type is converted to the type of the operand with signed integer type.
+    - Otherwise, both operands are converted to the unsigned integer type corresponding to the type of the operand with signed integer type.
 
-
+https://port70.net/~nsz/c/c11/n1570.html#6.3.1.8
 
 
 # AVR Integer Size
