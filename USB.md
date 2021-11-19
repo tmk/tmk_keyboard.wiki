@@ -126,6 +126,42 @@ https://www.microchip.com/forums/m688392.aspx
 
 
 # Hub
+## Request
+Hub Class Request Codes:
+|bRequest | Value |
+|-|-|
+|GET_ STATUS        | 0|
+|CLEAR_ FEATURE     | 1|
+|RESERVED           | 2|
+|SET_ FEATURE       | 3|
+|Reserved           | 4-5|
+|GET_DESCRIPTOR     | 6|
+|SET_DESCRIPTOR     | 7|
+|CLEAR_TT_BUFFER    | 8|
+|RESET_TT           | 9|
+|GET_TT_STATE       | 10|
+|STOP_TT            | 11|
+
+
+Hub Class Feature Selectors:
+||Recipient|Value|
+|-|-|-|
+|C_HUB_LOCAL_POWER |Hub |0|
+|C_HUB_OVER_CURRENT |Hub |1|
+|PORT_CONNECTION |Port |0|
+|PORT_ENABLE |Port |1|
+|PORT_SUSPEND |Port |2|
+|PORT_OVER_CURRENT |Port |3|
+|PORT_RESET |Port |4|
+|PORT_POWER |Port |8|
+|PORT_LOW_SPEED |Port |9|
+|C_PORT_CONNECTION |Port |16|
+|C_PORT_ENABLE |Port |17|
+|C_PORT_SUSPEND |Port |18|
+|C_PORT_OVER_CURRENT |Port |19|
+|C_PORT_RESET |Port |20|
+|PORT_TEST |Port |21|
+|PORT_INDICATOR |Port |22|
 ### Get Port Status
 11.24.2.7
 |bmRequestType |bRequest |wValue |wIndex |wLength |Data|
@@ -175,21 +211,4 @@ status change acknowledges the change. This request format is used to clear the 
 - C_PORT_SUSPEND
 - C_PORT_OVER_CURRENT
 
-||Recipient|Valuel
-|-|-|-|
-|C_HUB_LOCAL_POWER |Hub |0|
-|C_HUB_OVER_CURRENT |Hub |1|
-|PORT_CONNECTION |Port |0|
-|PORT_ENABLE |Port |1|
-|PORT_SUSPEND |Port |2|
-|PORT_OVER_CURRENT |Port |3|
-|PORT_RESET |Port |4|
-|PORT_POWER |Port |8|                                                                                                                                                                                                                       
-|PORT_LOW_SPEED |Port |9|                                                                                                                                                                                                                   
-|C_PORT_CONNECTION |Port |16|                                                                                                                                                                                                               
-|C_PORT_ENABLE |Port |17|                                                                                                                                                                                                                   
-|C_PORT_SUSPEND |Port |18|
-|C_PORT_OVER_CURRENT |Port |19|                                                                                                                                                                                                             
-|C_PORT_RESET |Port |20|
-|PORT_TEST |Port |21|
-|PORT_INDICATOR |Port |22|
+
