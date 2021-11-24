@@ -738,15 +738,16 @@ JUST  (adjust)
 ⇟     (three lines down)
 ⇤     (start of line)
 ⇥     (end of line)
+```
 
+You need original keyboard cable and **usual PS/2 cable doesn't work**.
+```
 Mini-DIN 6P connector Pinouts:
         PS/2    TDV 5020
 Data    1   -   4
 Gnd     3   -   5
 Vcc     4   -   1
 Clock   5   -   3
-
-You need original keyboard cable and **usual PS/2 cable doesn't work**.
 ```
 </details>
 
