@@ -70,3 +70,28 @@ MAX3421E error codes:
 #define hrTIMEOUT   0x0E                 
 #define hrBABBLE    0x0F                
 ```  
+
+
+
+Line State
+----------
+https://www.usbmadesimple.co.uk/ums_3.htm
+
+|State                      |D+         |D-     |Desc       |
+|-                          |-          |-      |-          |
+|Differential '1'           |high       |low    |           |
+|Differential '0'           |low        |hight  |           |
+|Single Ended Zero (SE0)    |low        |low    |           |
+|Single Ended One (SE1)     |high       |high   |           |
+|J State: Low-speed         |low        |hight  |Differential '0'|
+|J State: Full-speed        |high       |low    |Differential '1'|
+|K State: Low-speed         |high       |low    |Differential '1'|
+|K State: Full-speed        |low        |hight  |Differential '0'|
+|Idle State: Low-speed      |low        |hight  |J State, D- pull-up |
+|Idle State: Full-speed     |high       |low    |J State, D+ pull-up |
+|Resume State               |           |       |K State|
+|Start of Packet (SOP)      |           |       |Data lines switch from idle to K state|
+|End of Packet (EOP)        |           |       |SE0 for 2 bit times followed by J state for 1 bit time|
+|Disconnect                 |           |       |SE0 for >= 2us|
+|Connect                    |           |       |Idle for 2.5us|
+|Reset                      |           |       |SE0 for >= 2.5 us|
