@@ -46,3 +46,27 @@ UsbDeviceAddress:
     0   0   0   1   0   0   1   0  12   Device on Port 2 of Hub 2
 ```
 
+
+
+Error                                                                       
+-----                                                                       
+MAX3421E error codes:                                                       
+```                                  
+/* Host error result codes, the 4 LSB's in the HRSL register */
+#define hrSUCCESS   0x00                                                                    
+#define hrBUSY      0x01                                                                    
+#define hrBADREQ    0x02                                                                    
+#define hrUNDEF     0x03                                                                       
+#define hrNAK       0x04                                                                       
+#define hrSTALL     0x05                                                                       
+#define hrTOGERR    0x06                                                      
+#define hrWRONGPID  0x07                                                      
+#define hrBADBC     0x08                                                                                   
+#define hrPIDERR    0x09                                                                                   
+#define hrPKTERR    0x0A                                                                                   
+#define hrCRCERR    0x0B                                                         
+#define hrKERR      0x0C                                                         
+#define hrJERR      0x0D                                                         
+#define hrTIMEOUT   0x0E                 
+#define hrBABBLE    0x0F                
+```  
