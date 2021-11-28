@@ -235,3 +235,37 @@ status change acknowledges the change. This request format is used to clear the 
 - C_PORT_OVER_CURRENT
 
 
+# Terms
+The following terms are defined by the USB specification
+and are included here to help facilitate this discussion:
+
+https://www.netbsd.org/gallery/presentations/bsh/2016_AsiaBSDCon/netbsd_usbp.pdf
+
+## USB function
+A USB function transmits or receives
+data or control information over the bus. Typically,
+a function is implemented as a separate peripheral
+device, but a physical package may implement multiple USB functions and an embedded hub with single USB port.
+From the viewpoint of system software, a USB
+function is same as a USB device.
+
+## USB interface
+A USB interface is a related set of endpoints that present a single feature of the USB function to the host.
+A USB function can have multiple USB interfaces
+as shown in Figure 2. All USB interfaces in a USB
+function share single USB address.
+
+## Device endpoint
+An endpoint is a uniquely identifiable
+portion of a USB device that is the terminus of a
+communication flow between the host and device.
+
+## Compound device
+A USB device that has multiple
+USB functions in it. (Figure 1)
+
+## Composite device
+A USB device that has multiple USB
+interfaces that are controlled independently of each
+other.
+
