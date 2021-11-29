@@ -95,3 +95,19 @@ https://www.usbmadesimple.co.uk/ums_3.htm
 |Disconnect                 |           |       |SE0 for >= 2us|
 |Connect                    |           |       |Idle for 2.5us|
 |Reset                      |           |       |SE0 for >= 2.5 us|
+
+
+
+# bPwrOn2PwrGood
+https://elixir.bootlin.com/linux/v5.15.4/source/drivers/usb/core/hub.h#L147
+```
+static inline unsigned hub_power_on_good_delay(struct usb_hub *hub)
+{
+	unsigned delay = hub->descriptor->bPwrOn2PwrGood * 2;
+
+	if (!hub->hdev->parent)	/* root hub */
+		return delay;
+	else /* Wait at least 100 msec for power to become stable */
+		return max(delay, 100U);
+}
+```
