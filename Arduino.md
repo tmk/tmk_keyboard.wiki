@@ -22,6 +22,10 @@ It seems that arduino-cli doesn't use Arduino IDE files. You don't have to insta
 
 https://alternativeto.net/software/minicom/?platform=linux
 
+Serial Monitor:
+
+    $ picocom -b 115200 /dev/ttyACM0
+
 ### Compile
 Build files are located under build/ in sketch directory.
 
@@ -45,6 +49,13 @@ Compile ESP8266 Arduino sketch.
     BSS    : 25144 )         - zeroed variables      (global, static) in RAM/HEAP
     Sketch uses 277664 bytes (28%) of program storage space. Maximum is 958448 bytes.
     Global variables use 27444 bytes (33%) of dynamic memory, leaving 54476 bytes for local variables. Maximum is 81920 bytes.
+
+
+Compile example with library and Upload:
+
+    $ arduino-cli compile -b arduino:avr:uno --libraries .. examples/SwitchProUSB/ -u -p /dev/ttyACM0 && conp /dev/ttyACM0
+
+
 
 ### Upload
 Upload built firmware to board.
