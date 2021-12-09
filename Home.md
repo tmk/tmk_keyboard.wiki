@@ -29,8 +29,6 @@ Keymap editor is available for TMK products. You can edit keymap and download fi
 
 
 # Build firmware
-Check this first.
-- https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md
 
 ## Build on Windows
 Don't use WinAVR with TMK anymore unless you know what you are doing and can help yourself. Instead use one of methods below.
