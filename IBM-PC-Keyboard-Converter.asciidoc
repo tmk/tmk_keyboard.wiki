@@ -488,7 +488,7 @@ Some keyboards place tricky signaling to send `AA`(BAT OK) with prity error at s
 
 TMK Converter displays it  as `ISR:AA90` on debug console.
 
-- AT host is expected to detetect its parity error and response with `FE`(Resend) or `FF`(Reset).
+- AT host is expected to detetect its parity error and response with `FE`(Resend) or `FF`(Reset) possibly.
 - XT host is expected to ignore two preceding 0 before start bit and recognize it as `AA`.
 
 The TMK converter can't handle the 'two preceding 0' in XT, it is always interpreted as AT protocol signal.
@@ -499,13 +499,11 @@ Keyboards with this feature may have incompatibility with some of converters and
 === Copam K-430
 https://deskthority.net/wiki/Copam_K-430
 
-This realizes protocol auto-switching by sending `AA` with parity error on AT protocol first. If host/converter doesn't detect and recover the error with Resend command(`FE`), the keyboard switches to XT protocol immediately and no longer receive AT command.
+This realizes protocol auto-switching by sending `AA` with parity error on AT protocol first. If host/converter doesn't detect and fails to recover the error with Resend command(`FE`), the keyboard switches to XT protocol immediately and no longer receive AT command.
 
-This keyboard can work with some of PS/2 converters in the market at least.
+This keyboard can work with a few PS/2 converters at least including TMK IBMPC converter.
 
-Sending Reset command(`FF`) doesn't work just after the parity error, the keyboard ingores it and switches to XT protocol. As of now TMK converter communicates with the keyboard on XT protocol.
-
-https://geekhack.org/index.php?topic=111510.msg3088086#msg3088086
+**Sending Reset command(`FF`) doesn't work** just after the parity error, the keyboard ingores it and switches to XT protocol.
 
 .Debug log
 [%collapsible]
@@ -526,8 +524,7 @@ ID:FFFF(XT)
 https://geekhack.org/index.php?topic=111510.msg3086764#msg3086764
 ====
 
-.Keyboard ID: None
-It emulates behaviour of AT 84-key by replying `F2` command with `FA` but no ID.
+**No Keyboard ID(AT84)** It emulates behaviour of AT 84-key by replying to `F2` command with `FA` but no ID.
 
 .Debug log
 [%collapsible]
@@ -556,7 +553,7 @@ It is not clear about how to turn it into XT protocol, XT reset is needed perhap
 
 TMK converter communicates with the keyboard on AT protocol.
 
-Keyboard ID: AB83
+**Keyboard ID: AB83**
 
 .Debug log
 [%collapsible.result]
