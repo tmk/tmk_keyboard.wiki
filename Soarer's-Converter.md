@@ -190,3 +190,6 @@ Soarers's converer is known not to completely compatible to XT protocol and some
 https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#soarers-converter-with-xt-protocol
 
 
+
+# Soarer's Logic Analyzer
+https://deskthority.net/viewtopic.php?t=4567
