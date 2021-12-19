@@ -10,7 +10,7 @@ Install VirtualBox.
 Download VM image and import from menu `File>Import Appliance...`
 
 - [Arch Linux VM image(2021-12)](https://drive.google.com/file/d/1Zmkj1kRdVj0jasdGkoLaCVRSFVnL1wy-/view?usp=sharing)
-- [ubuntu16.04 VM image](https://drive.google.com/a/tmk-kbd.com/uc?id=1Hen_EubuLGsLp-zjl3AkJD69npaYPcS2&export=download)
+
 
 Login
 -----
