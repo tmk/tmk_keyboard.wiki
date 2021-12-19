@@ -7,17 +7,22 @@ Install VirtualBox.
 
 - https://www.virtualbox.org/wiki/Downloads
 
-Import VM image from menu `File>Import Appliance...`
+Download VM image and import from menu `File>Import Appliance...`
 
-- [archlinux image](https://drive.google.com/file/d/1Zmkj1kRdVj0jasdGkoLaCVRSFVnL1wy-/view?usp=sharing)
+- [Arch Linux VM image(2021-12)](https://drive.google.com/file/d/1Zmkj1kRdVj0jasdGkoLaCVRSFVnL1wy-/view?usp=sharing)
 - [ubuntu16.04 VM image](https://drive.google.com/a/tmk-kbd.com/uc?id=1Hen_EubuLGsLp-zjl3AkJD69npaYPcS2&export=download)
 
 Login
 -----
-Start VM and login in system with username `ubuntu` and password `ubuntu`. You can use console in VirtualBox window or ssh client with IP address `127.0.0.1` and port `2222`. Use putty on Windows.
+Start VM and login in system with username `tmk` and password `tmk`. You can use console in VirtualBox window or ssh client with IP address `127.0.0.1` and port `2222`. Use putty on Windows.
 
 - http://www.putty.org/
 
+
+Download tmk_keyboard
+---------------------
+
+    $ ./tmk_keyboard_setup.sh
 
 How to build tmk
 ----------------
