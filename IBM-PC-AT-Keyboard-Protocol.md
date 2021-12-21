@@ -651,6 +651,11 @@ Scan Code Set 2:
 
 https://github.com/tmk/tmk_keyboard/blob/c6a6049bc85609b05a6502dbbed524d669b2b7a5/converter/ibmpc_usb/ibmpc_usb.c#L605-L668
 
+These key combos are interpreted as special function on PC/AT computer
+- Ctrl+Alt+Delete -> System Reset
+- Ctrl+NumLock -> Pause
+- Ctrl+ScrollLock -> Break
+
 ### System Request and Print Screen
 The 'System Request' key(0x84) was introduced on IBM PC/AT 84-key and integrated into 'Print Screen' key later on Enhanced 101-key. Alt + 'Print Screen' generates scan code 0x84.
 
