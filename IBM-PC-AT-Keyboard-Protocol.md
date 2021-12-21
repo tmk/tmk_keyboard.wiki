@@ -655,8 +655,11 @@ These key combos are interpreted as special function on PC/AT computer
 - Ctrl+Alt+Delete -> System Reset
 - Ctrl+NumLock -> Pause
 - Ctrl+ScrollLock -> Break
+- Shift+PrtSc/* -> Print Screen
+- Alt+PrtSc/* -> System Request?
 
 p.4-24 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+p.5-19 http://bitsavers.org/pdf/ibm/pc/at/1502494_PC_AT_Technical_Reference_Mar84.pdf
 
 ### System Request and Print Screen
 The 'System Request' key(0x84) was introduced on IBM PC/AT 84-key and integrated into 'Print Screen' key later on Enhanced 101-key. Alt + 'Print Screen' generates scan code 0x84.
