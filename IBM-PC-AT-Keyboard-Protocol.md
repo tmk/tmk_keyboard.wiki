@@ -17,6 +17,7 @@
     - [IBM 5576 Scan Codes Set](#ibm-5576-scan-codes-set)
     - [Translation to Set 1 of i8042](#translation-to-set-1-of-i8042)
     - [Translation to HID usages of Microsoft](#translation-to-hid-usages-of-microsoft)
+    - [Special Key Combo](#special-key-combo)
 - [Interface](#interface)
     - [Connector](#connector)
     - [Host side schematics](#host-side-schematics)
@@ -651,20 +652,11 @@ Scan Code Set 2:
 
 https://github.com/tmk/tmk_keyboard/blob/c6a6049bc85609b05a6502dbbed524d669b2b7a5/converter/ibmpc_usb/ibmpc_usb.c#L605-L668
 
-These key combos are interpreted as special function on PC/AT computer
-- Ctrl+Alt+Delete -> System Reset
-- Ctrl+NumLock -> Pause
-- Ctrl+ScrollLock -> Break
-- Shift+PrtSc/* -> Print Screen
-- Alt+PrtSc/* -> System Request?
-
-p.4-24 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-p.5-19 http://bitsavers.org/pdf/ibm/pc/at/1502494_PC_AT_Technical_Reference_Mar84.pdf
-
-### System Request and Print Screen
+#### System Request and Print Screen
 The 'System Request' key(0x84) was introduced on IBM PC/AT 84-key and integrated into 'Print Screen' key later on Enhanced 101-key. Alt + 'Print Screen' generates scan code 0x84.
 
 https://en.wikipedia.org/wiki/System_request
+
 
 ### IBM AT 84-key
 As the page below refers, this is completely subset of Code Set 3 in terms of key positions including hidden keys. It is correspond to Code Set 2 in terms of key ledgends.
@@ -1867,6 +1859,24 @@ Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://w
 |UNASSIGNED                  |UNASSIGNED  |UNASSIGNED          |E0 79               |E0 F9               |E0 64               |E0 F0 64        |
 
 </details>
+
+
+## Special Key Combo
+These key combos are interpreted as special function on PC/AT and [PC/XT](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#scan-code-special-handling) computer(BIOS).
+
+- Ctrl+Alt+Delete -> System Reset
+- Ctrl+NumLock -> Pause
+- Ctrl+ScrollLock -> Break
+- Shift+PrtSc/* -> Print Screen
+- Alt+PrtSc/* -> System Request?
+
+p.4-24 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+p.5-19 http://bitsavers.org/pdf/ibm/pc/at/1502494_PC_AT_Technical_Reference_Mar84.pdf
+
+TMK converter doesn't recognize the combos, interprets them just as normal key sequence.
+
+
+
 
 
 
