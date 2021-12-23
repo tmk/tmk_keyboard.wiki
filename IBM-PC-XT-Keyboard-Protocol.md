@@ -269,6 +269,16 @@ Key 'K'(XT:0x25, AT:0x42)
 ![](https://i.ibb.co/Q66PQrq/K-Model-F-XT.jpg)
 https://deskthority.net/viewtopic.php?p=467824#p467824
 
+### Unidentified AT/XT keyboard
+NumLock 0x45
+![](https://i.imgur.com/PU2RAce.png)
+
+Clock pulses are very very slow.
+
+https://imgur.com/a/M64wPGH
+
+https://geekhack.org/index.php?topic=115479.msg3101326#msg3101326
+
 
 ## One start bit
 ### Leading Edge DC-2014
