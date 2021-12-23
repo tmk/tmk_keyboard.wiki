@@ -681,3 +681,6 @@ Main role of the key is Keypad* and recognized as PrintScreen funtion by compute
 This key should be recognized just as Keypad* on modern computer, and it doesn't act as PrintScreen anyway.
 
 TMK converter translates the key into Keypad* on USB HID.
+
+=== Special Key Combo
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#special-key-combo
