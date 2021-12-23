@@ -683,4 +683,5 @@ This key should be recognized just as Keypad* on modern computer, and it doesn't
 TMK converter translates the key into Keypad* on USB HID.
 
 === Special Key Combo
-https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#special-key-combo
+- https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#special-key-combo
+- https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#scan-code-special-handling
