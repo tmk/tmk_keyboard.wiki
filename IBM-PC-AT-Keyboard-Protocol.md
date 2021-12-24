@@ -649,7 +649,7 @@ Scan Code Set 2:
 ```
 
 ### Exceptional Key Handling
-[Microsoft Keyboard Scan Code Specification](http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc) - Special rules of Scan Code Set 1 and 2
+[Microsoft Keyboard Scan Code Specification](https://babbage.cs.qc.cuny.edu/courses/cs345/Manuals/ms_scancode.pdf)
 
 <details><summary>Open</summary>
 
@@ -684,10 +684,10 @@ Scan Code Set 2:
  * 2) Keypad /
  *     modifiers | make                      | break
  *     ----------+---------------------------+----------------------
- *     Ohter     |                    <make> | <break>
- *     LShift    | E0 F0 12           <make> | <break>  E0 12
- *     RShift    | E0 F0 59           <make> | <break>  E0 59
- *     L+RShift  | E0 F0 12  E0 F0 59 <make> | <break>  E0 59 E0 12
+ *     Ohter     |                    E0 4A  | E0 F0 4A
+ *     LShift    | E0 F0 12           E0 4A  | E0 F0 4A E0 12
+ *     RShift    | E0 F0 59           E0 4A  | E0 F0 4A E0 59
+ *     L+RShift  | E0 F0 12  E0 F0 59 E0 4A  | E0 F0 4A E0 59 E0 12
  *
  *     Handling: These prefix/postfix codes are ignored.
  *
