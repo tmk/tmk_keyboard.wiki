@@ -2125,3 +2125,7 @@ http://bitsavers.trailing-edge.com/components/national/_appNotes/AN-0734.pdf
 - http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_AT_INTERN.TEXT
 - http://www.halicery.com/Hardware/Intel%208042%20and%208048/8042%20and%208048%20ROM%20disassemblies.html
 
+
+## Linux Keyboard Input
+- Scancodes mapping: https://wiki.archlinux.org/title/Map_scancodes_to_keycodes
+- Keycodes https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h
