@@ -10,6 +10,16 @@ https://github.com/tmk/tmk_keyboard/tree/master/converter/pc98_usb
 - [Technical DataBook - Keyboard Interface](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n355)
 - [Keyboard Interface & Commands](http://www.webtech.co.jp/company/doc/undocumented_mem/io_kb.txt)
 
+
+## Signal
+- DATA high at idle
+- ~RDY 0:Permit
+- ~RTY 0:Resend
+- ~RST 0:Reset
+
+Data format: 1 start bit, 8 data bit, odd parity, 1 stop bit
+
+
 ## Scan Codes
 ```
 ,---. ,---. ,------------------------. ,------------------------. ,------------------------.
