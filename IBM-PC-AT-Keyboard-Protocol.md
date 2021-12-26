@@ -2133,9 +2133,9 @@ http://bitsavers.trailing-edge.com/components/national/_appNotes/AN-0734.pdf
 - atkbd.c   Code Set 2 to Set 1 mapping: https://elixir.bootlin.com/linux/latest/source/drivers/input/keyboard/atkbd.c#L79
 
 
+### HID keyboard usage to Linux scan code mapping(linux/drivers/hid/hid-input.c)
 <details><summary>Open</summary>
 
-### HID keyboard usage to Linux scan code mapping(linux/drivers/hid/hid-input.c)
 ```
 linux/drivers/hid/hid-input.c
 
