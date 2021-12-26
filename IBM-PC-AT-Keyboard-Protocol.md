@@ -2128,4 +2128,6 @@ http://bitsavers.trailing-edge.com/components/national/_appNotes/AN-0734.pdf
 
 ## Linux Keyboard Input
 - Scancodes mapping: https://wiki.archlinux.org/title/Map_scancodes_to_keycodes
-- Keycodes https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h
+- Linux Scancodes(Code Set 1)
+- Linux Keycodes: https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h
+- atkbd.c   Code Set 2 to Set 1 mapping: https://elixir.bootlin.com/linux/latest/source/drivers/input/keyboard/atkbd.c#L79
