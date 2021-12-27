@@ -133,3 +133,9 @@ Currently in use:
 ```
 - pmset manual - https://gist.github.com/tmk/7b92e501457b19574cc4a79ab7cfcfd1 
 - https://en.wikipedia.org/wiki/Pmset
+
+
+
+# Keyboard tool
+## Switch Hitter
+https://web.archive.org/web/20190428204254/https://elitekeyboards.com/switchhitter.php
