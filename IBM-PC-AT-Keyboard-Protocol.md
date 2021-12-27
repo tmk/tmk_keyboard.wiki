@@ -2134,6 +2134,7 @@ http://bitsavers.trailing-edge.com/components/national/_appNotes/AN-0734.pdf
 
 
 ### HID keyboard usage to Linux scan code mapping(linux/drivers/hid/hid-input.c)
+- https://elixir.bootlin.com/linux/latest/source/drivers/hid/usbhid/usbkbd.c
 <details><summary>Open</summary>
 
 ```
