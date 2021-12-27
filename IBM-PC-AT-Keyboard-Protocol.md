@@ -2131,7 +2131,8 @@ http://bitsavers.trailing-edge.com/components/national/_appNotes/AN-0734.pdf
 - Linux Scancodes(translated to Code Set 1 + E0-prefixed)
 - Linux Keycodes: https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h
 - atkbd.c   Code Set 2 to Set 1 mapping: https://elixir.bootlin.com/linux/latest/source/drivers/input/keyboard/atkbd.c#L79
-
+- atkbd.c#atkbd_interrupt: https://elixir.bootlin.com/linux/latest/source/drivers/input/keyboard/atkbd.c#L409
+- console ioctl: https://man7.org/linux/man-pages/man4/console_ioctl.4.html
 
 ### HID keyboard usage to Linux scan code mapping(linux/drivers/hid/hid-input.c)
 - https://elixir.bootlin.com/linux/latest/source/drivers/hid/usbhid/usbkbd.c
