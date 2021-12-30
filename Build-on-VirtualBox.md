@@ -9,7 +9,7 @@ Install VirtualBox.
 
 Download VM image and import from menu `File>Import Appliance...`
 
-- [Arch Linux VM image(2021-12)](https://drive.google.com/file/d/1Zmkj1kRdVj0jasdGkoLaCVRSFVnL1wy-/view?usp=sharing)
+- [Arch Linux VM image(2021-12)](https://drive.google.com/file/d/17o4ekjUo1XcL_5WiFD-qMNNN8L-TqhwA/view?usp=sharing)
 
 Uncheck "import hard drives as vdi" option if you get error during import.
 
