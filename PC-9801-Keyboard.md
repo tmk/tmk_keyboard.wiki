@@ -6,6 +6,8 @@ https://github.com/tmk/tmk_keyboard/tree/master/converter/pc98_usb
 ## Keyboard Interface
 The converter doesn't need external pull-up resisters usually but having them on all of four lines won't hurt and can avoid unexpected behaviour at powerup phase.
 
+TODO: Check keyboard and host side schematic.
+
 # References
 - [Technical DataBook - Keyboard Protocol](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n151)
 - [Technical DataBook - Keyboard Interface](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n355)
