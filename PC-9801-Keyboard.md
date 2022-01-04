@@ -3,12 +3,16 @@ Prebuilt converter is available here: https://geekhack.org/index.php?topic=72052
 ## Firmware source code
 https://github.com/tmk/tmk_keyboard/tree/master/converter/pc98_usb
 
-
+## Keyboard Interface
+The converter doesn't need external pull-up resisters usually but having them on all of four lines won't hurt and can avoid unexpected behaviour at powerup phase.
 
 # References
 - [Technical DataBook - Keyboard Protocol](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n151)
 - [Technical DataBook - Keyboard Interface](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n355)
 - [Keyboard Interface & Commands](http://www.webtech.co.jp/company/doc/undocumented_mem/io_kb.txt)
+
+
+
 
 
 ## Signal
