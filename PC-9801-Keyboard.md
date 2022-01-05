@@ -8,6 +8,19 @@ The converter doesn't need external pull-up resisters usually but having them on
 
 TODO: Check keyboard and host side schematic.
 
+    Pin mini DIN        MCU
+    ----------------------------------
+    1  ~RST(TXD)        PD3
+    2   GND             GND
+    3  ~RDY             PD4
+    4   RXD             PD2
+    5  ~RTY             PD1
+    6   NC
+    7   NC
+    8   5V              VCC
+
+
+
 # References
 - [Technical DataBook - Keyboard Protocol](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n151)
 - [Technical DataBook - Keyboard Interface](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n355)
