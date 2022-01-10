@@ -358,3 +358,21 @@ https://support.apple.com/kb/PH25495?locale=en_US&viewlocale=en_US
 Try the above first. Go 'System Preferences -> Keyboard -> Input Sources' and replace current one with other source, for example, use 'British - PC' instead of 'British' for UK keyboard or vice versa.
 
 If this doesn't resolve your problem search the web for further infos or it is time to configure in your firmware keymap.
+
+
+## Japanese JIS keys
+TMK firmware supports all of Japnese specific keys; `無変換`(muhenkan), `変換`(henkan), `ひらがな`(hiragana), `ろ`(ro), `￥`(yen) and `全角/半角`(zenkaku/hankaku). Also Apple Mac keyboard specific keys are supported; `英数`(eisuu) and `かな`(kana). Note that `全角/半角` key is identical to Grave(`~) in US in USB HID spec and TMK firmware.
+
+TMK USB-USB converter translates `英数`(eisuu) and `かな`(kana) into `無変換` and `変換` respectively.
+
+|Key|USB HID Usage|
+|-|-|
+|無変換|MHEN (0x8B)|
+|変換|HENK (0x8A)|
+|ひらがな|KANA (0x88)|
+|ろ|RO (0x87)|
+|￥|JYEN (0x89)|
+|英数(Mac)|LANG2 (0x91)|
+|かな(Mac)|LANG1 (0x90)|
+
+See [this](https://en.wikipedia.org/wiki/Keyboard_layout#Japanese) for JIS layout vs Apple Mac layout.
