@@ -124,15 +124,15 @@ https://opensource.apple.com/source/IOHIDFamily/IOHIDFamily-606.1.7/IOHIDFamily/
 ## JIS keys in Mac OSX
 Japanese JIS USB keyboard specific keys like `無変換`(Muhenkan), `変換`(Henkan) and `ひらがな`(hiragana) are not recognized on macOS by default. And Apple Mac keyboards don't have those keys.
 
-Use keycode `LANG2` and `LANG1` in TMK keymap instead, they should work as `かな`(kana) and `英数`(eisu) key on macOS.
+Use keycode `MACE` and `MACJ` in TMK keymap instead, they should work as `かな`(kana) and `英数`(eisu) key on macOS.
 
 |Key|USB HID Usage|
 |-|-|
 |無変換(JIS)|MHEN (0x8B)|
 |変換(JIS)|HENK (0x8A)|
 |ひらがな|KANA (0x88)|
-|英数(Mac)|LANG2 (0x91)|
-|かな(Mac)|LANG1 (0x90)|
+|英数(Mac)|MACE (0x91)|
+|かな(Mac)|MACJ (0x90)|
 
 - JIS layout vs Mac layout: https://en.wikipedia.org/wiki/Keyboard_layout#Japanese
 - USB HID usages used on Mac: http://www2d.biglobe.ne.jp/~msyk/keyboard/layout/usbkeycode.html
@@ -372,8 +372,8 @@ TMK USB-USB converter translates `英数`(eisuu) and `かな`(kana) into `無変
 |ひらがな|KANA (0x88)|
 |ろ|RO (0x87)|
 |￥|JYEN (0x89)|
-|英数(Mac)|LANG2 (0x91)|
-|かな(Mac)|LANG1 (0x90)|
+|英数(Mac)|MACE (0x91)|
+|かな(Mac)|MACJ (0x90)|
 
 - See [this](https://en.wikipedia.org/wiki/Keyboard_layout#Japanese) for JIS layout vs Apple Mac layout.
 - See [this](http://www2d.biglobe.ne.jp/~msyk/keyboard/layout/usbkeycode.html) for USB HID Usages of Mac layout.
