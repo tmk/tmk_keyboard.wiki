@@ -122,13 +122,22 @@ https://opensource.apple.com/source/IOHIDFamily/IOHIDFamily-606.1.7/IOHIDFamily/
 
 
 ## JIS keys in Mac OSX
-Japanese JIS keyboard specific keys like `無変換(Muhenkan)`, `変換(Henkan)`, `ひらがな(hiragana)` are not recognized on OSX. You can use **Seil** to enable those keys, try following options.
+Japanese JIS USB keyboard specific keys like `無変換(Muhenkan)`, `変換(Henkan)` and `ひらがな(hiragana)` are not recognized on OSX by default. And Apple Mac keyboards don't have those keys.
 
-* Enable NFER Key on PC keyboard
-* Enable XFER Key on PC keyboard
-* Enable KATAKANA Key on PC keyboard
+Use keycode `LANG2` and `LANG1` in TMK keymap instead, they should work as `かな`(kana) and `英数`(eisu) key on Mac.
 
-https://pqrs.org/osx/karabiner/seil.html
+|Key|USB HID Usage|
+|-|-|
+|無変換(JIS)|MHEN (0x8B)|
+|変換(JIS)|HENK (0x8A)|
+|ひらがな|KANA (0x88)|
+|英数(Mac)|LANG2 (0x91)|
+|かな(Mac)|LANG1 (0x90)|
+
+- JIS layout vs Mac layout: https://en.wikipedia.org/wiki/Keyboard_layout#Japanese
+- USB HID usages used on Mac: http://www2d.biglobe.ne.jp/~msyk/keyboard/layout/usbkeycode.html
+
+Or you can use [Karabiner-Elements](https://karabiner-elements.pqrs.org/) to enable those keys probably.
 
 
 ## RN-42 Bluetooth doesn't work with Karabiner
