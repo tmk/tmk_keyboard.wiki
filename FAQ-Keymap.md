@@ -375,4 +375,5 @@ TMK USB-USB converter translates `英数`(eisuu) and `かな`(kana) into `無変
 |英数(Mac)|LANG2 (0x91)|
 |かな(Mac)|LANG1 (0x90)|
 
-See [this](https://en.wikipedia.org/wiki/Keyboard_layout#Japanese) for JIS layout vs Apple Mac layout.
+- See [this](https://en.wikipedia.org/wiki/Keyboard_layout#Japanese) for JIS layout vs Apple Mac layout.
+- See [this](http://www2d.biglobe.ne.jp/~msyk/keyboard/layout/usbkeycode.html) for USB HID Usages of Mac layout.
