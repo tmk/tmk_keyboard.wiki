@@ -122,9 +122,9 @@ https://opensource.apple.com/source/IOHIDFamily/IOHIDFamily-606.1.7/IOHIDFamily/
 
 
 ## JIS keys in Mac OSX
-Japanese JIS USB keyboard specific keys like `無変換(Muhenkan)`, `変換(Henkan)` and `ひらがな(hiragana)` are not recognized on OSX by default. And Apple Mac keyboards don't have those keys.
+Japanese JIS USB keyboard specific keys like `無変換`(Muhenkan), `変換`(Henkan) and `ひらがな`(hiragana) are not recognized on macOS by default. And Apple Mac keyboards don't have those keys.
 
-Use keycode `LANG2` and `LANG1` in TMK keymap instead, they should work as `かな`(kana) and `英数`(eisu) key on Mac.
+Use keycode `LANG2` and `LANG1` in TMK keymap instead, they should work as `かな`(kana) and `英数`(eisu) key on macOS.
 
 |Key|USB HID Usage|
 |-|-|
