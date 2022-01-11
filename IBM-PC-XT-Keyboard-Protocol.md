@@ -802,3 +802,5 @@ https://deskthority.net/viewtopic.php?p=458218#p458218
 Soarer's doesn't seem to support extended scan code(E0 xx).
 
 https://geekhack.org/index.php?topic=17458.msg2980542#msg2980542
+
+https://geekhack.org/index.php?topic=115479.msg3104765#msg3104765
