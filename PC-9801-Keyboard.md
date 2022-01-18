@@ -19,6 +19,18 @@ TODO: Check keyboard and host side schematic.
     7   NC
     8   5V              VCC
 
+```
+On host/converter:
+    8Pin mini DIN
+       ___ ___
+      /  |_|  \
+     / 8  7  6 \
+    | 5    4  3 |
+     \_ 2   1 _/
+       \_____/
+     (receptacle)
+```
+
 
 
 # References
