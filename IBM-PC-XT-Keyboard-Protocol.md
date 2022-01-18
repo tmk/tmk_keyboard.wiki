@@ -309,6 +309,10 @@ Note that you have to read this signaling at falling edge legitimately while oth
 https://geekhack.org/index.php?topic=17458.msg362823#msg362823
 
 
+### Unidentified AT/XT Keyboard
+Note that it has very slow clocking.
+![](https://i.imgur.com/PU2RAce.png)
+https://geekhack.org/index.php?topic=115479.msg3101326#msg3101326
 
 
 
