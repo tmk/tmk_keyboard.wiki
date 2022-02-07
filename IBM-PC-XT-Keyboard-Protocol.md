@@ -32,7 +32,7 @@ start(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
 ### Note for start(0)
-The **start(0)** bit has very tight time margin(around 5us) to read data line as Low because IBM XT Keyboard releases data line to Hi immediately after clock line falls without any wait. See waveform of IBM XT keyboard below.
+The **start(0)** bit has very tight time margin(around **5us**) to read data line as Low because IBM XT Keyboard releases data line to Hi immediately after clock line falls without any wait. See waveform of IBM XT keyboard below.
 
 The **start(0)** happens with just two machine instructions like below and the instructions take only two machine cycles of Intel 8048(2.5us/cycle) each.
 
@@ -651,6 +651,7 @@ Auto-generated ISR prologue is executed before running ISR code. To read data li
 
 You should write ISR codes elaborately and prevent calling function in ISR, or you will have to define ISR as [NAKED](https://www.nongnu.org/avr-libc/user-manual/group__avr__interrupts.html#ga8b4c7e44627db0a60d676213add42d64) with assembly.
 
+See this issue for Naked ISR concerns: https://github.com/tmk/tmk_keyboard/issues/717
 
 ## Reference code(ATMega32u4)
 https://github.com/tmk/tmk_keyboard/blob/b6cc5394b86ddc8ada190778032604257bedbf1b/tmk_core/protocol/xt_interrupt.c#L91-L135
