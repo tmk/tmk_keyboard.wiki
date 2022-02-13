@@ -40,6 +40,10 @@ You can see converted VCD data with tool like sigrok pulsview or GTKWave.
 - http://gtkwave.sourceforge.net/
 
 
+![](https://i.imgur.com/om5h8ez.png)
+
+
+
 ## Internals
 Capture record format in AVR memory(0x100-2FF):
 
