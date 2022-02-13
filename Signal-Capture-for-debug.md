@@ -27,11 +27,14 @@ format on `hid_listen`:
 ```
 
 ### Convert into VCD format
+Capture records need to be convertered into Value Change Dump data to see signal.
+
 https://en.wikipedia.org/wiki/Value_change_dump
 
     $ python3 capture2vcd.py <capture_file>
 
 or
+
     $ cat <capture_data> | python3 capture2vcd.py
 
 You can see converted VCD data with tool like sigrok pulsview or GTKWave.
