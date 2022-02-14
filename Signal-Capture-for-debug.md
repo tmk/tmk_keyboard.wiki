@@ -1,12 +1,16 @@
+**WORK_IN_PROGRESS**
+
 This is not useful if you have logic analyzer or oscilloscope.
 This is used by users without the equipments to see signal of their keyboard.
 
 
-There is IBMPC converter firmware with Signal Capture enabled.
+There are converter firmwares with Signal Capture enabled.
 
+https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/ibmpc_usb
 
+https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/pc98_usb
 
-
+    make -f Makefile.capture
 
 
 ## Capture record
