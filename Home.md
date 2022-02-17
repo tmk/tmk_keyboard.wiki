@@ -68,7 +68,6 @@ To flash firmware there are several tools you can use with keyboard or converter
 
 - dfu-programmer
 - avrdude
-- [MICROCHIP pymcuprog](#microchip-pymcuprog)
 - QMK Toolbox
 - Atmel FLIP
 
@@ -110,8 +109,6 @@ This probably works for TMK also. https://github.com/qmk/qmk_toolbox
 
 You can download from: https://github.com/qmk/qmk_toolbox/releases
 
-## MICROCHIP pymcuprog
-https://github.com/microchip-pic-avr-tools/pymcuprog
 
 ## Atmel FLIP for Windows
 
