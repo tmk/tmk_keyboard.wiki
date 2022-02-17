@@ -68,7 +68,7 @@ To flash firmware there are several tools you can use with keyboard or converter
 
 - dfu-programmer
 - avrdude
-- [MICROCHIP pymcuprog](#MICROCHIP_pymcuprog)
+- [MICROCHIP pymcuprog](#microchip-pymcuprog)
 - QMK Toolbox
 - Atmel FLIP
 
