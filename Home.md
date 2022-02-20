@@ -157,8 +157,8 @@ $ chmod +x hid_listen.mac64
 $ xattr -c hid_listen.mac64
 ```
 
-Note: You can't use QMK Toolbox for debug instead. It misses debug outputs for some reason as of 2021-09.
-Use hid_listen directly from cmd.exe, PowerShell or Terminal.
+Note: You can't use QMK Toolbox for serious debug. It misses debug outputs for some reason as of 2021-09.
+**Use hid_listen directly from cmd.exe, PowerShell or Terminal.**
 
 
 
