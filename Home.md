@@ -163,7 +163,8 @@ Note: You can't use QMK Toolbox for serious debug. It misses debug outputs for s
 
 
 ## Magic commands for debug
-`Magic` keybind is `LShift + RShift` by default on many keyboards.
+`Magic` keybind is `LShift + RShift` on many keyboards and `Power` key on ADB converter by default.
+But `Magic` keybind can be vary on each project, check `config.h` in project directory.
 
 - `Magic + H`
 Help
