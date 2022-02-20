@@ -151,6 +151,12 @@ Download:
 - Windwos: [hid_listen.exe](https://github.com/tmk/hid_listen/raw/master/binaries/hid_listen.exe)
 
 
+For Mac users, you will need run commands below in Terminal once after download `hid_listen.mac64`.
+```
+$ chmod +x hid_listen.mac64
+$ xattr -c hid_listen.mac64
+```
+
 Note: You can't use QMK Toolbox for debug instead. It misses debug outputs for some reason as of 2021-09.
 Use hid_listen directly from cmd.exe, PowerShell or Terminal.
 
