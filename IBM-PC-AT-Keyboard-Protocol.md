@@ -472,7 +472,7 @@ It starts up with Code Set 1, but some keys don't seem to be usable with Code Se
 
 - https://github.com/tmk/tmk_keyboard/pull/711
 - http://www.bitsavers.org/pdf/televideo/990/
-- Pics: https://i.imgur.com/H0fMvRu.png https://i.redd.it/7kba8rjnuoo21.jpg
+- Pics: https://i.imgur.com/H0fMvRu.png https://i.redd.it/7kba8rjnuoo21.jpg https://i.imgur.com/TFFTYHv.png
 
 Keyboard ID of other styles(AT and ASCII) is unknwon.
 ASCII style seems to use AT signal with Code Set 1: https://deskthority.net/viewtopic.php?p=427957#p427957
