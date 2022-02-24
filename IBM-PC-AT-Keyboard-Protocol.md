@@ -468,6 +468,7 @@ http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
 ### Televideo 990/995 DEC Style
 The keyboard has PS/2 connector and it supports 1, 2 and 3 code set.
+It starts up with Code Set 1, but some keys don't seem to be usable with Code Set 1 and 2.
 
 - https://github.com/tmk/tmk_keyboard/pull/711
 - http://www.bitsavers.org/pdf/televideo/990/
