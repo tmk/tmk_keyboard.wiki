@@ -4,6 +4,7 @@ http://www.cepstrum.co.jp/hobby/5v33v/5v33v.html
 https://www.ti.com/lit/an/scea035a/scea035a.pdf
 ![](https://i.imgur.com/2KwtCCc.png)
 
+[Basic Operations of CMOS Logic IC](https://toshiba.semicon-storage.com/ap-en/semiconductor/knowledge/e-learning/cmos-logic-basics/chap2/chap2-3.html)
 
 # Code Tester
 - https://rextester.com/
