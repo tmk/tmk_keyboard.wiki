@@ -1,6 +1,10 @@
 # 5V 3.3V Voltage Translation
 http://www.cepstrum.co.jp/hobby/5v33v/5v33v.html
 
+https://www.ti.com/lit/an/scea035a/scea035a.pdf
+![](https://i.imgur.com/2KwtCCc.png)
+
+
 # Code Tester
 - https://rextester.com/
 - https://pythontutor.com/
