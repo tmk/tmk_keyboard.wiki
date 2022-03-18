@@ -733,3 +733,7 @@ https://gist.github.com/tmk/fb0d3f35271596b4771495a837205859
 https://gist.github.com/tmk/e80cf735e55c86c68536decf8931c3b3
 
 https://deskthority.net/viewtopic.php?p=110621&sid=9b33a6d18da5f727dc11a615fdc207fe#p110621
+
+## QMK HHKB mod -- 4848:0001
+https://gist.github.com/tmk/415e64e71d8c6df7eea8e15c92539064
+
