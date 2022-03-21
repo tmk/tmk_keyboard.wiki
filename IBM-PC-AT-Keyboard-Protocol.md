@@ -765,7 +765,7 @@ TANDBERG DATA keyboard TDV 5020 made in Norway
 - https://i.imgur.com/VMa39Vu.jpg?1
 - https://imgur.com/a/DW9KFXk
 
-**usual PS/2 cable in the market doesn't work** with this keyboard.
+Note that **usual PS/2 cable in the market doesn't work** with this keyboard.
 Original Tandberg cable is needed, otherwise you have to make cable.
 
 ```
