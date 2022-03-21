@@ -762,8 +762,20 @@ https://www.seasip.info/VintagePC/ibm_1391406.html
 ### Tandberg TDV 5020
 TANDBERG DATA keyboard TDV 5020 made in Norway
 
-https://i.imgur.com/VMa39Vu.jpg?1
-https://imgur.com/a/DW9KFXk
+- https://i.imgur.com/VMa39Vu.jpg?1
+- https://imgur.com/a/DW9KFXk
+
+**usual PS/2 cable in the market doesn't work** with this keyboard.
+Original Tandberg cable is needed, otherwise you have to make cable.
+
+```
+Mini-DIN 6P connector Pinouts:
+        PS/2    TDV 5020
+Data    1   -   4
+Gnd     3   -   5
+Vcc     4   -   1
+Clock   5   -   3
+```
 
 <details><summary>Open</summary>
 
@@ -822,16 +834,6 @@ JUST  (adjust)
 ⇟     (three lines down)
 ⇤     (start of line)
 ⇥     (end of line)
-```
-
-You need original keyboard cable and **usual PS/2 cable doesn't work**.
-```
-Mini-DIN 6P connector Pinouts:
-        PS/2    TDV 5020
-Data    1   -   4
-Gnd     3   -   5
-Vcc     4   -   1
-Clock   5   -   3
 ```
 </details>
 
