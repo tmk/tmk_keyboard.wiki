@@ -760,7 +760,10 @@ https://www.seasip.info/VintagePC/ibm_1391406.html
 
 
 ### Tandberg TDV 5020
+TANDBERG DATA keyboard TDV 5020 made in Norway
+
 https://i.imgur.com/VMa39Vu.jpg?1
+https://imgur.com/a/DW9KFXk
 
 <details><summary>Open</summary>
 
