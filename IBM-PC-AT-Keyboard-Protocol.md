@@ -768,6 +768,7 @@ TANDBERG DATA keyboard TDV 5020 made in Norway
 Note that **usual PS/2 cable in the market doesn't work** with this keyboard.
 Original Tandberg cable is needed, otherwise you have to make cable.
 
+TDV 5020 has Mini-DIN 6P female connector on back side and the connector pinouts are diffrent from PS/2 standard.
 ```
 Mini-DIN 6P connector Pinouts:
         PS/2    TDV 5020
