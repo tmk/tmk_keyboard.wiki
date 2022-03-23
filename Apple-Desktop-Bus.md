@@ -7,6 +7,14 @@ This can trasnlate Apple ADB keyboard/mouse protocol to USB, you can use it to p
 - Prebuilt TMK ADB-USB converter: https://geekhack.org/index.php?topic=72052.0
 
 
+Pull-up Resistor
+----------------
+You must have an external pull-up resistor(1K Ohm) between VCC(5V) and DATA(PD0) line.
+
+1K ohm is strongly recommended.
+You may use 4.7K, ~~10K~~ or any of 1K-~~10K~~ Ohm resister, if you don't have 1K in hand. It won't work with longer curled cable or daisy-chained multiple devices.  See this issue. https://github.com/tmk/tmk_keyboard/issues/683
+
+EDIT: 10k Ohm didn't work for Turbo Mouse 5 with vintage coiled ADB cable, which is expected to have quite a bit capacitance. 4.7k did work. 2022-03-23
 
 
 Address Resolution
