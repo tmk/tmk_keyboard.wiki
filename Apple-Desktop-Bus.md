@@ -405,6 +405,8 @@ https://deskthority.net/wiki/images/1/1a/Apple_M0115_top.jpg
 `-----------------------------------------------------------' `-----------' `---------------'
 * Power key scan code 7F7F is translated into 7F by TMK converter
 ```
+
+M0115D German: https://imgur.com/a/6FhnkSP
 </details>
 
 ## Apple Extended Keyboard II ISO specific keys:
