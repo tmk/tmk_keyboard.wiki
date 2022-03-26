@@ -516,11 +516,13 @@ https://deskthority.net/viewtopic.php?p=105161#p105161
 There is Technical Reference on bitsavers.org.
 http://bitsavers.org/pdf/ibm/pc/rt/75X0232_RT_PC_Technical_Reference_Volume_1_Jun87.pdf
 
+https://archive.org/details/bitsavers_ibmpcrt75XferenceVolume1Jun87_19098532/page/n481/mode/1up
+
 Command F2 and ED(p.9-5):
 
 |Command|Description|
 |-|-|
-|F2 | Read ID: Respond with X'BFBO'. |
+|F2 | Read ID: Respond with X'BFB0'. |
 |ED |Set LED indicator: The LED indicators are set according to bits 5, 6, 7 of the subsequent byte.|
 
 |Bit|LED|
