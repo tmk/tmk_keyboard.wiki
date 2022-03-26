@@ -398,8 +398,8 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#ibm-5576-co
 
 ====
 
-===== IBM RT
-===== 101-key/102-key
+
+===== IBM 101/2-key Terminal and IBM RT
 [%collapsible]
 ====
 ```
