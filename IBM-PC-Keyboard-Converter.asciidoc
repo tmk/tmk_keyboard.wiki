@@ -399,7 +399,7 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#ibm-5576-co
 ====
 
 
-===== IBM 101/2-key Terminal and IBM RT
+===== IBM Terminal 101-key/102-key and IBM RT
 [%collapsible]
 ====
 ```
