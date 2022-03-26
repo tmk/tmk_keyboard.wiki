@@ -433,6 +433,7 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#ibm-5576-co
 `-----'   `---------------------------------------'   `-----' `-----------' `---------------'
 ```
 - https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#ibm-terminal-101-key102-key
+- https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#ibm-rt-keyboardcode-set-3
 ====
 
 
