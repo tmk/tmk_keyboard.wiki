@@ -532,6 +532,10 @@ Command F2 and ED(p.9-5):
 |6 |Caps lock|
 |7 |Scroll lock |
 
+## BFB1
+IBM RT keyboard with CodeSet 3.
+https://github.com/tmk/tmk_keyboard/issues/723#issuecomment-1079764826
+
 ## 00
 All PS/2 Mouses send AA 00 at startup and responds with *one-byte* `00` to F2 command.
 
