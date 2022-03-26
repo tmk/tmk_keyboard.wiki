@@ -513,7 +513,8 @@ It takes long to response commands and its num lock and caps lock LEDs are swapp
 
 https://deskthority.net/viewtopic.php?p=105161#p105161
 
-There is Technical Reference on bitsavers.org.
+IBM RT PC Hardwahre Technical Reference:
+
 http://bitsavers.org/pdf/ibm/pc/rt/75X0232_RT_PC_Technical_Reference_Volume_1_Jun87.pdf
 
 https://archive.org/details/bitsavers_ibmpcrt75XferenceVolume1Jun87_19098532/page/n481/mode/1up
