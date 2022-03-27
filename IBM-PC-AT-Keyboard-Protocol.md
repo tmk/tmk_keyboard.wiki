@@ -533,7 +533,7 @@ Command F2 and ED(p.9-5):
 |7 |Scroll lock |
 
 ## BFB1
-IBM RT keyboard with CodeSet 3.
+### IBM RT Keyboard(Code Set 3) ISO layout
 https://github.com/tmk/tmk_keyboard/issues/723#issuecomment-1079764826
 
 ## 00
