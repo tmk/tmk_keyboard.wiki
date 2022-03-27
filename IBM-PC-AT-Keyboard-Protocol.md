@@ -540,6 +540,9 @@ Command F2 and ED(p.9-5):
 ### IBM RT Keyboard(Code Set 3) ISO layout
 https://github.com/tmk/tmk_keyboard/issues/723#issuecomment-1079764826
 
+https://user-images.githubusercontent.com/48164352/160263774-c41bd622-53fb-4b70-8d9c-29e0e7bc5b81.jpeg
+
+
 ## 00
 All PS/2 Mouses send AA 00 at startup and responds with *one-byte* `00` to F2 command.
 
