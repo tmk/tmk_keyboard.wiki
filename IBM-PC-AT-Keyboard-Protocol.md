@@ -486,16 +486,18 @@ https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850741943
 http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
 ## BFBF
-### IBM Terminal Keyboards(Code Set 3)
-ID can be configured with DIP swithes or pins.
+### IBM Terminal 122-key
+Code Set 3. ID can be configured with DIP swithes or pins.
+
 http://www.seasip.info/VintagePC/ibm_1390876.html
+
 http://www.seasip.info/VintagePC/ibm_6110344.html
 
 ## 7F7F
-### IBM Terminal 101 1394204
-https://github.com/tmk/tmk_keyboard/issues/687
+### IBM Terminal 101-key
+Code Set 3: https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-Keyboard-Converter#ibm-terminal-101-key102-key-and-ibm-rt
 
-https://user-images.githubusercontent.com/7271421/120397187-1f8f4500-c338-11eb-935e-376645d7354b.jpg
+1394204: https://github.com/tmk/tmk_keyboard/issues/687
 
 It doesn't seem to be configurable of keyboard ID.
 
@@ -506,7 +508,9 @@ It doesn't support F0 command and always uses Code Set 3.
 https://github.com/tmk/tmk_keyboard/issues/687#issuecomment-852610160
 
 ## BFB0
-### IBM RT Keyboard(Code Set 3)
+### IBM RT Keyboard
+Code Set 3: https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-Keyboard-Converter#ibm-terminal-101-key102-key-and-ibm-rt
+
 https://deskthority.net/viewtopic.php?p=105422#p105422
 
 It takes long to response commands and its num lock and caps lock LEDs are swapped.
