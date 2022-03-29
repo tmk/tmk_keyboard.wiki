@@ -17,6 +17,10 @@ You may use 4.7k, ~~10k~~ or any of 1k-4.7k~~10k~~ Ohm resister, if you don't ha
 EDIT: 10k Ohm didn't work for Turbo Mouse 5 with vintage coiled ADB cable, which is expected to have quite a bit capacitance. 4.7k did work. 2022-03-23
 
 
+![](https://i.imgur.com/4lNBxg8.png)
+
+
+
 Address Resolution
 ==================
 - ADB Manager: https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/ADB_Manager.pdf
