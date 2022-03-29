@@ -21,7 +21,7 @@ Some mouses required 4.7k ohm and didn't work with 10k pull-up.
 https://geekhack.org/index.php?topic=14290.msg3117619#msg3117619
 
 
-Apple IIGS ADB interface has 470 ohm pull-up resistor.
+Griffin iMate and Apple IIGS ADB interface have 470 ohm pull-up resistor.
 ![](https://i.imgur.com/4lNBxg8.png)
 https://downloads.reactivemicro.com/Apple%20II%20Items/Hardware/IIgs/Schematic/
 
