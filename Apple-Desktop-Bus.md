@@ -17,8 +17,15 @@ You may use 4.7k, ~~10k~~ or any of 1k-4.7k~~10k~~ Ohm resister, if you don't ha
 EDIT: 10k Ohm didn't work for Turbo Mouse 5 with vintage coiled ADB cable, which is expected to have quite a bit capacitance. 4.7k did work. 2022-03-23
 
 
-![](https://i.imgur.com/4lNBxg8.png)
+Some mouses required 4.7k ohm and didn't work with 10k pull-up.
+https://geekhack.org/index.php?topic=14290.msg3117619#msg3117619
 
+
+Apple IIGS ADB interface has 470 ohm pull-up resistor.
+![](https://i.imgur.com/4lNBxg8.png)
+https://downloads.reactivemicro.com/Apple%20II%20Items/Hardware/IIgs/Schematic/
+
+Apple Desktop Bus Mouse II(BCGM2706) seems to have 1k ohm pull-up.
 
 
 Address Resolution
