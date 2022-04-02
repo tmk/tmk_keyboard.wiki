@@ -1,5 +1,14 @@
 https://www.usb.org/sites/default/files/hut1_22.pdf
 
+https://usb.org/sites/default/files/hut1_3_0.pdf
+
+Terminology:
+- Selectors (Sel)
+- On/Off Controls (OOC)
+- Momentary Controls (MC)
+- One-Shot Controls (OSC) 
+
+
 # Keyboard Keypad Page (0x07)
 |Usage_ID       |Usage_Name                         |Usage_Type |AT-101  |PC-AT |Mac    |Unix   |Boot        |
 |-              |-                                  |-          |-       |-     |-      |-      |-           |
@@ -344,3 +353,31 @@ Windowing environment key, examples are Microsoft®RIGHT WIN key, Macintosh®RIG
 |05          |Kana               |OOC            |Indicates that Kana mode is enabled.      |
 |06          |Power              |OOC            |Indicates that the device is powered.|
 |07          |Shift              |OOC            |Indicates that the Shift function is enabled.| 
+
+
+# Button Page (0x09)
+-  Button 1, Primary Button. Used for object selecting, dragging, and double click activation. On MacOS, this is
+the only button. Microsoft operating systems call this a logical left button, because it is not necessarily physically
+located on the left of the pointing device.
+
+- Button 2, Secondary Button. Used by newer graphical user interfaces to browse object properties. Exposed by
+systems to applications that typically assign application-specific functionality.
+
+- Button 3, Tertiary Button. Optional control. Exposed to applications, but seldom assigned functionality due to
+prevalence of two and one button devices.
+
+- Buttons 4 – 255. As the button number increases, its significance as a selector decreases.
+
+Button mapping on major OS:
+
+|Usage ID   |Usage Name                     |Linux/xorg                     |Windows        |MacOS      |
+|-          |-                              |-                              |-              |-          |
+|00         |No Button Pressed              |                               |               |           |
+|01         |Button 1 (primary/trigger)     |button 1(Left)                 |Left           |           |
+|02         |Button 2 (secondary)           |button 3(Right)                |Right          |           |
+|03         |Button 3 (tertiary)            |button 2(Middle)               |Middle         |           |
+|04         |Button 4                       |button 8(Browser Back)         |Browser Back   |           |
+|05         |Button 5                       |button 9(Browser Forward)      |Browser Forward|           |
+|06         |Button 6                       |button 10(???)                 |???            |           |
+|07         |Button 7                       |button 11(???)                 |???            |           |
+|08         |Button 8                       |button 12(???)                 |???            |           |
