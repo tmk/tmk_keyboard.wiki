@@ -31,12 +31,16 @@ Apple Desktop Bus Mouse II(BCGM2706) seems to have 1k ohm pull-up.
 Address Resolution
 ==================
 - ADB Manager: https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/ADB_Manager.pdf
+- Mac OS X: https://github.com/apple-oss-distributions/IOADBFamily/blob/IOADBFamily-6/IOADBBus/IOADBController.cpp#L278
+
+
+## TMK ADB-USB Converter implementation
 - TMK implementation: https://github.com/tmk/tmk_keyboard/blob/master/converter/adb_usb/matrix.c
 
-## Device Scan
+### Device Scan
 At startup read Register3 from all address of 0 to 15 with `device_scan()`.
 
-## Keyboard
+### Keyboard
 Check default address for keyboard 2 in `matrix_init()`.
 
 1. Get Handler ID and info from Register3 of Address2.
@@ -44,7 +48,7 @@ Check default address for keyboard 2 in `matrix_init()`.
 3. Try to set EXTENDED handler on Address2.
 4. Get and check Handler ID from Register7(Appliance) to support media key.
 
-## Mouse
+### Mouse
 Check default address for mouse 3 with `mouse_init()` every 1 second.
 
 1. Get Handler ID and info from Register3 of Address3.
