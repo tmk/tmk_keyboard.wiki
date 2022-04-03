@@ -257,7 +257,7 @@ millisecond reset pulse. Your application should never send the SendReset comman
 
 Keyboard Protocol
 -----------------
-References:
+Mac OS X driver:
 https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboard-239.1/AppleADBKeyboard.cpp
 
 ### Keyboard Data(Register0)
@@ -342,6 +342,15 @@ Belkin ADB-USB adapter: 8.34 ms
 Since this isn't for gaming, I'd say 11.5 ms is a good level. Clearly lower values are risky.
 ```
 https://geekhack.org/index.php?topic=14290.msg1070139#msg1070139
+
+
+Mouse Protocol
+--------------
+Mac OS X driver:
+https://github.com/apple-oss-distributions/AppleADBMouse/blob/AppleADBMouse-212/AppleADBMouse.cpp
+
+### Device specific driver
+https://github.com/tmk/tmk_keyboard/issues/725
 
 
 
