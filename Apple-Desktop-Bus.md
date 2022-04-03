@@ -255,8 +255,11 @@ millisecond reset pulse. Your application should never send the SendReset comman
 |FD|Change address if activated|
 |00|Change address and field|
 
-Keyboard Registers
-------------------
+Keyboard Protocol
+-----------------
+References:
+https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboard-239.1/AppleADBKeyboard.cpp
+
 ### Keyboard Data(Register0)
 
     This 16bit data can contains two keycodes and two released flags.
