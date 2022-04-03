@@ -34,8 +34,8 @@ Address Resolution
 - Mac OS X: https://github.com/apple-oss-distributions/IOADBFamily/blob/IOADBFamily-6/IOADBBus/IOADBController.cpp#L278
 
 
-## TMK ADB-USB Converter implementation
-- TMK implementation: https://github.com/tmk/tmk_keyboard/blob/master/converter/adb_usb/matrix.c
+## TMK implementation
+- https://github.com/tmk/tmk_keyboard/blob/master/converter/adb_usb/matrix.c
 
 ### Device Scan
 At startup read Register3 from all address of 0 to 15 with `device_scan()`.
