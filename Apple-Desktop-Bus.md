@@ -629,6 +629,15 @@ ADB female socket from the front:
 
 Resources
 =========
+### ADB drivers on Mac OS X
+10.5 is the last version that includes ADB driver codes. 
+
+- https://opensource.apple.com/releases/
+- https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboard-239.1/AppleADBKeyboard.cpp
+- https://github.com/apple-oss-distributions/AppleADBMouse/blob/AppleADBMouse-212/AppleADBMouse.cpp
+- https://github.com/apple-oss-distributions/IOADBFamily/tree/IOADBFamily-6/IOADBBus
+
+
 ### ADB - The Untold Story: Space Aliens Ate My Mouse
 - http://developer.apple.com/legacy/mac/library/#technotes/hw/hw_01.html
 ### ADB Manager
