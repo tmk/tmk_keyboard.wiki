@@ -27,6 +27,8 @@ https://downloads.reactivemicro.com/Apple%20II%20Items/Hardware/IIgs/Schematic/
 
 Apple Desktop Bus Mouse II(BCGM2706) seems to have 1k ohm pull-up.
 
+Kensington Turbo Mouse 5 has no pull-up resistor, internal pull-up only?
+
 
 Address Resolution
 ==================
