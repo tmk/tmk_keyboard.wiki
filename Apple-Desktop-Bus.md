@@ -21,10 +21,12 @@ Some mouses required 4.7k ohm and didn't work with 10k pull-up.
 https://geekhack.org/index.php?topic=14290.msg3117619#msg3117619
 
 
+### Host side
 Griffin iMate and Apple IIGS ADB interface have 470 ohm pull-up resistor.
 ![](https://i.imgur.com/4lNBxg8.png)
 https://downloads.reactivemicro.com/Apple%20II%20Items/Hardware/IIgs/Schematic/
 
+### Peripheral side
 Apple Desktop Bus Mouse II(BCGM2706) seems to have 1k ohm pull-up.
 
 Kensington Turbo Mouse 5 has no pull-up resistor, internal pull-up only?
