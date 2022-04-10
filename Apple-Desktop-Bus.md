@@ -653,6 +653,7 @@ Resources
 - https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboard-239.1/AppleADBKeyboard.cpp
 - https://github.com/apple-oss-distributions/AppleADBMouse/blob/AppleADBMouse-212/AppleADBMouse.cpp
 - https://github.com/apple-oss-distributions/IOADBFamily/tree/IOADBFamily-6/IOADBBus
+- https://github.com/apple-oss-distributions/AppleADBButtons/tree/AppleADBButtons-300
 
 
 ### ADB - The Untold Story: Space Aliens Ate My Mouse
