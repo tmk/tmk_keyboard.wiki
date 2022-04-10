@@ -647,7 +647,7 @@ ADB female socket from the front:
 Resources
 =========
 ### ADB drivers on Mac OS X
-10.5 is the last version that includes ADB driver codes. 
+10.5.8 is the last version that includes ADB driver codes. 
 
 - https://opensource.apple.com/releases/
 - https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboard-239.1/AppleADBKeyboard.cpp
