@@ -12,12 +12,15 @@ Pull-up Resistor
 You must have an external pull-up resistor(1K Ohm) between VCC(5V) and DATA(PD0) line.
 
 1K ohm is strongly recommended.(470 ohm is more legitimate? see below.)
+
 You may use any of 1k-4.7k~~10k~~ Ohm resister, if you don't have 1k in hand. It won't work in some cases like longer curled cable or daisy-chained multiple devices. See this issue. https://github.com/tmk/tmk_keyboard/issues/683
 
-EDIT: 10k Ohm didn't work for Turbo Mouse 5 with vintage coiled ADB cable, which is expected to have quite a bit capacitance. 4.7k did work. 2022-03-23
 
-Some mouses required 4.7k ohm and didn't work with 10k pull-up.
-https://geekhack.org/index.php?topic=14290.msg3117619#msg3117619
+- 4.7k didn't work with daisy-chained multiple devices: https://github.com/tmk/tmk_keyboard/issues/683#issuecomment-850190574
+
+- Some mouses required 4.7k ohm and didn't work with 10k pull-up. https://geekhack.org/index.php?topic=14290.msg3117619#msg3117619
+
+- 10k Ohm didn't work for Turbo Mouse 5 with vintage coiled ADB cable, which is expected to have quite a bit capacitance. 4.7k did work. Note that 4.7k won't work when multiple devices are connected. See above.
 
 
 ### Host side
