@@ -117,8 +117,10 @@ R: 1K Ohm resistor
 
 https://github.com/tmk/tmk_keyboard/issues/71
 
-### Low value resistor like 100 Ohm doesn't work.
-https://geekhack.org/index.php?topic=14290.msg2903590#msg2903590
+### Pull-up for ADB converter
+Check this. https://github.com/tmk/tmk_keyboard/wiki/Apple-Desktop-Bus#pull-up-resistor
+
+Low value resistor like 100 Ohm doesn't work. https://geekhack.org/index.php?topic=14290.msg2903590#msg2903590
 
 
 ## Arduino Micro's pin naming is confusing
