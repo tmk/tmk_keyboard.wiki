@@ -62,6 +62,7 @@ Mouse protocols(handler ID) below are curretnly supported by TMK.
 
 https://github.com/tmk/tmk_keyboard/issues/725
 
+Wierdness of Two-button mouses: https://github.com/tmk/tmk_keyboard/issues/724
 
 
 Address Resolution
