@@ -44,6 +44,26 @@ Apple Desktop Bus Mouse II(BCGM2706) seems to have 1k ohm pull-up.
 Kensington Turbo Mouse 5 has no pull-up resistor, internal pull-up only?
 
 
+
+Mouse
+-----
+Mouse protocols(handler ID) below are curretnly supported by TMK.
+
+- Apple Classic Mouse protocol (1, 2)
+- Apple Extended Mouse protocol (4)
+- Kensington Turbo Mouse 5 #64210 and Thinking Mouse (0x32)
+- Macally 2-button Mouse (0x42) 
+- Logitech MouseMan/TrackMan Proprietary protocol (0x4C*)
+- Logitech MouseMan/TrackMan Extended protocol (0x4D*)
+- Micrspeed MacTrac (0x2F, 0x5F) - Not confirmed
+- Contour Design Countour Mouse (0x66) - Not confirmed
+- Mouse Systems A3 Mouse/Trackball (0x03) - Not confirmed
+- CH Products Tracball Pro/DT225 (0x42) - Not confirmed
+
+https://github.com/tmk/tmk_keyboard/issues/725
+
+
+
 Address Resolution
 ==================
 - ADB Manager: https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/ADB_Manager.pdf
