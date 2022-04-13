@@ -288,6 +288,8 @@ millisecond reset pulse. Your application should never send the SendReset comman
 |7|Appliance|
 |8-15|Soft Address|
 
+Default address 0 is used by the ADB host; addresses 8 through 15 are used as locations for locating devices dynamically.
+
 ### Handler ID
 |ID|Description|
 |--|-----------|
