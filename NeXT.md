@@ -1,3 +1,19 @@
+# NeXT Keyboard Protocol
+
+- https://web.archive.org/web/20040210004233/68k.org/~degs/nextkeyboard.html
+- https://learn.adafruit.com/usb-next-keyboard-with-arduino-micro/research
+
+
+# Pinout
+```
+       _____
+GND  / 5   4 \  Power SW
+OUT | 3     2 | IN
+     |     1 |  VCC
+      `-----'
+```
+![](https://archive.ph/yqzKJ/6a0c2cefbeb6913d0adea9c1692bbacc36b9d022.png)
+
 
 # NeXT Keyboard Protocol Signal
 57.25us per unit 
