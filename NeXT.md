@@ -1,7 +1,7 @@
 
 # NeXT Keyboard Protocol Signal
-57.25us per unit
-
+57.25us per unit 
+- https://github.com/tmk/tmk_keyboard/issues/704
 
 ## Keyboard to Host
 ### IDLE
