@@ -14,6 +14,8 @@ OUT | 3     2 | IN
 ```
 ![](https://archive.ph/yqzKJ/6a0c2cefbeb6913d0adea9c1692bbacc36b9d022.png)
 
+Power button signal line is normally high and is pulled to ground when pressed.
+
 
 # NeXT Keyboard Protocol Signal
 57.25us per unit 
