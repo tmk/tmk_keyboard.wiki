@@ -1,14 +1,8 @@
 # NeXT Keyboard Converter
 - Code: https://github.com/tmk/tmk_keyboard/tree/master/converter/next_usb
-- NeXT Keyboard: https://deskthority.net/wiki/NeXT
 
 You can support this project by buying prebuilt NeXT Keyboard Converter.
 - Prebuilt converter: https://geekhack.org/index.php?topic=72052.0
-
-# NeXT Keyboard Protocol
-
-- https://web.archive.org/web/20040210004233/68k.org/~degs/nextkeyboard.html
-- https://learn.adafruit.com/usb-next-keyboard-with-arduino-micro/research
 
 
 # Pinout
@@ -27,7 +21,12 @@ PSW:  Power key
 Power key line is normally high and is pulled to ground when pressed.
 
 
+
+
 # NeXT Keyboard Protocol
+- https://web.archive.org/web/20040210004233/68k.org/~degs/nextkeyboard.html
+- https://learn.adafruit.com/usb-next-keyboard-with-arduino-micro/research
+
 ## Signal timing
 57.25us per unit 
 - https://github.com/tmk/tmk_keyboard/issues/704
@@ -124,3 +123,6 @@ Power key line is normally high and is pulled to ground when pressed.
 `---------------------------------------------------------' `-----------' `---------------'
 *: pseudo scan code
 ```
+
+# Resources
+- NeXT Keyboard: https://deskthority.net/wiki/NeXT
