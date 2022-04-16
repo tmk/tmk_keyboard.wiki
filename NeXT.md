@@ -4,8 +4,21 @@
 You can support this project by buying prebuilt NeXT Keyboard Converter.
 - Prebuilt converter: https://geekhack.org/index.php?topic=72052.0
 
+## Wiring
+Connections to ATmega32U4/U2
 
-# Pinout
+    FROM(Pin3): PD0
+    TO(Pin2):   PD1
+    PSW(Pin4):  PD4
+    GND(Pin5):  GND
+    VCC(Pin1):  VCC
+
+
+# NeXT Keyboard non-ADB
+ https://deskthority.net/wiki/NeXT
+
+
+## Pinout
 ```
         _____
  GND  / 5   4 \  PSW 
@@ -19,7 +32,6 @@ PSW:  Power key
 ![](https://archive.ph/yqzKJ/6a0c2cefbeb6913d0adea9c1692bbacc36b9d022.png)
 
 Power key line is normally high and is pulled to ground when pressed.
-
 
 
 
