@@ -12,6 +12,14 @@ For prebuilt TMK NeXT Keyboard Converter:
 http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?next_usb
 
 
+## Firmware Build
+
+    make -f Makefile.unimap clean
+    make -f Makefile.unimap
+    make -f Makefile.unimap dfu
+
+Edit `MCU` in Makefile for your own DIY converter. 
+
 ## Wiring
 Connections to ATmega32U2/U4
 
