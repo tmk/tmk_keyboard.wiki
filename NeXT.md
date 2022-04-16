@@ -1,4 +1,6 @@
 # NeXT Keyboard Converter
+With this converter you can use NeXT keyboard(non-ADB) on modern computer.
+
 - Code: https://github.com/tmk/tmk_keyboard/tree/master/converter/next_usb
 
 You can support this project by buying prebuilt TMK NeXT Keyboard Converter.
