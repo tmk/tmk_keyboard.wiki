@@ -1,7 +1,9 @@
 # NeXT Keyboard Converter
 - Code: https://github.com/tmk/tmk_keyboard/tree/master/converter/next_usb
-- Prebuild converter: https://geekhack.org/index.php?topic=72052.0
 - NeXT Keyboard: https://deskthority.net/wiki/NeXT
+
+You can support this project by buying prebuilt NeXT Keyboard Converter.
+- Prebuilt converter: https://geekhack.org/index.php?topic=72052.0
 
 # NeXT Keyboard Protocol
 
