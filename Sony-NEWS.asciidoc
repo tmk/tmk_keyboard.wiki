@@ -85,10 +85,10 @@ SONY NEWS NWP-5461
 
 == Protocol
 
-NEWS keyboard protocol is a usual asynchronous serial communication. You can receive data from the keyboard easily with UART of micro controller.
+NEWS protocol is a usual asynchronous serial communication. You can receive data from the keyboard easily with UART of micro controller.
 
 - TTL level
-- 9600bps
+- 9600bps(keyboard) / 1200bps(mouse)
 - 1-start bit
 - 8-data bit
 - non-parity
