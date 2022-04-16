@@ -4,6 +4,17 @@
 You can support this project by buying prebuilt TMK NeXT Keyboard Converter.
 - Prebuilt converter: https://geekhack.org/index.php?topic=72052.0
 
+
+## Wiring
+Connections to ATmega32U2/U4
+
+    FROM(Pin3): PD0
+    TO(Pin2):   PD1
+    PSW(Pin4):  PD4
+    GND(Pin5):  GND
+    VCC(Pin1):  VCC
+
+
 ## Keymap Editor
 You can remap keys with Keymap Editor.
 
@@ -20,14 +31,6 @@ http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?next_usb
 
 Edit `MCU` in Makefile for your own DIY converter. 
 
-## Wiring
-Connections to ATmega32U2/U4
-
-    FROM(Pin3): PD0
-    TO(Pin2):   PD1
-    PSW(Pin4):  PD4
-    GND(Pin5):  GND
-    VCC(Pin1):  VCC
 
 
 # NeXT Keyboard non-ADB
