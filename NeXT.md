@@ -17,9 +17,11 @@ OUT | 3     2 | IN
 Power button signal line is normally high and is pulled to ground when pressed.
 
 
-# NeXT Keyboard Protocol Signal
+# NeXT Keyboard Protocol
+## Signal timing
 57.25us per unit 
 - https://github.com/tmk/tmk_keyboard/issues/704
+- https://journal.spencerwnelson.com/entries/nextkb.html
 
 ## Keyboard to Host
 ### IDLE
