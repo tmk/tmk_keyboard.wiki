@@ -1,11 +1,18 @@
 # NeXT Keyboard Converter
 - Code: https://github.com/tmk/tmk_keyboard/tree/master/converter/next_usb
 
-You can support this project by buying prebuilt NeXT Keyboard Converter.
+You can support this project by buying prebuilt TMK NeXT Keyboard Converter.
 - Prebuilt converter: https://geekhack.org/index.php?topic=72052.0
 
+## Keymap Editor
+You can remap keys with Keymap Editor.
+
+For prebuilt TMK NeXT Keyboard Converter:
+http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?next_usb
+
+
 ## Wiring
-Connections to ATmega32U4/U2
+Connections to ATmega32U2/U4
 
     FROM(Pin3): PD0
     TO(Pin2):   PD1
