@@ -1,3 +1,7 @@
+# NeXT Keyboard Converter
+- Code: https://github.com/tmk/tmk_keyboard/tree/master/converter/next_usb
+- Prebuild converter: https://geekhack.org/index.php?topic=72052.0
+
 # NeXT Keyboard Protocol
 
 - https://web.archive.org/web/20040210004233/68k.org/~degs/nextkeyboard.html
@@ -6,15 +10,18 @@
 
 # Pinout
 ```
-       _____
-GND  / 5   4 \  Power SW
-OUT | 3     2 | IN
-     |     1 |  VCC
-      `-----'
+        _____
+ GND  / 5   4 \  PSW 
+FROM | 3     2 | TO
+      |     1 |  VCC 
+       `-----'
+FROM: keyboard to computer
+TO:   computer to keyboard
+PSW:  Power key
 ```
 ![](https://archive.ph/yqzKJ/6a0c2cefbeb6913d0adea9c1692bbacc36b9d022.png)
 
-Power button signal line is normally high and is pulled to ground when pressed.
+Power key line is normally high and is pulled to ground when pressed.
 
 
 # NeXT Keyboard Protocol
