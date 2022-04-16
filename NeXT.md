@@ -19,19 +19,37 @@ Connections to ATmega32U4/U2
 
 
 ## Pinout
-```
-        _____
- GND  / 5   4 \  PSW 
-FROM | 3     2 | TO
-      |     1 |  VCC 
-       `-----'
-FROM: keyboard to computer
-TO:   computer to keyboard
-PSW:  Power key
-```
+### Socket
+            _____
+     GND  / 5   4 \  PSW 
+    FROM | 3     2 | TO
+          |     1 |  VCC 
+           `-----'
+    FROM: keyboard to computer
+    TO:   computer to keyboard
+    PSW:  Power key
+
 ![](https://archive.ph/yqzKJ/6a0c2cefbeb6913d0adea9c1692bbacc36b9d022.png)
 
 Power key line is normally high and is pulled to ground when pressed.
+
+
+### Cable connector inside keyboard case
+
+    +-----+
+    |Black|\
+    |Green|-\
+    |Yello|--\--------  to computer via Mini-Din 5 plug
+    |Orang|--/--------
+    |Red  |-/
+    |Brown|/
+    +-----+
+    Black:  FG
+    Green:  GND
+    Yellow: PSW(Power key)
+    Orange: FROM Keyboard
+    Red:    TO Keyboard
+    Brown:  VCC
 
 
 
