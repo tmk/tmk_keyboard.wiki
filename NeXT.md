@@ -34,7 +34,7 @@ Connections to ATmega32U4/U2
 Power key line is normally high and is pulled to ground when pressed.
 
 
-### Cable connector inside keyboard case
+### Cable inside keyboard
 
     +-----+
     |Black|\
