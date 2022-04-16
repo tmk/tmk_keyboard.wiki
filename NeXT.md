@@ -16,9 +16,7 @@ Connections to ATmega32U2/U4
 
 
 ## Keymap Editor
-You can remap keys with Keymap Editor.
-
-For prebuilt TMK NeXT Keyboard Converter:
+You can remap keys with Keymap Editor for prebuilt TMK NeXT Keyboard Converter.
 
 http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?next_usb
 
@@ -29,8 +27,9 @@ http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?next_usb
     make -f Makefile.unimap
     make -f Makefile.unimap dfu
 
-Edit `MCU` in Makefile for your own DIY converter. 
+Edit `MCU` in Makefile for your own DIY converter.
 
+For prebuilt TMK NeXT Keyboard Converter you can use Keymap Editor.
 
 
 # NeXT Keyboard non-ADB
