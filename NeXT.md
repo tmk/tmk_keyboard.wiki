@@ -76,7 +76,10 @@ Power key line is normally high and is pulled to ground when pressed.
 
 
 # NeXT Keyboard Protocol
+- https://www.drak.org/proj/next-keyboard-protocol/
 - https://web.archive.org/web/20040210004233/68k.org/~degs/nextkeyboard.html
+- http://m0115.web.fc2.com/Library/img/next.jpg
+
 - https://learn.adafruit.com/usb-next-keyboard-with-arduino-micro/research
 
 ## Signal timing
