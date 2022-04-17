@@ -40,7 +40,7 @@ Connections to ATmega32U2/U4
  https://deskthority.net/wiki/NeXT
 
 
-## Pinout
+## Pinouts
 ### Socket
             _____
      GND  / 5   4 \  PSW 
@@ -181,8 +181,24 @@ Power key line is normally high and is pulled to ground when pressed.
 *: pseudo scan code
 ```
 
+
+# NeXT Mouse non-ADB
+## Pinouts
+- http://www.nextcomputers.org/NeXTfiles/Docs/Hardware/replacement_non-adb__mouse.pdf
+
+
 # NeXT Mouse Protocol
 - https://www.drak.org/proj/next-keyboard-protocol/
+
+## Host to Keyboard
+### QUERY
+
+         0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
+    ____   _       _       ____
+        \_/ \_____/ \_____/
+           1   3   1   3
+
+Not confirmed.
 
 # Resources
 - NeXT Keyboard: https://deskthority.net/wiki/NeXT
