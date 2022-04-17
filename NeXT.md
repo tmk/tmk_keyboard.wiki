@@ -179,5 +179,8 @@ Power key line is normally high and is pulled to ground when pressed.
 *: pseudo scan code
 ```
 
+# NeXT Keyboard Protocol
+- https://www.drak.org/proj/next-keyboard-protocol/
+
 # Resources
 - NeXT Keyboard: https://deskthority.net/wiki/NeXT
