@@ -203,3 +203,19 @@ Not confirmed.
 
 # Resources
 - NeXT Keyboard: https://deskthority.net/wiki/NeXT
+
+## Keyboard Interface
+- NeXT Computer(N1000) have non-ADB interface on Display(N4000).
+- NeXTcube(N1000A) seems to have non-ADB interface on Display(N4000A).
+- NeXTstation seems to have ADB interface on SoundBox and Display. 
+- NeXTstation Turbo(N1100)
+- NeXTstation Turbo Color(N1200)
+- SoundBox(N4004)
+
+- https://www.okqubit.net/machines/next.html
+
+## MegaPixel Display
+- https://apple.fandom.com/wiki/NeXT_MegaPixel_Display
+- N4000A 17-inch monochrome
+- N4001 17-inch color
+- N4005 21-inch color
