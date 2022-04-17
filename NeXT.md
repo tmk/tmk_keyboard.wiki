@@ -186,6 +186,7 @@ Power key line is normally high and is pulled to ground when pressed.
 ## Pinouts
 - http://www.nextcomputers.org/NeXTfiles/Docs/Hardware/replacement_non-adb__mouse.pdf
 
+![](https://i.imgur.com/31IXT1b.png?1)
 
 # NeXT Mouse Protocol
 - https://www.drak.org/proj/next-keyboard-protocol/
