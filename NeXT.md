@@ -179,7 +179,7 @@ Power key line is normally high and is pulled to ground when pressed.
 *: pseudo scan code
 ```
 
-# NeXT Keyboard Protocol
+# NeXT Mouse Protocol
 - https://www.drak.org/proj/next-keyboard-protocol/
 
 # Resources
