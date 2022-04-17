@@ -1,10 +1,28 @@
 # NeXT Keyboard Converter
 With this converter you can use NeXT keyboard(non-ADB) on modern computer.
 
-- Code: https://github.com/tmk/tmk_keyboard/tree/master/converter/next_usb
-
 You can support this project by buying prebuilt TMK NeXT Keyboard Converter.
 - Prebuilt converter: https://geekhack.org/index.php?topic=72052.0
+
+
+## Souce Code
+https://github.com/tmk/tmk_keyboard/tree/master/converter/next_usb
+
+## Firmware Build
+
+    make -f Makefile.unimap clean
+    make -f Makefile.unimap
+    make -f Makefile.unimap dfu
+
+Edit `MCU` in Makefile for your own DIY converter.
+
+For prebuilt TMK NeXT Keyboard Converter you can use Keymap Editor.
+
+
+## Keymap Editor
+You can remap keys with Keymap Editor for prebuilt TMK NeXT Keyboard Converter.
+
+http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?next_usb
 
 
 ## Wiring
@@ -16,22 +34,6 @@ Connections to ATmega32U2/U4
     GND(Pin5):  GND
     VCC(Pin1):  VCC
 
-
-## Keymap Editor
-You can remap keys with Keymap Editor for prebuilt TMK NeXT Keyboard Converter.
-
-http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?next_usb
-
-
-## Firmware Build
-
-    make -f Makefile.unimap clean
-    make -f Makefile.unimap
-    make -f Makefile.unimap dfu
-
-Edit `MCU` in Makefile for your own DIY converter.
-
-For prebuilt TMK NeXT Keyboard Converter you can use Keymap Editor.
 
 
 # NeXT Keyboard non-ADB
