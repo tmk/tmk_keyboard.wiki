@@ -645,6 +645,7 @@ https://deskthority.net/wiki/images/8/87/NeXT_ADB_keyboard.jpg
 | 39 |  3A |  72 |           31            |  72 |  7C | 32 | | 3B| 3D| 3C| |     52| 41|   |
 `-----------------------------------------------------------' `-----------' `---------------'
                    |_________37__________|
+Note that 72 is recognized as Insert by default.
 ```
 Power key doesn't register scan code. To check PSW will be required.
 </details>
@@ -682,6 +683,7 @@ https://geekhack.org/index.php?topic=14290.msg2998949#msg2998949
 `-----------------------------------------------------------' `-----------' `---------------'
                    |_________37__________|
 * No need to swap 0A and 32 for NeXT
+Note that 72 is recognized as Insert by default.
 ```
 Power key doesn't register scan code. To check PSW will be required.
 </details>
