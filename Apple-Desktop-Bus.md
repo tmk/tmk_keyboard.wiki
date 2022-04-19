@@ -361,17 +361,34 @@ https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboar
      +-------------------------------   0
 
 #### Keyboard Handler ID
-    Apple Standard Keyboard M0116:      0x01
-    Apple Extended Keyboard M0115:      0x02
-    Apple Extended Keyboard II M3501:   0x02
-    Apple Adjustable Keyboard:          0x10
+    Apple Standard Keyboard M0116:        0x01
+    Apple Extended Keyboard M0115:        0x02
+    Apple Extended Keyboard II M3501:     0x02
+    Apple Standard Keyboard ISO M0118:    0x04
+    Apple Extended Keyboard ISO M0115:    0x05
+    Apple Extended Keyboard II ISO M3501: 0x05
+    Apple Keyboard II M0487:              0x08
+    Apple Keyboard II ISO:                0x09
+    Apple Adjustable Keypad:              0x0E
+    Apple Adjustable Keyboard:            0x10
+    Apple Adjustable Keyboard ISO:        0x11
+    Apple Adjustable Keyboard JIS:        0x12(18)
+    Apple Keyboard II JIS:                0x16(22)
+    Apple Design Keyboard M2980:          0x1B(27)?
 
-http://lxr.free-electrons.com/source/drivers/macintosh/adbhid.c?v=4.4#L802
+    NeXT ADB Keyboard German:             0x03
+    ANSI: 0x01 0x02 0x03 0x06 0x08 0x0C 0x10 0x18 0x1B 0x1C 0xC0 0xC3 0xC6
+    ISO: 0x04 0x05 0x07 0x09 0x0D 0x11 0x14 0x19 0x1D 0xC1 0xC4 0xC7
+    JIS: 0x12 0x15 0x16 0x17 0x1A 0x1E 0xC2 0xC5 0xC8 0xC9
 
-    Apple Extended Keyboard ISO: 5
-    Apple Adjustable Keyboard JIS: 18(0x12)
+http://cvsweb.netbsd.org/bsdweb.cgi/src/sys/arch/macppc/include/adbsys.h?rev=1.4.4.2&content-type=text/x-cvsweb-markup
+
+https://elixir.bootlin.com/linux/v5.17/source/drivers/macintosh/adbhid.c#L790
 
 https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboard-239.1/AppleADBKeyboard.cpp#L464-L480
+
+https://geekhack.org/index.php?topic=14290.msg2996688#msg2996688
+
 
 ## Polling Interval
 [12ms interval](https://github.com/tmk/tmk_keyboard/blob/a76a3ee9147ac9ec912f0799a816e4c99587ab8c/converter/adb_usb/matrix.c#L440-L441
