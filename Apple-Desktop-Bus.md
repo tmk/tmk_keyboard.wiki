@@ -369,7 +369,7 @@ https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboar
     Apple Extended Keyboard II ISO M3501: 0x05
     Apple Keyboard II M0487:              0x08
     Apple Keyboard II ISO:                0x09
-    Apple Adjustable Keypad:              0x0E
+    Apple Adjustable Keypad M1242:        0x0E
     Apple Adjustable Keyboard:            0x10
     Apple Adjustable Keyboard ISO:        0x11
     Apple Adjustable Keyboard JIS:        0x12(18)
