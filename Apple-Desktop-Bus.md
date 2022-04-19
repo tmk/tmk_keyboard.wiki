@@ -364,7 +364,7 @@ https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboar
     Apple Standard Keyboard M0116:      0x01
     Apple Extended Keyboard M0115:      0x02
     Apple Extended Keyboard II M3501:   0x02
-    Apple Adjustable Keybaord:          0x10
+    Apple Adjustable Keyboard:          0x10
 
 http://lxr.free-electrons.com/source/drivers/macintosh/adbhid.c?v=4.4#L802
 
