@@ -624,6 +624,7 @@ https://deskthority.net/wiki/images/8/87/NeXT_ADB_keyboard.jpg
 `-----------------------------------------------------------' `-----------' `---------------'
                    |_________37__________|
 ```
+Power key doesn't register scan code. To check PSW will be required.
 </details>
 
 ## NeXT German:
@@ -660,6 +661,7 @@ https://geekhack.org/index.php?topic=14290.msg2998949#msg2998949
                    |_________37__________|
 * No need to swap 0A and 32 for NeXT
 ```
+Power key doesn't register scan code. To check PSW will be required.
 </details>
 
 
