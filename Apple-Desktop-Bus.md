@@ -360,13 +360,18 @@ https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboar
      | +-----------------------------   Exceptional event(alwyas 1 if not used)
      +-------------------------------   0
 
-#### Keyboard Handle ID
+#### Keyboard Handler ID
     Apple Standard Keyboard M0116:      0x01
     Apple Extended Keyboard M0115:      0x02
     Apple Extended Keyboard II M3501:   0x02
     Apple Adjustable Keybaord:          0x10
 
 http://lxr.free-electrons.com/source/drivers/macintosh/adbhid.c?v=4.4#L802
+
+    Apple Extended Keyboard ISO: 5
+    Apple Adjustable Keyboard JIS: 18(0x12)
+
+https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboard-239.1/AppleADBKeyboard.cpp#L464-L480
 
 ## Polling Interval
 [12ms interval](https://github.com/tmk/tmk_keyboard/blob/a76a3ee9147ac9ec912f0799a816e4c99587ab8c/converter/adb_usb/matrix.c#L440-L441
