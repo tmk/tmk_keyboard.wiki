@@ -387,8 +387,9 @@ https://elixir.bootlin.com/linux/v5.17/source/drivers/macintosh/adbhid.c#L790
 
 https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboard-239.1/AppleADBKeyboard.cpp#L464-L480
 
-https://geekhack.org/index.php?topic=14290.msg2996688#msg2996688
+NeXT: https://geekhack.org/index.php?topic=14290.msg2996688#msg2996688
 
+M0487 JIS: https://geekhack.org/index.php?topic=14290.msg3121108#msg3121108
 
 ## Polling Interval
 [12ms interval](https://github.com/tmk/tmk_keyboard/blob/a76a3ee9147ac9ec912f0799a816e4c99587ab8c/converter/adb_usb/matrix.c#L440-L441
