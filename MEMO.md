@@ -8,6 +8,13 @@ https://web.archive.org/web/20151124154027/techpubs.sgi.com/library/tpl/cgi-bin/
 Connector:
 https://hardware.majix.org/computers/sgi/keyboards.shtml
 
+>The interface between the keyboard and the system is 600 baud
+     asynchronous.  The format used is one start bit followed by eight data
+     bits, an odd parity bit and one stop bit, with one byte sent per key up
+     or down transition.  The MSB of the byte is a 0 for a downstroke and a 1
+     for an upstroke.
+
+
 # 5V 3.3V Voltage Translation
 http://www.cepstrum.co.jp/hobby/5v33v/5v33v.html
 
