@@ -1,8 +1,11 @@
 # SGI Keyboard
 http://www.sgistuff.net/hardware/other/input.html
+
+Protocol:
 https://web.archive.org/web/20151124154027/techpubs.sgi.com/library/tpl/cgi-bin/getdoc.cgi%3Fcmd=getdoc&coll=0650&db=man&fname=7%20keyboard
 
-
+Connector:
+https://hardware.majix.org/computers/sgi/keyboards.shtml
 
 # 5V 3.3V Voltage Translation
 http://www.cepstrum.co.jp/hobby/5v33v/5v33v.html
