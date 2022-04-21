@@ -1,4 +1,5 @@
 # SGI Keyboard
+Keyboard:
 http://www.sgistuff.net/hardware/other/input.html
 
 Protocol:
