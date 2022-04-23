@@ -107,6 +107,7 @@ This inhibiting feature seems to be supported only by newer keyboards.
 - [NEC FC-9801-KB6](https://github.com/tmk/tmk_keyboard/issues/666)
 - NEC PC-9801V Keyboard
 - Digital Wave Dboard sono1
+- [PC-9801-114 KBDP03 PC-PTOS](https://i.imgur.com/xYful4h.jpg)
 
 # Other Conveters
 - [PC-9801キーボード→USB 変換器](https://www.okqubit.net/kbd98usb/)
