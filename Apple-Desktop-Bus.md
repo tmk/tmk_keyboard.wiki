@@ -616,7 +616,7 @@ https://i.imgur.com/pJ9WoLk.jpg
 ```
 </details>
 
-## Apple M0487
+## Apple M0487 JIS:
 <details><summary>Click</summary>
 
 Apple Keyboard II JIS M0487
