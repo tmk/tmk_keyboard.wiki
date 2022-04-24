@@ -430,6 +430,9 @@ https://github.com/tmk/tmk_keyboard/issues/725
 
 Scan codes
 ==========
+- https://elixir.bootlin.com/linux/v5.17.4/source/drivers/macintosh/adbhid.c
+- https://opensource.apple.com//source/IOHIDFamily/IOHIDFamily-701.20.10/IOHIDFamily/Cosmo_USB2ADB.c
+
 ## Unimap Default Mapping
 TMK ADB-USB Converter default mapping
 ```
