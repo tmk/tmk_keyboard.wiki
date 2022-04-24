@@ -101,7 +101,7 @@ Check default address for mouse 3 with `mouse_init()` every 1 second.
 Protocol
 ========
 - Code: https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/protocol/adb.c
-
+- https://vintageapple.org/inside_o/pdf/Guide_to_Macintosh_Family_Hardware_2nd_Edition_1990.pdf
 
 
 
@@ -163,6 +163,13 @@ Communication
 
 
 ### Service Request
+A Service Request signal is used by a device to inform the computer that the device has
+data to send. A device sends a Service Request signal by holding the bus low during the low
+portion of the stop bit of any command or data transaction. The device must lengthen
+the stop by a minimum of 140 µs beyond its normal duration, as shown in Figure 8-15.
+
+p.318
+
 ```
 Command:
 ......._     ______________________    ___ ............_     -------
