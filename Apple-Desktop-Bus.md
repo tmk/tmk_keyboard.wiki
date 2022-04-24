@@ -65,6 +65,7 @@ https://github.com/tmk/tmk_keyboard/issues/725
 Wierdness of Two-button mouses: https://github.com/tmk/tmk_keyboard/issues/724
 
 
+
 Address Resolution
 ==================
 - ADB Manager: https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/ADB_Manager.pdf
@@ -985,3 +986,10 @@ Linux driver:
  */
 ```
 https://github.com/NetBSD/src/blob/8966d5b1cf335756dd9bba3331e84c659bf917e1/sys/dev/adb/adb_ktm.c#L181-L209
+
+
+
+## Keyboard
+Some keyboards sends keys in inverse order.
+- https://deskthority.net/workshop-f7/macally-mk96-t20116.html
+- https://github.com/tmk/tmk_keyboard/issues/733
