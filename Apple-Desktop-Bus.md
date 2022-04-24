@@ -778,9 +778,12 @@ FAQ:
 ## Startup behaviour
 - Power on
 - Set LED all off
-- Set Mouse Classic2 protocol
+- 100ms wait
+- Bus is pulled down for 4ms - Hard Reset
+- 4ms wait at bus idle state
+- Set Mouse Classic2 protocol - Listen Addr3:Reg3 with 0x6002
+- Start polling keyboard with 10ms interval - Talk Addr2:Reg0
 - Set LED system status
-- Start polling keyboard Addr2 Reg0 with 10ms interval
 
 After that
 
@@ -791,8 +794,8 @@ After that
     - Start polling only on the address
     
 ## Set LED
-- Talk Addr2 Reg2 to  read current key status
-- Listen Addr2 Reg2 to write LED status(and key status read)
+- Read current key status- Talk Addr2:Reg2
+- Write LED status(and key status as read) - Listen Addr2:Reg2 
     
 ADB Manager documents p.5-28
 
