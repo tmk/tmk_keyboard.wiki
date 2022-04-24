@@ -775,6 +775,34 @@ FAQ:
 - https://web.archive.org/web/20060221140419/http://www.griffintechnology.com/support/imate/index.php
 </details>
 
+## Startup behaviour
+- Power on
+- Set LED all off
+- Set Mouse Classic2 protocol
+- Set LED system status
+- Start polling keyboard Addr2 Reg0 with 10ms interval
+
+After that
+
+- When SRQ or bus is pulled down(plug-in) for a while(70ms-)
+    - Start polling keyboard and mouse in trun until replied with 8ms interval
+    
+- After a device is replied on one of the addresses
+    - Start polling only on the address
+    
+## Set LED
+- Talk Addr2 Reg2 to  read current key status
+- Listen Addr2 Reg2 to write LED status(and key status read)
+    
+ADB Manager documents p.5-28
+
+> Notice that the MySetLEDValue function first reads the current value in device
+register 2. This is necessary to preserve the bits in that register that do not encode the
+LED state. Register 2 contains si                                   
+
+https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/ADB_Manager.pdf
+                                    
+
 
 ## Locking Keys
 Mechanical locking CapsLock keys are supported.
