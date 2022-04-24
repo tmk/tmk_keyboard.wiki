@@ -787,7 +787,7 @@ FAQ:
 
 After that
 
-- When SRQ or bus is pulled down(plug-in) for a while(70ms-)
+- When SRQ or bus is pulled down(plug-in) for a while(70ms-300ms)
     - Start polling keyboard and mouse in trun until replied with 8ms interval
     
 - After a device is replied on one of the addresses
