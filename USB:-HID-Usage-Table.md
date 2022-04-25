@@ -10,7 +10,7 @@ Terminology:
 
 
 # Keyboard Keypad Page (0x07)
-|Usage_ID       |Usage_Name                         |Usage_Type |AT-101  |PC-AT |Mac    |Unix   |Boot        |
+|Usage_ID       |Usage_Name                         |Usage_Type |AT-101  |PC-AT |Mac    |Unix   |Desc        |
 |-              |-                                  |-          |-       |-     |-      |-      |-           |
 |00-00          |Reserved                           |           |        |      |       |       |            |
 |01             |Keyboard ErrorRollOver[1](#note-1) |Sel        | N/A    |✓     | ✓     | ✓     |84/101/104  |
@@ -156,8 +156,8 @@ Terminology:
 |8D             |Keyboard International7[22](#note-22)|Sel        |        |      |       |       |            |
 |8E             |Keyboard International8[23](#note-23)|Sel        |        |      |       |       |            |
 |8F             |Keyboard International9[23](#note-23)|Sel        |        |      |       |       |            |
-|90             |Keyboard LANG1[24](#note-24)       |Sel        |        |      |       |       |Hangul/English |
-|91             |Keyboard LANG2[25](#note-25)       |Sel        |        |      |       |       |Hanja conversion |
+|90             |Keyboard LANG1[24](#note-24)       |Sel        |        |      |       |       |Hangul/English, かな(Mac)|
+|91             |Keyboard LANG2[25](#note-25)       |Sel        |        |      |       |       |Hanja conversion, 英数(Mac)|
 |92             |Keyboard LANG3[26](#note-26)       |Sel        |        |      |       |       |            |
 |93             |Keyboard LANG4[27](#note-27)       |Sel        |        |      |       |       |            |
 |94             |Keyboard LANG5[28](#note-28)       |Sel        |        |      |       |       |            |
