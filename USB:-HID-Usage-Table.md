@@ -338,8 +338,21 @@ Windowing environment key, examples are Microsoft Left Win key, Mac Left Apple k
 ### Note-34
 Windowing environment key, examples are Microsoft®RIGHT WIN key, Macintosh®RIGHT APPLE key, Sun®RIGHT META key.
 
-### Japanese keys
+
 ![](https://i.imgur.com/VB6gJQN.png)
+
+## Japanese keys
+|Key|USB HID Usage| TMK name |
+|-|-|-|
+|無変換(JIS)| 0x8B| MHEN|
+|変換(JIS)|0x8A| HENK|
+|ひらがな(JIS)|0x88| KANA|
+|英数(Mac)|0x91| MACE|
+|かな(Mac)|0x90| MACJ|
+
+## Mac keys
+Japanese keys on Mac:
+https://github.com/tmk/tmk_keyboard/wiki/FAQ-Keymap#jis-keys-in-mac-osx
 
 
 # LED Page (0x08)
