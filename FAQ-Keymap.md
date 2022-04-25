@@ -130,7 +130,7 @@ Use keycode `MACE` and `MACJ` in TMK keymap instead, they should work as `かな
 |-|-|
 |無変換(JIS)|MHEN (0x8B)|
 |変換(JIS)|HENK (0x8A)|
-|ひらがな|KANA (0x88)|
+|ひらがな(JIS)|KANA (0x88)|
 |英数(Mac)|MACE (0x91)|
 |かな(Mac)|MACJ (0x90)|
 
