@@ -847,10 +847,11 @@ After that
 - Write LED status(and key status as read) - Listen Addr2:Reg2 
     
 ADB Manager documents p.5-28
-
+ 
 > Notice that the MySetLEDValue function first reads the current value in device
 register 2. This is necessary to preserve the bits in that register that do not encode the
-LED state. Register 2 contains si                                   
+LED state. Register 2 contains sixteen bits; be sure to change only the three bits that
+represent the three LED lights.                              
 
 https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/ADB_Manager.pdf
                                     
