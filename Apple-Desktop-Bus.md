@@ -399,6 +399,12 @@ NeXT: https://geekhack.org/index.php?topic=14290.msg2996688#msg2996688
 
 M0487 JIS: https://geekhack.org/index.php?topic=14290.msg3121108#msg3121108
 
+### Keyboard Extended Protocol
+OSX supports Keyboard Extended Protocol only for Handler ID 2, 3 and 5(Apple Extended Keyboard M0115/M3501/ISO).
+https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboard-239.1/AppleADBKeyboard.cpp#L470-L480
+
+
+
 ## Polling Interval
 [12ms interval](https://github.com/tmk/tmk_keyboard/blob/a76a3ee9147ac9ec912f0799a816e4c99587ab8c/converter/adb_usb/matrix.c#L440-L441
 ) is good compromise in consideration of unresponsive keyboards including M0116 and IIgs keyboard. (as of 2021-11)
