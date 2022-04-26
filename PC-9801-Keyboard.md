@@ -95,6 +95,7 @@ Data format: 1 start bit, 8 data bit, odd parity, 1 stop bit
 - [Scan Codes(Win, App)](https://ixsvr.dyndns.org/wp-content/uploads/2020/10/PC-9821W_CODE.png)
 
 ### PC-9801-114 KBDP03 PC-PTOS
+Not confirmed.
 ```
 ,-------------------------------------------------------------------------------------------.
 | 73| 62| 63| 64| 65| 66| 67| 68| 69| 6A| 6B| 52| 53| 54| 55| 56| 36| 37|   |   |   |   |   |
