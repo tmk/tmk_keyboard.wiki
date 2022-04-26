@@ -107,7 +107,26 @@ This inhibiting feature seems to be supported only by newer keyboards.
 - [NEC FC-9801-KB6](https://github.com/tmk/tmk_keyboard/issues/666)
 - NEC PC-9801V Keyboard
 - Digital Wave Dboard sono1
-- [PC-9801-114 KBDP03 PC-PTOS](https://imgur.com/a/3Zq7nyV) - Not all keys supported.
+- PC9801-106 98標準キーボード without Windows key
+- [PC-9801-114 KBDP03 PC-PTOS](https://imgur.com/a/3Zq7nyV) - PC-PTOS specific keys is not supported. [You can use PC-9801 keys.](https://support.nec-lavie.jp/support/product/data/spec/acb/95074002-1.html)
+- PC-9801-115 文豪DPキーボード - not confirmed.
+- [PC9801-116](https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-1.html) compatible with PC/AT 106-key - not confirmed.
+- PC-9801-119 98標準キーボード with Windows key
+
+## PC98 vs PC/AT
+|PC9801-116   |PC98      |
+|-            |-         |
+|End          |HELP      |
+|Page Up      |ROLL DOWN |
+|Page Down    |ROLL UP   |
+|Pause        |STOP      |
+|変換          |XFER      |
+|Alt          |GRPH      |
+|Print Screen |COPY      |
+|F11          |vf1       |
+|F12          |vf2       |
+
+https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-2.html
 
 # Other Conveters
 - [PC-9801キーボード→USB 変換器](https://www.okqubit.net/kbd98usb/)
