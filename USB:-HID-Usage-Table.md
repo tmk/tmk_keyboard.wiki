@@ -114,7 +114,7 @@ Terminology:
 |63             |Keypad . and Delete                |Sel        | 104    |✓     | ✓     | ✓     |84/101/104  |
 |64             |Keyboard Non-US \and \|[9](#note-9),[10](#note-10)|Sel        | 45     |✓     | ✓     | ✓     |84/101/104  |
 |65             |Keyboard Application[11](#note-11) |Sel        | 129    |✓     |       | ✓     |104         |
-|66             |Keyboard Power[1]                  |Sel        |        |      | ✓     | ✓     |            |
+|66             |Keyboard Power[1](##note-1)        |Sel        |        |      | ✓     | ✓     |            |
 |67             |Keypad =                           |Sel        |        |      | ✓     |       |            |
 |68             |Keyboard F13                       |Sel        |        |      | ✓     |       |            |
 |69             |Keyboard F14                       |Sel        |        |      | ✓     |       |            |
