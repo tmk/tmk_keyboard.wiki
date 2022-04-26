@@ -349,6 +349,10 @@ Windowing environment key, examples are Microsoft®RIGHT WIN key, Macintosh®RIG
 |ひらがな(JIS)|0x88| KANA|
 |英数(Mac)|0x91| MACE|
 |かな(Mac)|0x90| MACJ|
+|] |0x32| NUHS|
+|￥ |0x89| JPY|
+|ろ |0x87| RO|
+|全角半角|0x35| GRV or ZKHK|
 
 ## Mac keys
 Japanese keys on Mac:
