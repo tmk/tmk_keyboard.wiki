@@ -147,7 +147,8 @@ This inhibiting feature seems to be supported only by newer keyboards.
 - [PC9801-116](https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-1.html) compatible with PC/AT 106-key - not confirmed.
 - PC-9801-119 98標準キーボード with Windows key
 
-## PC98 vs PC/AT
+## PC9801-106 98標準キーボード without Windows key
+### PC98 vs PC/AT
 |PC9801-116   |PC98      |
 |-            |-         |
 |End          |HELP      |
