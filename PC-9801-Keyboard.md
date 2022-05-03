@@ -147,6 +147,16 @@ This inhibiting feature seems to be supported only by newer keyboards.
 - [PC9801-116](https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-1.html) compatible with PC/AT 106-key - not confirmed.
 - PC-9801-119 98標準キーボード with Windows key
 
+## Digital Wave Dboard sono1
+- [Digital Wave Dboard sono1](https://i.imgur.com/bmZ7V8Z.jpg)
+- [ASCII ASKeyboard sono1](https://okiraku-camera.tokyo/blog/?p=8622)
+
+The keyboard has slide switch on right side to select between three modes. Two of them for NICOLA(Thumb-shift) and the last one is JIS.
+
+In NICOLA modes the two space bars in the center are hard-coded for Thumb-shift Japanese input and it is impossilbe to remap them. The right sapce bar acts just as sapce and it can be remapped. Unless you use this keyboard for Japanese input these modes won't be unuseful for you.
+
+In JIS mode all of the three space bars act just as space. They are logically identical key, you can remap them but all of them act in same way. 
+
 ## PC9801-106 98標準キーボード without Windows key
 ### PC98 vs PC/AT
 |PC9801-116   |PC98      |
