@@ -737,3 +737,8 @@ https://deskthority.net/viewtopic.php?p=110621&sid=9b33a6d18da5f727dc11a615fdc20
 ## QMK HHKB mod -- 4848:0001
 https://gist.github.com/tmk/415e64e71d8c6df7eea8e15c92539064
 
+
+## Anne Pro 2 - Keyboard
+https://gist.github.com/tmk/23bb1bfaf892e942fd4970e7e5586865
+
+https://geekhack.org/index.php?topic=69169.msg3122987#msg3122987
