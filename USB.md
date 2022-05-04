@@ -7,6 +7,9 @@ https://www.usb.org/document-library/device-class-definition-hid-111
 ## HID Usage Tables
 https://www.usb.org/document-library/hid-usage-tables-122
 
+## Mass Storage
+https://www.usb.org/sites/default/files/usbmassbulk_10.pdf
+
 
 ## Compliance Tools
 https://www.usb.org/compliancetools
