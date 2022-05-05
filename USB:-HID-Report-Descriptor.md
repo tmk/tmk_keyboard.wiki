@@ -1,7 +1,10 @@
 # Specification
 https://www.usb.org/hid
 ## Device Class Definition HID
+
 ## HID Usage Tables
+https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Usage-Table
+
 
 # Report Descriptor Parser
 ## Online Parser
