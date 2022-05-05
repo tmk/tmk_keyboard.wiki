@@ -400,6 +400,10 @@ NeXT: https://geekhack.org/index.php?topic=14290.msg2996688#msg2996688
 M0487 JIS: https://geekhack.org/index.php?topic=14290.msg3121108#msg3121108
 
 ### Keyboard Extended Protocol
+On Standard Keyboards left and right modifiers cannot be discriminated. Right Shift acts just as left Shift for example.
+
+On Extended Keyboards left and right modifiers can be descriminated except for Command key. Left and Right Command key are identical.
+
 OSX supports Keyboard Extended Protocol only for Handler ID 2, 3 and 5(Apple Extended Keyboard M0115/M3501/ISO).
 https://github.com/apple-oss-distributions/AppleADBKeyboard/blob/AppleADBKeyboard-239.1/AppleADBKeyboard.cpp#L470-L480
 
