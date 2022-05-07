@@ -224,7 +224,12 @@ http://ww1.microchip.com/downloads/en/AppNotes/00591b.pdf
 Whenever an ADB device attempts to bring the bus high, it should verify whether
 the bus actually goes high. If the bus instead goes low, this indicates that another device
 is also trying to send data. The device detecting the collision must immediately stop
-transmitting and save the data it was sending
+transmitting and save the data it was sending.
+
+For the ADB Manager to accomplish
+address resolution, an ADB device must meet two design requirements: first, it must
+have collision detection, and second, it must always respond to a Talk Register 3
+command by returning a random device address in bits 8 through 11.
 (p.5-15 ADB Manager)
 
 
