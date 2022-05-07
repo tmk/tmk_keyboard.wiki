@@ -335,6 +335,8 @@ millisecond reset pulse. Your application should never send the SendReset comman
 
 Default address 0 is used by the ADB host; addresses 8 through 15 are used as locations for locating devices dynamically.
 
+The default address $0 is reserved for the Macintosh computer. Addresses $8 through $E are reserved by the ADB Manager for dynamically relocating devices to resolve address collision. (p.5-12 Guide)
+
 ### Handler ID
 |ID|Description|
 |--|-----------|
