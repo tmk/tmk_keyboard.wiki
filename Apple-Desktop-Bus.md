@@ -226,8 +226,84 @@ http://ww1.microchip.com/downloads/en/AppNotes/00591b.pdf
 
 
 ### Address Resolution
+At system startup, the ADB Manager polls all ADB devices at each ADB address and
+begins the process of building the ADB device table by sending a Talk Register 3
+command to each device. Each ADB device at a specific address attempts to respond
+by sending a random device address. If more than one ADB device shares an address,
+however, each device that detects a collision immediately stops transmitting data. The
+device that has not detected the collision completes sending its random address across
+the bus.
+In response, the ADB Manager sends to the original address a Listen Register 3
+command that contains a new ADB device address and a device handler ID of $FE. A
+new ADB device address is always a value between $8 and $E. A device handler ID of
+$FE instructs a device to change to the new device address only if it does not detect a
+collision. Any detecting devices will therefore ignore the next Listen Register 3 command
+containing a new ADB device address. As a result, only the device that did not detect the
+collision moves to the new address; the detecting devices remain at the original address.
+The ADB Manager now sends another Talk Register 3 command to the new address to
+verify that the device moved to that location. In response, the moved device must once
+again return a random address.
+The ADB Manager repeats this process until it receives no response when it sends a Talk
+Register 3 command to the shared address. This indicates that no devices reside at the
+address and that it is an available address location for a device. The ADB Manager then
+moves the ~~first~~(last?) device it relocated to a new address back to its original address. (p.5-16 Guide)
 - Mac OS X: https://github.com/apple-oss-distributions/IOADBFamily/blob/IOADBFamily-6/IOADBBus/IOADBController.cpp#L278
+<details><summary>Click</summary>
 
+```
+    resetBus(); // Reset command(not global reset) to reset all devices
+
+    /*
+     * Okay, now attempt reassign the
+     * bus
+     */
+
+    unresolvedAddrs = 0;
+    freeAddrs = 0xfffe;
+
+    // Scan address 1-15
+    /* Skip 0 -- it's special! */
+    for (i = 1; i < 16; i++) {
+        if( probeAddress(i) ) { // Talk Register 3
+            unresolvedAddrs |= ( 1 << i );
+            freeAddrs &= ~( 1 << i );
+        }
+    }
+
+    /* Now attempt to reassign the addresses */
+    while( unresolvedAddrs) {
+        if( !freeAddrs) {
+            panic("ADB: Cannot find a free ADB slot for reassignment!");
+        }
+
+        freeNum = firstBit(freeAddrs);
+        devNum = firstBit(unresolvedAddrs);
+
+        if( !moveDeviceFrom(devNum, freeNum, true) ) {
+            /* It didn't move.. bad! */
+            IOLog("WARNING : ADB DEVICE %d having problems " "probing!\n", devNum);
+        } else {
+            if( probeAddress(devNum) ) {
+                /* Found another device at the address, leave
+                * the first device moved to one side and set up
+                * newly found device for probing
+                */
+                freeAddrs &= ~( 1 << freeNum );
+
+                devNum = 0;
+
+            } else {
+                /* no more at this address, good !*/
+                /* Move it back.. */
+                moveDeviceFrom(freeNum,devNum,false);
+            }
+        }
+        if(devNum) {
+            unresolvedAddrs &= ~( 1 << devNum );
+        }
+    }
+```
+</details>
 
 ### Collision Detection
 Whenever an ADB device attempts to bring the bus high, it should verify whether
