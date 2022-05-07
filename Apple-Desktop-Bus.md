@@ -246,7 +246,19 @@ again return a random address.
 The ADB Manager repeats this process until it receives no response when it sends a Talk
 Register 3 command to the shared address. This indicates that no devices reside at the
 address and that it is an available address location for a device. The ADB Manager then
-moves the ~~first~~(last?) device it relocated to a new address back to its original address. (p.5-16 Guide)
+moves the ~~first~~(last?) device it relocated to a new address back to its original address. (p.5-16 ADB Manager)
+
+At startup, the Start Manager sends a Talk Register 3command to each ADB address. If
+there is more than one device at an address, each device that loses the collision sets its
+internal collision flag and disables its movable address function. The Start Manager then
+sends a Listen Register 3command to that address with a Device Handler ID of $FE and a
+new device address. The device that did not detect the collision is moved to the new
+address. This process is repeated until the response to a Talk Register 3command at that
+address is a timeout, that is, until there are no more devices at that address. Then one of
+the devices is moved back to the default address, and the Start Manager goes on to the
+next address.(p.325 Guide)
+
+
 - Mac OS X: https://github.com/apple-oss-distributions/IOADBFamily/blob/IOADBFamily-6/IOADBBus/IOADBController.cpp#L278
 <details><summary>Click</summary>
 
