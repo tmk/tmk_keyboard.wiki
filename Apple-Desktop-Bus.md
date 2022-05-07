@@ -160,13 +160,21 @@ Communication
 [from Apple IIgs Hardware Reference Second Edition p.136](https://archive.org/details/Apple_IIgs_Hardware_Reference_HiRes/page/n159/mode/2up)
 
 
+### Global Reset signal
+The computer initiates a reset of all devices on the ADB bus by holding the bus low for a
+minimum of **3.0 ms**. Each device clears all pending service requests and returns to a state in
+which it can accept commands and assert Service Request signals. (p.317 Guide)
+
+
 ### Service Request
 A Service Request signal is used by a device to inform the computer that the device has
 data to send. A device sends a Service Request signal by holding the bus low during the low
 portion of the stop bit of any command or data transaction. The device must lengthen
-the stop by a minimum of 140 µs beyond its normal duration, as shown in Figure 8-15.
+the stop by a minimum of **140 µs** beyond its normal duration, as shown in Figure 8-15. (p.318 Guide)
 
-p.318
+To send a Service Request signal, a device waits until the end of a command and then
+holds the bus low for **140 to 260 µs**. (p.325 Guide)
+
 
 ```
 Command:
@@ -239,7 +247,13 @@ crucial role in collision detection.
 If there are no service
 requests pending, the ADB Manager sends a Talk Register 0command to address
 $03 (the default active device, usually the mouse) and the ADB transceiver repeats
-this command **every 11 ms**. (p.325 Guide)
+this command **every 11 ms**.
+
+When receiving the Service Request signal it sends a Talk Register 0 command to each device on the bus until it finds the one requiring service.
+
+The last device to send data to the computer becomes the active device, and the ADB
+transceiver addresses Talk Register O commands to that device every 11 ms until some
+other device asserts a Service Request signal.  (p.325 Guide)
 
 
 Commands
