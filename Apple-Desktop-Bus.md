@@ -219,6 +219,16 @@ the stop by a minimum of 140 uS beyond its normal duration, as shown in Figure 8
 http://ww1.microchip.com/downloads/en/AppNotes/00591b.pdf
 
 
+
+### Collision Detection
+Whenever an ADB device attempts to bring the bus high, it should verify whether
+the bus actually goes high. If the bus instead goes low, this indicates that another device
+is also trying to send data. The device detecting the collision must immediately stop
+transmitting and save the data it was sending
+(p.5-15 ADB Manager)
+
+
+
 Commands
 --------
     ADB command is 1byte and consists of 4bit-address, 2bit-command
