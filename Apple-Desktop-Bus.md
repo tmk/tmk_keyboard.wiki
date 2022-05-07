@@ -66,10 +66,7 @@ Wierdness of Two-button mouses: https://github.com/tmk/tmk_keyboard/issues/724
 
 
 
-Address Resolution
-==================
-- ADB Manager: https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/ADB_Manager.pdf
-- Mac OS X: https://github.com/apple-oss-distributions/IOADBFamily/blob/IOADBFamily-6/IOADBBus/IOADBController.cpp#L278
+
 
 
 ## TMK implementation
@@ -102,8 +99,8 @@ Check default address for mouse 3 with `mouse_init()` every 1 second.
 Protocol
 ========
 - Code: https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/protocol/adb.c
-- https://vintageapple.org/inside_o/pdf/Guide_to_Macintosh_Family_Hardware_2nd_Edition_1990.pdf
-
+- Guide to Macintosh Family Hardware: https://vintageapple.org/inside_o/pdf/Guide_to_Macintosh_Family_Hardware_2nd_Edition_1990.pdf
+- ADB Manager: https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/ADB_Manager.pdf
 
 
 Communication
@@ -220,6 +217,10 @@ http://ww1.microchip.com/downloads/en/AppNotes/00591b.pdf
 
 
 
+### Address Resolution
+- Mac OS X: https://github.com/apple-oss-distributions/IOADBFamily/blob/IOADBFamily-6/IOADBBus/IOADBController.cpp#L278
+
+
 ### Collision Detection
 Whenever an ADB device attempts to bring the bus high, it should verify whether
 the bus actually goes high. If the bus instead goes low, this indicates that another device
@@ -229,9 +230,16 @@ transmitting and save the data it was sending.
 For the ADB Manager to accomplish
 address resolution, an ADB device must meet two design requirements: first, it must
 have collision detection, and second, it must always respond to a Talk Register 3
-command by returning a random device address in bits 8 through 11.
+command by returning a random device address in bits 8 through 11. The ability of devices to send random addresses plays a
+crucial role in collision detection.
 (p.5-15 ADB Manager)
 
+
+### Polling
+If there are no service
+requests pending, the ADB Manager sends a Talk Register 0command to address
+$03 (the default active device, usually the mouse) and the ADB transceiver repeats
+this command **every 11 ms**. (p.325 Guide)
 
 
 Commands
