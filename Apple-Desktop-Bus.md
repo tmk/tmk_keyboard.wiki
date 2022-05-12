@@ -138,6 +138,9 @@ Communication
     Device can request to send at commad(Global only?) stop bit.
     Requesting device keeps low for 140-260us at stop bit of command.
 
+    Data:
+    This can be 2-8 bytes.
+
 
 ### Bit Cell
     bit cell time: 70-130us
@@ -211,6 +214,9 @@ Command |   |                      |  |   | Data bytes  | Service Request |
 ........|___|  |     140-260       |__|   |_............|_________________|
         |stop0 | Tlt Stop-to-Start |start1|             |stop0 |
 */
+
+Data: 2-8 bytes
+
     
 "Service requests are issued by the devices during a very specific time at the
 end of the reception of the command packet.
