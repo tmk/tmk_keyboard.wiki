@@ -180,3 +180,11 @@ Keyboard report
 
 - `Magic + X`
 Matrix state
+
+To change magic keybind you have to change it in `config.h` and build firmware. You can't change in Keymap Editor.
+```
+#define IS_COMMAND() ( \
+    keyboard_report->mods == (MOD_BIT(KC_LSHIFT) | MOD_BIT(KC_RSHIFT)) || \
+    keyboard_report->mods == (MOD_BIT(KC_LALT) | MOD_BIT(KC_RALT)) \
+)
+```
