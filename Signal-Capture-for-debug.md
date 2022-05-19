@@ -49,3 +49,6 @@ Captured data are stored in ring buffer at AVR SRAM(0x100-2FF) temporarily and t
     # T:Timer(12bit)[us]
     # C:Overflow count(8bit)
 ```
+
+# Sigrok
+https://sigrok.org/wiki/Main_Page
