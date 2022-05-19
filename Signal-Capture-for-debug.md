@@ -49,7 +49,7 @@ Captured data are stored in ring buffer at AVR SRAM(0x100-2FF) temporarily and t
     #     TTTP
     # Timer overflow:
     #     CC0P
-    # P:Pin
-    # T:Timer(us)
-    # C:Overflow count
+    # P:Pin(4bit)
+    # T:Timer(12bit)[us]
+    # C:Overflow count(8bit)
 ```
