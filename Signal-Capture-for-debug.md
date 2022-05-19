@@ -20,9 +20,8 @@ Signal Capture prints signal data in text format on `hid_listen` like below.
 ```
 
 ### Convert into VCD format
-Capture records need to be convertered into Value Change Dump(VCD) format to see signal.
+Capture records need to be convertered into [Value Change Dump(VCD)](https://en.wikipedia.org/wiki/Value_change_dump) format using [tmk_core/common/capture2vcd.py](https://github.com/tmk/tmk_keyboard/blob/signal_capture/tmk_core/common/capture2vcd.py) to see signal.
 
-https://en.wikipedia.org/wiki/Value_change_dump
 
     $ python3 capture2vcd.py <capture_file>
 
@@ -30,10 +29,7 @@ or
 
     $ cat <capture_data> | python3 capture2vcd.py
 
-You can see converted VCD data with tool like sigrok pulsview.
-
-- https://sigrok.org/wiki/Downloads
-- http://gtkwave.sourceforge.net/
+You can see converted VCD data with tool like [sigrok PulsView](https://sigrok.org/wiki/Downloads) or [GTKWave](http://gtkwave.sourceforge.net/).
 
 
 ![](https://i.imgur.com/om5h8ez.png)
