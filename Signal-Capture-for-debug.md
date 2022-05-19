@@ -29,7 +29,7 @@ or
 
     $ cat <capture_data> | python3 capture2vcd.py
 
-You can see converted VCD data with tool like [sigrok PulsView](https://sigrok.org/wiki/Downloads) or [GTKWave](http://gtkwave.sourceforge.net/).
+You can see converted VCD data with tool like [sigrok PulsView](https://sigrok.org/wiki/Downloads).
 
 
 ![](https://i.imgur.com/om5h8ez.png)
