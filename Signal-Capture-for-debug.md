@@ -1,7 +1,7 @@
 **WORK_IN_PROGRESS**
 
-This is not useful if you have logic analyzer or oscilloscope.
-This is used by users without the equipments to see signal of their keyboard.
+This is not that useful if you have already logic analyzer or oscilloscope.
+This can be used by users who don't have the equipments to see signal of their keyboard.
 
 
 There are converter firmwares with Signal Capture enabled.
