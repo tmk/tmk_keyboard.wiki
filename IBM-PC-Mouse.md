@@ -111,6 +111,7 @@ Logitech Mouse report consists of 3 bytes and reports following data.
 - Wheel: 5-bit, -15(0x11) to 15(0x0F)
 - Buttons: Left, Right, Middle, Back, Forward, Up, Down, Task, ...
 
+https://github.com/torvalds/linux/blob/d2912cb15bdda8ba4a5dd73396ad62641af2f520/drivers/input/mouse/logips2pp.c#L41
 
 ## Mouse Data
 Byte0 is compatible to Standard PS/2 mouse data. But Logitech mouse never overflow its counts, so **the overflow bits are used to discriminate mouse report types**.
