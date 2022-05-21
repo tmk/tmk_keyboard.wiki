@@ -12,7 +12,11 @@ For IBMPC converter: https://github.com/tmk/tmk_keyboard/tree/signal_capture/con
 
 For PC98 converter: https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/pc98_usb
 
+Build anf flash 'Signal Capture' firmware with command below.
+
+    make -f Makefile.capture clean
     make -f Makefile.capture
+    make -f Makefile.capture dfu
 
 
 ## Capture record
