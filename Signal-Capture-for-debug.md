@@ -69,4 +69,4 @@ Just place decoder holder in `~/.local/share/libsigrokdecode/decoders` on Linux 
 ### ADB
 - https://github.com/tmk/decoder-adb
 
-![](https://user-images.githubusercontent.com/424590/169609697-9e075212-5508-4cc8-be9f-5dc3fb1e7157.png)
+![](https://user-images.githubusercontent.com/424590/169636730-023f5f22-813d-4fe3-977e-885af3a91444.png)
