@@ -57,6 +57,10 @@ https://sigrok.org/wiki/Main_Page
 - https://sigrok.org/wiki/Protocol_decoder_API
 - https://sigrok.org/wiki/Protocol_decoder_HOWTO
 
+### Installation
+Just place decoder holder in `~/.local/share/libsigrokdecode/decoders` on Linux and macOS, or 
+`%ProgramData%\libsigrokdecode\decoders` on Windows.
+
 ### IBMPC AT
 - https://github.com/tmk/decoder-ibmpc_at
 
