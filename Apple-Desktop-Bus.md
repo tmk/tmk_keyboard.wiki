@@ -101,7 +101,7 @@ Protocol
 - Code: https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/protocol/adb.c
 - Guide to Macintosh Family Hardware: https://vintageapple.org/inside_o/pdf/Guide_to_Macintosh_Family_Hardware_2nd_Edition_1990.pdf
 - ADB Manager: https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/ADB_Manager.pdf
-- sigrok decoder: https://github.com/tmk/decoder-adb
+- sigrok ADB decoder: https://github.com/tmk/decoder-adb
 
 Communication
 -------------
