@@ -20,7 +20,7 @@ Build 'Signal Capture' firmware and flash it onto your converter with command be
 
 
 ## Capture record
-Signal Capture prints signal data in text format on `hid_listen` like below.
+Signal Capture prints signal data in text format on [`hid_listen`](https://github.com/tmk/tmk_keyboard/wiki#hid_listen) like below.
 ```
 0021 0001 0001 6401 D423 D5C2 D720 D962 DBD0 DE22 DF53 E091 E2E3 E402 
 ```
@@ -46,6 +46,7 @@ You can see converted VCD data with tool like [sigrok PulsView](https://sigrok.o
 ### Capture record format
 Captured data are stored in ring buffer at AVR SRAM(0x100-2FF) temporarily and then, printed in format below.
 
+TBD:
 ```
     # Pin change:
     #     TTTP
