@@ -1,3 +1,5 @@
+# Signal Capture Firmware
+
 **WORK_IN_PROGRESS**
 
 This is not that useful if you have already logic analyzer or oscilloscope.
@@ -6,9 +8,9 @@ This can be used by users who don't have the equipments to see signal of their k
 
 There are converter firmwares with Signal Capture enabled.
 
-https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/ibmpc_usb
+For IBMPC converter: https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/ibmpc_usb
 
-https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/pc98_usb
+For PC98 converter: https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/pc98_usb
 
     make -f Makefile.capture
 
