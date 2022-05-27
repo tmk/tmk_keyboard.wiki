@@ -377,3 +377,49 @@ TMK USB-USB converter translates `英数`(eisuu) and `かな`(kana) into `無変
 
 - See [this](https://en.wikipedia.org/wiki/Keyboard_layout#Japanese) for JIS layout vs Apple Mac layout.
 - See [this](http://www2d.biglobe.ne.jp/~msyk/keyboard/layout/usbkeycode.html) for USB HID Usages of Mac layout.
+
+
+## Emulate US layout on German computer
+This is not trivial and you have to write C code to implement it.
+
+Let's assume that you cannot change keyboard layout on the computer for some reason but you want to use US keyboard(layout).
+
+For example, when you press '[' on your US keyboard you will get 'ü' on the German computer but you want to get '[' here.
+To get '[' char on the computer the keyboard(conveter) have to send scan code of 'RAlt + 8'.
+This can be done with `ACTION_MODS_KEY(MOD_RALT, KC_8)` relatively easily. See line 96 and 230.
+
+Also you want to get '{' char when pressing Shift + '[' on your US keyboard. This is more complex.
+The converter should send scan code for 'RAlt+9' but it have to cancel Shift before sending the code and restore Shift state after that.
+`CANCEL_SHIFT_ADD_RALT` function is used for that.
+See line 146 and 240.
+
+https://gist.github.com/tmk/70babc152e09f102396dc0a621c8d66a/332f76be59c95c9efc33bcfd9337f7de26ba9501
+
+
+```
+ * German(Linux): https://en.wikipedia.org/wiki/German_keyboard_layout#Linux
+ * Defult:          Shift:          RAlt:           Sihft-RALt:
+ * ^1234567890ß'    °!"§$%&/()=?`   ′¹²³¼½¬{[]}\¸   ″¡⅛£¤⅜⅝⅞™±°¿˛
+ * qwertzuiopü+     QWERTZUIOPÜ*    @ł€¶ŧ←↓→øþ"~    ΩŁ€®Ŧ¥↑ıØÞ°¯
+ * asdfghjklöä#     ASDFGHJKLÖÄ'    æſðđŋ ħ̣ĸł˝^’    ÆẞÐªŊĦ˙&Ł̣ˇ˘˘
+ * <yxcvbnm,.-      >YXCVBNM;:_     |»«¢„“”µ·…–     ›‹©‚‘’º×÷—
+ *
+ *
+ * Current impl.:
+ * Defult:          Shift:          RAlt:(WIP)      Sihft-RALt:(WIP)
+ * `1234567890-=    ~!@#$%^&*()_+   ˛¡²³¤€¼½‘’¥×     ¹  £       ÷
+ * qwertyuiop[]\    QWERTYUIOP{}|   @ł€¶ŧ»↓→øþ[]’   ΩŁ€®Ŧ›↑ıØÞ™±`
+ * asdfghjkl;'      ASDFGHJKL:"     æſðđŋħ̣ ̣ ĸł˝^    ÆẞÐªŊĦ˙&Ł̣ ˇ
+ * zxcvbnm,./       ZXCVBNM<>?      ←«¢„“”µ·…⅞      ¥‹©‚‘’º×÷⅞
+ *
+ *
+ * US intl. with dead key(Linux) for reference:
+ * Defult:          Shift:          RAlt:           Sihft-RALt:
+ * `1234567890-=    ~!@#$%^&*()_+   `¡²³¤€¼½¾‘’¥×   ~¹˝¯£¸^̛ ˛˘°̣ ÷
+ * qwertyuiop[]\    QWERTYUIOP{}|   äåé®þüúíóö«»¬   ÄÅÉ®ÞÜÚÍÓÖ“”¦
+ * asdfghjkl;'      ASDFGHJKL:"     áßðfghjœø¶'     Á§ÐFGHJŒØ°"
+ * zxcvbnm,./       ZXCVBNM<>?      æx©vbñµç˙¿      ÆX¢VBÑµÇˇ̉
+```
+
+- German T1: https://en.wikipedia.org/wiki/German_keyboard_layout#General_information
+- US International:  https://en.wikipedia.org/wiki/File:KB_US-International.svg
