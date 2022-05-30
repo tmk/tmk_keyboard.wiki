@@ -69,13 +69,13 @@ If new device is found it is moved to higher address 8-15, initialized and regis
 The converter polls the registered devices at 12ms interval with Service Request(SRQ) support.(`hook_main_loop`)
 
 
-### Keyboard
+### Keyboard handler
 `keyboard_setup`, `keyboard_proc`
 
-### Mouse
+### Mouse handler
 `mouse_setup`, `mouse_proc`
 
-### Appliance
+### Appliance handler
 `appliance_setup`, `appliance_proc`
 
 
