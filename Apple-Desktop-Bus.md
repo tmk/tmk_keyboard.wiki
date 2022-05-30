@@ -1077,12 +1077,3 @@ https://web.archive.org/web/20070311231412/http://www.reudo.co.jp/usb2adb/us2a_s
 
 keyboard quirks:
 https://geekhack.org/index.php?topic=4185.0
-
-
-
-# Etc
-
-## Keyboard
-Some keyboards sends keys in inverse order.
-- https://deskthority.net/workshop-f7/macally-mk96-t20116.html
-- https://github.com/tmk/tmk_keyboard/issues/733
