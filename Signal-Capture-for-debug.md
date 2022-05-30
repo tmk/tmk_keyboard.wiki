@@ -58,7 +58,11 @@ TBD:
 ```
 
 # Sigrok
-https://sigrok.org/wiki/Main_Page
+- https://sigrok.org/wiki/Main_Page
+- https://sigrok.org/wiki/Downloads
+
+## PulseView
+- https://sigrok.org/wiki/PulseView
 
 ## Decoder
 - https://sigrok.org/wiki/Protocol_decoder_API
