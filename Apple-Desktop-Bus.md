@@ -4,7 +4,8 @@ It can trasnlate Apple ADB keyboard/mouse protocol to USB, you can use it to plu
 
 - Source code: https://github.com/tmk/tmk_keyboard/tree/master/converter/adb_usb
 - General info and discussion: https://geekhack.org/index.php?topic=14290.0
-- Prebuilt TMK ADB-USB converter: https://geekhack.org/index.php?topic=72052.0
+
+You can buy prebuilt TMK ADB-USB converter here to support this project: https://geekhack.org/index.php?topic=72052.0
 
 
 Pull-up Resistor
