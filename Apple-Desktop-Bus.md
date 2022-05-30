@@ -9,39 +9,19 @@ This can trasnlate Apple ADB keyboard/mouse protocol to USB, you can use it to p
 
 Pull-up Resistor
 ----------------
-You must have an external pull-up resistor(1K Ohm) between VCC(5V) and DATA(PD0) line.
+You must have an external pull-up resistor between VCC(5V) and DATA(PD0) line. **1K ohm** is strongly recommended.(470 ohm is more legitimate? see [this](#host-side).)
 
-1K ohm is strongly recommended.(470 ohm is more legitimate? see below.)
-
-~~You may use any of 1k-4.7k Ohm resister, if you don't have 1k in hand~~. It won't work in some cases like longer curled cable or daisy-chained multiple devices. See this issue. https://github.com/tmk/tmk_keyboard/issues/683
-
+4.7k-10k won't work in some cases like longer curled cable or daisy-chained multiple devices. See issues below. 
 
 - 4.7k didn't work with daisy-chained multiple devices: https://github.com/tmk/tmk_keyboard/issues/683#issuecomment-850190574
-
 - Some mouses required 4.7k ohm and didn't work with 10k pull-up. https://geekhack.org/index.php?topic=14290.msg3117619#msg3117619
-
 - 10k Ohm didn't work for Turbo Mouse 5 with vintage coiled ADB cable, which is expected to have quite a bit capacitance. 4.7k did work. Note that 4.7k won't work when multiple devices are connected. See above.
-
-- Low value resistor like 100 Ohm doesn't work: https://geekhack.org/index.php?topic=14290.msg2903590#msg2903590
-
+- Low value resistor like 100 Ohm doesn't work also: https://geekhack.org/index.php?topic=14290.msg2903590#msg2903590
 - Rise time: http://geekhack.org/index.php?topic=14290.msg1070139#msg1070139
-
 - Signal form: http://geekhack.org/index.php?topic=14290.msg296052#msg296052
 
 
-### Host side
-Griffin iMate and Apple IIGS ADB interface have 470 ohm pull-up resistor.
 
-![](https://i.imgur.com/4lNBxg8.png)
-https://downloads.reactivemicro.com/Apple%20II%20Items/Hardware/IIgs/Schematic/
-
-[another schematic of IIgs](https://downloads.reactivemicro.com/Apple%20II%20Items/Hardware/IIgs/Schematic/PART5.gif)
-
-
-### Peripheral side
-Apple Desktop Bus Mouse II(BCGM2706) seems to have 1k ohm pull-up.
-
-Kensington Turbo Mouse 5 has no pull-up resistor, internal pull-up only?
 
 
 
@@ -91,6 +71,38 @@ Check default address for mouse 3 with `mouse_init()` every 1 second.
 3. Get Handler ID and info from Register3 of Address15.
 4. Setup device on the temporary address depending on Handler ID(CLASSIC1/CLASSIC2/EXTENDED/TURBO).
 5. Move device to poll address 10 to read data.
+
+
+
+
+Hardware
+========
+Pinouts
+-------
+```
+ADB female socket from the front:
+  ,--_--.
+ / o4 3o \      1: DATA
+| o2   1o |     2: PSW(Power SW)
+ -  ===  -      3: VCC
+  `-___-'       4: GND
+```
+
+Interface
+---------
+### Host side
+Griffin iMate and Apple IIGS ADB interface have 470 ohm pull-up resistor.
+
+![](https://i.imgur.com/4lNBxg8.png)
+
+- https://downloads.reactivemicro.com/Apple%20II%20Items/Hardware/IIgs/Schematic/
+- [another schematic of IIgs](https://downloads.reactivemicro.com/Apple%20II%20Items/Hardware/IIgs/Schematic/PART5.gif)
+
+
+### Peripheral side
+Apple Desktop Bus Mouse II(BCGM2706) seems to have 1k ohm pull-up.
+
+Kensington Turbo Mouse 5 has no pull-up resistor, internal pull-up only?
 
 
 
@@ -888,19 +900,6 @@ Power key doesn't register scan code. To check PSW will be required.
 
 
 
-
-Hardware
-========
-Pinouts
--------
-```
-ADB female socket from the front:
-  ,--_--.
- / o4 3o \      1: DATA
-| o2   1o |     2: PSW(Power SW)
- -  ===  -      3: VCC
-  `-___-'       4: GND
-```
 
 
 Resources
