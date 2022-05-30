@@ -62,19 +62,21 @@ TMK implementation
 
 ### Hot-plug support
 The converter scans address 1-15 to detect plugged or unpluged device at 1 sec interval.
-If new device is found it is moved to higher address 8-15, initialized and registered onto 'device_table' before it is polled.
+If new device is found it is moved to higher address 8-15, initialized and registered onto `device_table` before it is polled.
+(`resolve_address`)
 
 ### Polling
-The converter polls the registered devices at 12ms interval with Service Request(SRQ) support.
+The converter polls the registered devices at 12ms interval with Service Request(SRQ) support.(`hook_main_loop`)
 
-### Device Scan
-At startup read Register3 from all address of 0 to 15 with `device_scan()`.
 
 ### Keyboard
+`keyboard_setup`, `keyboard_proc`
 
 ### Mouse
+`mouse_setup`, `mouse_proc`
 
 ### Appliance
+`appliance_setup`, `appliance_proc`
 
 
 
