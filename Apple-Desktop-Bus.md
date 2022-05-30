@@ -1,6 +1,6 @@
 TMK ADB-USB Conveter
 ====================
-This can trasnlate Apple ADB keyboard/mouse protocol to USB, you can use it to plug old ADB keyboard/mouse into modern computer.
+It can trasnlate Apple ADB keyboard/mouse protocol to USB, you can use it to plug old ADB keyboard/mouse into modern computer.
 
 - Source code: https://github.com/tmk/tmk_keyboard/tree/master/converter/adb_usb
 - General info and discussion: https://geekhack.org/index.php?topic=14290.0
@@ -21,13 +21,25 @@ You must have an external pull-up resistor between VCC(5V) and DATA(PD0) line. *
 - Signal form: http://geekhack.org/index.php?topic=14290.msg296052#msg296052
 
 
+Supported Device
+-----------------
+See [this](https://github.com/tmk/tmk_keyboard/issues/736) for the latest info.
 
+### Keyboard
+Default address of keyboard is 2.
 
+- Apple Standard Keyboard(1) - M0116, M0118
+- Apple Extended Keyboard(2) - M0115, M3501
+- Apple Adjustable Keyboard(10) - M1242
+- Apple Desktop Bus Keyboard - 658-4081
+- Most of other keyboards should be supported.
 
+- Apple Standard Keyboard Protocol
+- Apple Extended Keyboard Protocol(3)
+- Supported layouts - ANSI, ISO, JIS
 
-Mouse
------
-Mouse protocols(handler ID) below are curretnly supported by TMK.
+### Mouse
+Default address of mouse is 3. Mouse handler ID below are curretnly supported.
 
 - Apple Classic Mouse protocol (1, 2)
 - Apple Extended Mouse protocol (4)
@@ -39,13 +51,9 @@ Mouse protocols(handler ID) below are curretnly supported by TMK.
 - Contour Design Countour Mouse (0x66) - Not confirmed
 - Mouse Systems A3 Mouse/Trackball (0x03) - Not confirmed
 - CH Products Tracball Pro/DT225 (0x42) - Not confirmed
+- Other two-button mouses: https://github.com/tmk/tmk_keyboard/issues/724
 
-https://github.com/tmk/tmk_keyboard/issues/725
-
-Wierdness of Two-button mouses: https://github.com/tmk/tmk_keyboard/issues/724
-
-
-
+See [this](https://github.com/tmk/tmk_keyboard/issues/725) for other mouses.
 
 
 
