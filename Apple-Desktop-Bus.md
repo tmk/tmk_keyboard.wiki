@@ -33,7 +33,6 @@ Default address of keyboard is 2.
 - Apple Adjustable Keyboard(10) - M1242
 - Apple Desktop Bus Keyboard - 658-4081
 - Most of other keyboards should be supported.
-
 - Apple Standard Keyboard Protocol
 - Apple Extended Keyboard Protocol(3)
 - Supported layouts - ANSI, ISO, JIS
