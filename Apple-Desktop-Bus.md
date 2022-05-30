@@ -56,28 +56,25 @@ See [this](https://github.com/tmk/tmk_keyboard/issues/725) for other mouses.
 
 
 
-## TMK implementation
+TMK implementation
+------------------
 - https://github.com/tmk/tmk_keyboard/blob/master/converter/adb_usb/matrix.c
+
+### Hot-plug support
+The converter scans address 1-15 to detect plugged or unpluged device at 1 sec interval.
+If new device is found it is moved to higher address 8-15, initialized and registered onto 'device_table' before it is polled.
+
+### Polling
+The converter polls the registered devices at 12ms interval with Service Request(SRQ) support.
 
 ### Device Scan
 At startup read Register3 from all address of 0 to 15 with `device_scan()`.
 
 ### Keyboard
-Check default address for keyboard 2 in `matrix_init()`.
-
-1. Get Handler ID and info from Register3 of Address2.
-2. Check the Handler ID 3 to support ISO layout.
-3. Try to set EXTENDED handler on Address2.
-4. Get and check Handler ID from Register7(Appliance) to support media key.
 
 ### Mouse
-Check default address for mouse 3 with `mouse_init()` every 1 second.
 
-1. Get Handler ID and info from Register3 of Address3.
-2. Move device to temporary address 15 to setup device.
-3. Get Handler ID and info from Register3 of Address15.
-4. Setup device on the temporary address depending on Handler ID(CLASSIC1/CLASSIC2/EXTENDED/TURBO).
-5. Move device to poll address 10 to read data.
+### Appliance
 
 
 
