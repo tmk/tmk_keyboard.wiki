@@ -976,7 +976,7 @@ OS 9 Driver Archive:
 FAQ:
 - https://web.archive.org/web/20070814104158/http://www.griffintechnology.com/support/imate/index.php
 - https://web.archive.org/web/20060221140419/http://www.griffintechnology.com/support/imate/index.php
-</details>
+
 
 ## Startup behaviour
 - Power on
@@ -1058,7 +1058,7 @@ iMate works without problem without the coin battery(CR1225).
 It is needed only for some old G3(G4) PowerMac/iMac to be powered on from keyboard power key.
 
 https://www.instructables.com/Intro-31/
-
+</details>
 
 
 # Newmotion uKey
