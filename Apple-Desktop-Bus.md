@@ -9,7 +9,7 @@ This can trasnlate Apple ADB keyboard/mouse protocol to USB, you can use it to p
 
 Pull-up Resistor
 ----------------
-You must have an external pull-up resistor between VCC(5V) and DATA(PD0) line. **1K ohm** is strongly recommended.(470 ohm is more legitimate? see [this](#host-side).)
+You must have an external pull-up resistor between VCC(5V) and DATA(PD0) line. **1k ohm** is strongly recommended.(470 ohm is more legitimate? see [this](#host-side).)
 
 4.7k-10k won't work in some cases like longer curled cable or daisy-chained multiple devices. See issues below. 
 
