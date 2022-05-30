@@ -1080,72 +1080,7 @@ https://geekhack.org/index.php?topic=4185.0
 
 
 
-ADB Deivce Specific Info
-========================
-## Microspeed MacTrac
-TMK ADB-USB Converter supports this device.
-
-Trackball with 3 buttons, which sends data like below after proper setup apparently.
-```
-Byte 0: b00 y06 y05 y04 y03 y02 y01 y00 
-Byte 1: b01 x06 x05 x04 x03 x02 x01 x00
-Byte 2:  1   1   1   1   1  b02 b01 b00
-Byte 3:  1   1   1   1   1  b02 b01 b00
-```
-- https://web.archive.org/web/20020124235248/http://www.microspeed.com/pages/support/supdown.html
-- https://mail-index.netbsd.org/port-mac68k/1996/04/30/0004.html
-- https://github.com/NetBSD/src/blob/64b8a48e1288eb3902ed73113d157af50b2ec596/sys/arch/macppc/dev/ams.c#L226-L260
-- https://elixir.bootlin.com/linux/v4.4/source/drivers/macintosh/adbhid.c#L1212
-- https://geekhack.org/index.php?topic=14290.msg3085381#msg3085381
-
-MacTrac 2.0 with old firmware doesn't seem to support Microspeed specific 3-button protocol above. MacTrac Deluxe and later version(after Dec 1995) of MacTrac 2.0 should support the protocol.
-- https://web.archive.org/web/19970329135742/http://www.microspeed.com/doc8.htm
-
-
-## Kensington Turbo Mouse
-TMK ADB-USB Converter supports this trackball and its 4 buttons can be used.
-
-NetBSD driver:
-- https://github.com/NetBSD/src/blob/8966d5b1cf335756dd9bba3331e84c659bf917e1/sys/dev/adb/adb_ktm.c
-- https://github.com/NetBSD/src/blob/64b8a48e1288eb3902ed73113d157af50b2ec596/sys/arch/macppc/dev/ams.c#L261
-
-Linux driver:
-- https://elixir.bootlin.com/linux/v4.4/source/drivers/macintosh/adbhid.c#L1176
-
-### Configuration Bytes
-```
-/*
- * byte 0
- - 0x80 enables EMP output
- - 0x08 seems to map both buttons together
- - 0x04 enables the 2nd button
- - initialized to 0x20 on power up, no idea what that does
- 
- * byte 1 assigns what which button does
- - 0x08 - button 1 - 1, button 2 - nothing
- - 0x09 - both buttons - 1
- - 0x0a - butoon 1 - 1, button 2 - toggle 1
- - 0x0b - button 1 - 1, button 2 - nothing
- - 0x0c - button 1 - 1, button 2 - 2
- - 0x0e - button 1 - 1, button 2 - 3
- - 0x0f - button 1 - 1, button 2 - toggle 3
- - 0x10 - button 1 toggle 1, button 2 nothing
- - 0x11 - button 1 - toggle 1, button 2 - 1
- - 0x12 - both toggle 1
- - 0x14 - button 1 toggle 1, button 2 - 2
- - 0x21 - button 1 - 2, button 2 - 1
- - 0x31 - button 1 - 3, button 2 - 1
- * byte 2 - 0x40 on powerup, seems to do nothing
- * byte 3 - 0x01 on powerup, seems to do nothing
- * byte 4 programs a delay for button presses, apparently in 1/100 seconds
- * byte 5 and 6 init to 0xff
- * byte 7 is a simple XOR checksum, writes will only stick if it's valid
-          as in, b[7] = (b[0] ^ b[1] ^ ... ^ b[6]) ^ 0xff
- */
-```
-https://github.com/NetBSD/src/blob/8966d5b1cf335756dd9bba3331e84c659bf917e1/sys/dev/adb/adb_ktm.c#L181-L209
-
-
+# Etc
 
 ## Keyboard
 Some keyboards sends keys in inverse order.
