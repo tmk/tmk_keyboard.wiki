@@ -589,6 +589,25 @@ https://github.com/apple-oss-distributions/AppleADBMouse/blob/AppleADBMouse-212/
 https://github.com/tmk/tmk_keyboard/issues/725
 
 
+Protocol Decoder
+----------------
+I wrote ADB protocol decoder for sigrok. You can use this deocoder with sigrok [PulseView](https://sigrok.org/wiki/PulseView) to see ADB commands and data.
+
+https://github.com/tmk/decoder-adb
+
+See this for installation of decoder.
+
+https://github.com/tmk/tmk_keyboard/wiki/Signal-Capture-for-debug#installation
+
+
+For the decoder [cheap $10-20 Logic Analyzer](https://sigrok.org/wiki/Fx2lafw#Logic_Analyzers_/_mixed-signal_devices) works well for this job. 1MHz sample rate is actually good enough for ADB protocol.
+
+
+![](https://user-images.githubusercontent.com/424590/169636730-023f5f22-813d-4fe3-977e-885af3a91444.png)
+
+
+
+
 
 Scan codes
 ==========
