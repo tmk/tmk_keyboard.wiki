@@ -15,7 +15,7 @@ IBMPC_SECONDARY ?= yes          # enable secondary interface(+800)
 IBMPC_MOUSE_ENABLE ?= yes       # enable mouse support(+2000)
 
 
-NO_KEYBOARD ?= no               # LUFA only atm
+NO_KEYBOARD ?= no               # disable keyboard function. LUFA only atm
 ```
 
 ## Build Configs
