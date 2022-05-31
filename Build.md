@@ -19,6 +19,9 @@ NO_KEYBOARD ?= no               # disable keyboard function. LUFA only atm
 ```
 
 ## Build Configs
+### NO_KEYBOARD
+### NKRO_6KRO_ENABLE
+### TMK_LUFA_DEBUG
 ### MOUSE_EXT_REPORT
 Mouse Extended Report support
 
