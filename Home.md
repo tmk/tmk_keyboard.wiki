@@ -176,13 +176,16 @@ Refer to this for format of `xprintf()` on AVR.
 %[flag][width][size]type
 
 flag
-  A '0' means filled with '0' when output is shorter than width. ' ' is used in default. This is effective only numeral type.
+  A '0' means filled with '0' when output is shorter than width.
+  ' ' is used in default. This is effective only numeral type.
 
 width
-  Minimum width in decimal number. This is effective only numeral type. Default width is zero.
+  Minimum width in decimal number. This is effective only numeral type.
+  Default width is zero.
 
 size
-  A 'l' means the argument is long(32bit). Default is short(16bit). This is effective only numeral type.
+  A 'l' means the argument is long(32bit). Default is short(16bit).
+  This is effective only numeral type.
 
 type
   'c' : Character, argument is the value
