@@ -29,6 +29,14 @@ Keymap editor is available for TMK products. You can edit keymap and download fi
 
 
 # Build firmware
+## AVR GCC
+Cofirmed that AVR GCC 5.4.0(ubuntu) and 7.3.0(Microchip/Atmel) works.
+
+Use tool provided by Microchip/Atmel if you have problem with newer versions of GCC.
+https://www.microchip.com/en-us/tools-resources/develop/microchip-studio/gcc-compilers
+
+
+## Source code
 Use `git clone` to get codes in this repo, ['Download ZIP' **won't work**](https://github.com/tmk/tmk_keyboard/issues/742) because you need to `git submodule` to build firmware.
 
 ## Build on Windows
