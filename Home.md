@@ -32,8 +32,11 @@ Keymap editor is available for TMK products. You can edit keymap and download fi
 ## AVR GCC
 Cofirmed that AVR GCC 5.4.0(ubuntu) and 7.3.0(Microchip/Atmel) works.
 
-Use tool provided by Microchip/Atmel if you have problem with newer versions of GCC.
-https://www.microchip.com/en-us/tools-resources/develop/microchip-studio/gcc-compilers
+Use [toolchain provided by Microchip/Atmel](https://www.microchip.com/en-us/tools-resources/develop/microchip-studio/gcc-compilers) if you have problem with newer versions of GCC.
+
+- 9.3.0(macOS) and 12.1.0(archlinux) have problem with C++ codes. [#741](https://github.com/tmk/tmk_keyboard/issues/741)
+
+GCC Release Notes: https://gcc.gnu.org/releases.html
 
 
 ## Source code
