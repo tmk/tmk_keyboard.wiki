@@ -125,3 +125,11 @@ index 77c3350..9dbd04c 100644
 ```
 
 https://geekhack.org/index.php?topic=88439.msg2606655#msg2606655
+
+
+## Shift Parentheses
+steve losh's [Shift Parentheses](https://stevelosh.com/blog/2012/10/a-modern-space-cadet/#s17-shift-parentheses)
+
+You can input '(' and ')' with tapping left and right shift key.
+
+https://github.com/tmk/tmk_keyboard/discussions/744
