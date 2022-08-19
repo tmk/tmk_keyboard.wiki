@@ -2032,6 +2032,11 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-Keyboard-Converter#atxt-auto-swi
 
 
 # Weirdness
+## SIEMENS PCD 2 Keyboard
+The keyboard requires "inhibit" time after data communications for some reason. Without the "inhibit" the keboard repeats to send the last code endlessly.
+https://github.com/tmk/tmk_keyboard/issues/747
+
+
 ## Incompatibilities of Zenith Z-150 AT
 It seems that the keybaord came with Zenith Z-240 AT compatible computer.
 - https://deskthority.net/wiki/Zenith_Z-150
