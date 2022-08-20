@@ -964,15 +964,16 @@ https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527
 *: E0-prefixed
 ```
 
-|AX     |Scan Code|TMK old   |TMK new|                                                                                                                                                                                                       
-|-      |-        |-      |-      |                                                                                                                                                                                                         
-|AX     |27       |End*   |App    |                                                                                                                                                                                                                 
-|無変換 |17       |RCtrl*  | LGui |                                                                                                                                                                                                                
-|変換   |1F       |RGui   | RGui |                                                                                                                                                                                                                
-|漢字   |E0 11    |RAlt   | RAlt |                                                                                                                                                                                                                
-|カナ   |E0 14    |RCtl   | RCtl |
-|ロ     |61      |NUBS    | NUBS |
-|JPY    | 5D     |Backslash | Backslash |
+|AX     |Scan Code |TMK converter|
+|-      |-         |-            |
+|AX     |27        |App          |
+|無変換 |17        |LGui         |
+|変換   |1F        |RGui         |
+|漢字   |E0 11     |RAlt         |
+|カナ   |E0 14     |RCtl         |
+|ロ     |61        |NUBS         |
+|JPY    |5D        |Backslash    |
+|`~ ム  |0E        |Grave        |
 
 AX keyboard doesn't comform to standard code set 2 and uses ID:AB83 as other normal keyboards.
 
