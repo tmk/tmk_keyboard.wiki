@@ -421,7 +421,7 @@ Most of PS/2 Keyboards has this ID.
 - [Tandberg TDV 5020](#tandberg-tdv-5020) (with 0x80-prefix codes)
 
 ## AB84
-Many short keyboards, like IBM ThinkPads, and Spacesaver keyboards(Tenkeyless)
+Many short keyboards without numeric keypad, like IBM ThinkPads, and Spacesaver keyboards(Tenkeyless)
 
 [OADG 4-14](https://ia801604.us.archive.org/21/items/OADG1991/%EF%BC%AF%EF%BC%A1%EF%BC%A4%EF%BC%A7%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB%E3%83%AB%E3%83%BB%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%20%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2%E7%B7%A8%201991%E5%B9%B4.pdf)
 
