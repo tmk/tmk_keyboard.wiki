@@ -139,3 +139,8 @@ Currently in use:
 # Keyboard tool
 ## Switch Hitter
 https://web.archive.org/web/20190428204254/https://elitekeyboards.com/switchhitter.php
+
+
+# Keyboard failures
+## IBM XT capacitor
+- https://geekhack.org/index.php?topic=17458.msg676971#msg676971
