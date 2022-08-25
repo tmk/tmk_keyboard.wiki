@@ -24,3 +24,6 @@ https://www.lxtreme.nl/ols/
 
 ### sigrok Pulse View
 https://sigrok.org/wiki/PulseView
+
+### sigrok fx2lafw
+http://sigrok.org/wiki/Fx2lafw
