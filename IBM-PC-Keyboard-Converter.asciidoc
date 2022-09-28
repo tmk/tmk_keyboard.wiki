@@ -231,6 +231,8 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#scan-codes
 ===== Tandberg TDV 5020
 [%collapsible]
 ====
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#tandberg-tdv-5020
+
 ```
 ,---.   ,---------------.  ,---------------.  ,---------------. ,-----------. ,---------------.
 |Esc|   |F1 |F2 |F3 |F4 |  |F5 |F6 |F7 |F8 |  |F9 |F10|F11|F12| |PrS|ScL|Pau| |F13|F14|F15|F16|
