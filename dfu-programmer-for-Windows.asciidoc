@@ -6,6 +6,8 @@ Download dfu-programmer-win-0.7.2.zip or newer and unzip it at Desktop for examp
 
 - https://sourceforge.net/projects/dfu-programmer/files/dfu-programmer/0.7.2/
 
+- https://github.com/dfu-programmer/dfu-programmer/releases
+
 *Install driver first if you don't have yet or reinstall driver if have a trouble during programming.*
 
 == Programming command
