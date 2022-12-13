@@ -1961,6 +1961,170 @@ Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://w
 </details>
 
 
+Code Set 2 -> HID usage:
+
+<details><summary>Open</summary>
+
+|PS/2 Set 2 Make        |HID Usage   |Page HID Usage ID   |Key Name                    |
+|-----------------------|------------|--------------------|----------------------------|
+|01                     |07          |42                  |F9                          |
+|03                     |07          |3E                  |F5                          |
+|04                     |07          |3C                  |F3                          |
+|05                     |07          |3A                  |F1                          |
+|06                     |07          |3B                  |F2                          |
+|07                     |07          |45                  |F12                         |
+|08                     |07          |68                  |F13                         |
+|09                     |07          |43                  |F10                         |
+|0A                     |07          |41                  |F8                          |
+|0B                     |07          |3F                  |F6                          |
+|0C                     |07          |3D                  |F4                          |
+|0D                     |07          |2B                  |Tab                         |
+|0E                     |07          |35                  |` ~                         |
+|0F                     |07          |67                  |Keypad =                    |
+|10                     |07          |69                  |F14                         |
+|11                     |07          |E2                  |Left Alt                    |
+|12                     |07          |E1                  |Left Shift                  |
+|13                     |07          |88                  |Katakana/Hiragana           |
+|14                     |07          |E0                  |Left Control                |
+|15                     |07          |14                  |q Q                         |
+|16                     |07          |1E                  |1 !                         |
+|18                     |07          |6A                  |F15                         |
+|1A                     |07          |1D                  |z Z                         |
+|1B                     |07          |16                  |s S                         |
+|1C                     |07          |04                  |a A                         |
+|1D                     |07          |1A                  |w W                         |
+|1E                     |07          |1F                  |2 @                         |
+|20                     |07          |6B                  |F16                         |
+|21                     |07          |06                  |c C                         |
+|22                     |07          |1B                  |x X                         |
+|23                     |07          |07                  |d D                         |
+|24                     |07          |08                  |e E                         |
+|25                     |07          |21                  |4 $                         |
+|26                     |07          |20                  |3 #                         |
+|27                     |07          |8C                  |(PC9800 Keypad , )          |
+|28                     |07          |6C                  |F17                         |
+|29                     |07          |2C                  |Space                       |
+|2A                     |07          |19                  |v V                         |
+|2B                     |07          |09                  |f F                         |
+|2C                     |07          |17                  |t T                         |
+|2D                     |07          |15                  |r R                         |
+|2E                     |07          |22                  |5 %                         |
+|30                     |07          |6D                  |F18                         |
+|31                     |07          |11                  |n N                         |
+|32                     |07          |05                  |b B                         |
+|33                     |07          |0B                  |h H                         |
+|34                     |07          |0A                  |g G                         |
+|35                     |07          |1C                  |y Y                         |
+|36                     |07          |23                  |6 ^                         |
+|38                     |07          |6E                  |F19                         |
+|3A                     |07          |10                  |m M                         |
+|3B                     |07          |0D                  |j J                         |
+|3C                     |07          |18                  |u U                         |
+|3D                     |07          |24                  |7 &                         |
+|3E                     |07          |25                  |8 *                         |
+|40                     |07          |6F                  |F20                         |
+|41                     |07          |36                  |, <                         |
+|42                     |07          |0E                  |k K                         |
+|43                     |07          |0C                  |i I                         |
+|44                     |07          |12                  |o O                         |
+|45                     |07          |27                  |0 )                         |
+|46                     |07          |26                  |9 (                         |
+|48                     |07          |70                  |F21                         |
+|49                     |07          |37                  |. >                         |
+|4A                     |07          |38                  |/ ?                         |
+|4B                     |07          |0F                  |l L                         |
+|4C                     |07          |33                  |; :                         |
+|4D                     |07          |13                  |p P                         |
+|4E                     |07          |2D                  |- _                         |
+|50                     |07          |71                  |F22                         |
+|51                     |07          |87                  |ろ (Ro)                     |
+|52                     |07          |34                  |' "                         |
+|54                     |07          |2F                  |[ {                         |
+|55                     |07          |2E                  |= +                         |
+|57                     |07          |72                  |F23                         |
+|58                     |07          |39                  |Caps Lock                   |
+|59                     |07          |E5                  |Right Shift                 |
+|5A                     |07          |28                  |Return                      |
+|5B                     |07          |30                  |] }                         |
+|5D                     |07          |31                  |\ |                         |
+|5D                     |07          |32                  |Europe 1 (Note 2)           |
+|5F                     |07          |73                  |F24                         |
+|5F                     |07          |94                  |半角/全角 (Zenkaku/Hankaku) |
+|61                     |07          |64                  |Europe 2 (Note 2)           |
+|62                     |07          |93                  |ひらがな (Hiragana)         |
+|63                     |07          |92                  |かたかな (Katakana)         |
+|64                     |07          |8A                  |変換(Henkan)                |
+|66                     |07          |2A                  |Backspace                   |
+|67                     |07          |8B                  |無変変(Muhenkan)            |
+|69                     |07          |59                  |Keypad 1 End                |
+|6A                     |07          |89                  |¥ (Yen)                     |
+|6B                     |07          |5C                  |Keypad 4 Left               |
+|6C                     |07          |5F                  |Keypad 7 Home               |
+|6D                     |07          |85                  |Keypad ,                    |
+|70                     |07          |62                  |Keypad 0 Insert             |
+|71                     |07          |63                  |Keypad . Delete             |
+|72                     |07          |5A                  |Keypad 2 Down               |
+|73                     |07          |5D                  |Keypad 5                    |
+|74                     |07          |5E                  |Keypad 6 Right              |
+|75                     |07          |60                  |Keypad 8 Up                 |
+|76                     |07          |29                  |Escape                      |
+|77                     |07          |53                  |Num Lock                    |
+|78                     |07          |44                  |F11                         |
+|79                     |07          |57                  |Keypad +                    |
+|7A                     |07          |5B                  |Keypad 3 PageDn             |
+|7B                     |07          |56                  |Keypad -                    |
+|7C                     |07          |55                  |Keypad *                    |
+|7D                     |07          |61                  |Keypad 9 PageUp             |
+|7E                     |07          |47                  |Scroll Lock                 |
+|83                     |07          |40                  |F7                          |
+|E0 10                  |0C          |0221                |WWW Search                  |
+|E0 11                  |07          |E6                  |Right Alt                   |
+|E0 14                  |07          |E4                  |Right Control               |
+|E0 15                  |0C          |00B6                |Scan Previous Track         |
+|E0 18                  |0C          |022A                |WWW Favorites               |
+|E0 1F                  |07          |E3                  |Left GUI                    |
+|E0 20                  |0C          |0227                |WWW Refresh                 |
+|E0 21                  |0C          |00EA                |Volume Down                 |
+|E0 23                  |0C          |00E2                |Mute                        |
+|E0 27                  |07          |E7                  |Right GUI                   |
+|E0 28                  |0C          |0226                |WWW Stop                    |
+|E0 2B                  |0C          |0192                |Calculator                  |
+|E0 2F                  |07          |65                  |App                         |
+|E0 30                  |0C          |0225                |WWW Forward                 |
+|E0 32                  |0C          |00E9                |Volume Up                   |
+|E0 34                  |0C          |00CD                |Play/ Pause                 |
+|E0 37                  |01          |81                  |System Power                |
+|E0 37                  |07          |66                  |Keyboard Power              |
+|E0 38                  |0C          |0224                |WWW Back                    |
+|E0 3A                  |0C          |0223                |WWW Home                    |
+|E0 3B                  |0C          |00B7                |Stop                        |
+|E0 3F                  |01          |82                  |System Sleep                |
+|E0 40                  |0C          |0194                |My Computer                 |
+|E0 48                  |0C          |018A                |Mail                        |
+|E0 4A                  |07          |54                  |Keypad / (Note 1)           |
+|E0 4D                  |0C          |00B5                |Scan Next Track             |
+|E0 50                  |0C          |0183                |Media Select                |
+|E0 5A                  |07          |58                  |Keypad Enter                |
+|E0 5E                  |01          |83                  |System Wake                 |
+|E0 69                  |07          |4D                  |End (Note 1)                |
+|E0 6B                  |07          |50                  |Left Arrow (Note 1)         |
+|E0 6C                  |07          |4A                  |Home (Note 1)               |
+|E0 70                  |07          |49                  |Insert (Note 1)             |
+|E0 71                  |07          |4C                  |Delete (Note 1)             |
+|E0 72                  |07          |51                  |Down Arrow (Note 1)         |
+|E0 74                  |07          |4F                  |Right Arrow (Note 1)        |
+|E0 75                  |07          |52                  |Up Arrow (Note 1)           |
+|E0 7A                  |07          |4E                  |Page Down (Note 1)          |
+|E0 7C                  |07          |46                  |Print Screen (Note 1)       |
+|E0 7D                  |07          |4B                  |Page Up (Note 1)            |
+|E0 7E E0 F0 7E         |07          |48                  |Break (Ctrl-Pause)          |
+|E1 14 77 E1 F0 14 F0 77|07          |48                  |Pause                       |
+|F1                     |07          |91                  |한한 (Hanja)                |
+|F2                     |07          |90                  |한옝/ (Hanguel/English)     |
+
+</details>
+
+
 ## Special Key Combo
 These key combos are interpreted as special function on PC/AT and [PC/XT](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#scan-code-special-handling) computer(BIOS).
 
