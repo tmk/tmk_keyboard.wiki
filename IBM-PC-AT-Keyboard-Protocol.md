@@ -1345,7 +1345,7 @@ Translation table is found at 0x0300 and 0x017F of keyboard controller 8042 ROM 
 
 http://www.halicery.com/8042/8042_1503033.TXT
 
-0x7F(SysRq on Zenith Z-150 AT) and 0x84(SysRq on 84-key, Alt+PrtSc) of CS2 are translated into 0x54(Alt+PrtSc*) of CS1.
+0x7F(SysRq on Zenith Z-150 AT) and 0x84(SysRq on 84-key, Alt+Print Screen on 101-key) of CS2 are translated into 0x54(Alt+PrtSc*) of CS1.
 0x02(not used) and 0x83(F7) of CS2 are translated into 0x41(F7) of CS1.
 
 https://geekhack.org/index.php?topic=103648.msg2897404#msg2897404
