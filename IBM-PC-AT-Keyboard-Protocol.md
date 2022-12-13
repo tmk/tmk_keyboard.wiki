@@ -735,7 +735,7 @@ Scan Code Set 2:
  *               because it has no break code.
  *
  * Notes:
- * 'Hanguel/English'(F1) and 'Hanja'(F2) have no break code. See [a].
+ * 'Hangul/English'(F1) and 'Hanja'(F2) have no break code. See [a].
  * These two Korean keys need exceptional handling and are not supported for now.
  *
  */
@@ -1785,7 +1785,7 @@ Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://w
 |Keyboard Int'l 7            |07          |8D                  |UNASSIGNED          |UNASSIGNED          |UNASSIGNED          |UNASSIGNED      |
 |Keyboard Int'l 8            |07          |8E                  |UNASSIGNED          |UNASSIGNED          |UNASSIGNED          |UNASSIGNED      |
 |Keyboard Int'l 9            |07          |8F                  |UNASSIGNED          |UNASSIGNED          |UNASSIGNED          |UNASSIGNED      |
-|한옝/ (Hanguel/English)     |07          |90                  |F2                  |None                |F2                  |None            |
+|한옝/ (Hangul/English)     |07          |90                  |F2                  |None                |F2                  |None            |
 |한한 (Hanja)                |07          |91                  |F1                  |None                |F1                  |None            |
 |かたかな (Katakana)         |07          |92                  |78                  |F8                  |63                  |F0 63           |
 |ひらがな (Hiragana)         |07          |93                  |77                  |F7                  |62                  |F0 62           |
@@ -2122,7 +2122,7 @@ Code Set 2 -> HID usage:
 |E0 7E E0 F0 7E         |07          |48                  |Break (Ctrl-Pause)          |
 |E1 14 77 E1 F0 14 F0 77|07          |48                  |Pause                       |
 |F1                     |07          |91                  |한한 (Hanja)                |
-|F2                     |07          |90                  |한옝/ (Hanguel/English)     |
+|F2                     |07          |90                  |한옝/ (Hangul/English)     |
 
 </details>
 
