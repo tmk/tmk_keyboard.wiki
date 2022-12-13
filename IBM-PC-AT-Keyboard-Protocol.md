@@ -2216,7 +2216,7 @@ TMK IBMPC Converter can support the keyboard including Lock indicators as of 202
 <details><summary>Open</summary>
 
 ### TMK IBMPC Converter
-The converter can read scan code from the keyboard without stop bit check but it fails to send commands when lock indicator is updated.
+The converter can read scan code from the keyboard without stop bit check ~~but it fails to send commands when lock indicator is updated.~~ and can control LED indicators now(2021-06).(See below)
 
 - https://deskthority.net/viewtopic.php?f=2&t=25160
 - https://geekhack.org/index.php?topic=103648.msg2896146#msg2896146
@@ -2227,6 +2227,8 @@ The converter can read scan code from the keyboard without stop bit check but it
 Z-150 AT has start bit error(ERR:11) sometimes and requires some retries. Root cause of the error is unclear.
 
 https://github.com/tmk/tmk_keyboard/commit/67d37ef7b312ccd40e8e82c0cb1444b36b3fbcd9
+
+https://geekhack.org/index.php?topic=103648.msg3055134#msg3055134
 
 
 ### Lock Indicators
