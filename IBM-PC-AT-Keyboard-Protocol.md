@@ -2076,7 +2076,9 @@ Code Set 2 -> HID usage:
 |7C                     |07          |55                  |Keypad *                    |
 |7D                     |07          |61                  |Keypad 9 PageUp             |
 |7E                     |07          |47                  |Scroll Lock                 |
+|7F                     |07          |46                  |SysRq on Zenith Z-150 AT    |
 |83                     |07          |40                  |F7                          |
+|84                     |07          |46                  |Alt+Print Screen / SysRq    |
 |E0 10                  |0C          |0221                |WWW Search                  |
 |E0 11                  |07          |E6                  |Right Alt                   |
 |E0 14                  |07          |E4                  |Right Control               |
