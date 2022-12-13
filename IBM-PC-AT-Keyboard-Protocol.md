@@ -1713,7 +1713,7 @@ Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://w
 |Print Screen (Note 1)       |07          |46                  |E0 37               |E0 B7               |E0 7C               |E0 F0 7C        |
 |Scroll Lock                 |07          |47                  |46                  |C6                  |7E                  |F0 7E           |
 |Break (Ctrl-Pause)          |07          |48                  |E0 46 E0 C6         |None                |E0 7E E0 F0 7E      |None            |
-|Pause                       |07          |48                  |E1 1D 45 E1 9D C5   |None                |E1 14 77 E1 F0 14 F0| 77 None        |
+|Pause                       |07          |48                  |E1 1D 45 E1 9D C5   |None                |E1 14 77 E1 F0 14 F0 77| None        |
 |Insert (Note 1)             |07          |49                  |E0 52               |E0 D2               |E0 70               |E0 F0 70        |
 |Home (Note 1)               |07          |4A                  |E0 47               |E0 C7               |E0 6C               |E0 F0 6C        |
 |Page Up (Note 1)            |07          |4B                  |E0 49               |E0 C9               |E0 7D               |E0 F0 7D        |
