@@ -2216,7 +2216,7 @@ TMK IBMPC Converter can support the keyboard including Lock indicators as of 202
 <details><summary>Open</summary>
 
 ### TMK IBMPC Converter
-The converter can read scan code from the keyboard without stop bit check ~~but it fails to send commands when lock indicator is updated.~~ and can control LED indicators now(2021-06).(See below)
+The converter can read scan code from the keyboard without stop bit check ~~but it fails to send commands when lock indicator is updated.~~ and can control LED indicators now(2021-06). See below.
 
 - https://deskthority.net/viewtopic.php?f=2&t=25160
 - https://geekhack.org/index.php?topic=103648.msg2896146#msg2896146
@@ -2232,7 +2232,7 @@ https://geekhack.org/index.php?topic=103648.msg3055134#msg3055134
 
 
 ### Lock Indicators
-It ~~seems to~~ accept 'ED' command from some computer, LEDs can be controlled normally from host. But TMK converter and most of PS/2 ports fails to send 'Set Indicator' commands.
+It ~~seems to~~ accept 'ED' command from some computer, LEDs can be controlled normally from host. But ~~TMK converter and~~ most of PS/2 ports fails to send 'Set Indicator' commands.
 
 > The lock keys of a separate keyboard do indeed turn on the corresponding indicator LED of the Zenith when connected to the HP.
 
