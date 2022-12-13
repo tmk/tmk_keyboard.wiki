@@ -1823,8 +1823,8 @@ Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://w
 |Mute                        |0C          |00E2                |E0 20               |E0 A0               |E0 23               |E0 F0 23        |
 |Bass Boost                  |0C          |00E5                |UNASSIGNED          |UNASSIGNED          |UNASSIGNED          |UNASSIGNED      |
 |Loudness                    |0C          |00E7                |UNASSIGNED          |UNASSIGNED          |UNASSIGNED          |UNASSIGNED      |
-|Volume Up                   |0C          |00E9                |E0 30 E0 B0 E0 32 E0| F0 32                                                    |
-|Volume Down                 |0C          |00EA                |E0 2E E0 AE E0 21 E0| F0 21                                                    |
+|Volume Up                   |0C          |00E9                |E0 30               |E0 B0               |E0 32               |E0 F0 32                                      |
+|Volume Down                 |0C          |00EA                |E0 2E               |E0 AE               |E0 21               |E0 F0 21                                                    |
 |Bass Up                     |0C          |0152                |UNASSIGNED          |UNASSIGNED          |UNASSIGNED          |UNASSIGNED      |
 |Bass Down                   |0C          |0153                |UNASSIGNED          |UNASSIGNED          |UNASSIGNED          |UNASSIGNED      |
 |Treble Up                   |0C          |0154                |UNASSIGNED          |UNASSIGNED          |UNASSIGNED          |UNASSIGNED      |
