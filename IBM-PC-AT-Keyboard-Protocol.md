@@ -1961,7 +1961,7 @@ Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://w
 </details>
 
 
-### Code Set 2 -> HID usage:
+### Code Set 2 to HID usage:
 
 <details><summary>Open</summary>
 
