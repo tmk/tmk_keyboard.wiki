@@ -85,7 +85,7 @@ To flash firmware there are several tools you can use with keyboard or converter
 
 
 ## dfu-programmer for Windows, Mac and Linux
-Install `dfu-programmer` with package manager like Brew, Mac Port or apt. Or refer https://github.com/dfu-programmer/dfu-programmer directly. For Windows see [[dfu-programmer-for-Windows]].
+Install [`dfu-programmer`](https://github.com/dfu-programmer/dfu-programmer) with package manager like Brew, Mac Port or apt. Or you can just download prebuilt binary file from [here](https://github.com/dfu-programmer/dfu-programmer/releases). For Windows see [[dfu-programmer-for-Windows]] also.
 
 0. Boot your device into **programming mode or bootloader** before flashing. Usually you can start bootloader with **pressing program button** or specific key combo, consult with document of your device.
 
@@ -95,7 +95,7 @@ dfu-programmer <controller> erase --force
 dfu-programmer <controller> flash <your_firmware.hex>
 dfu-programmer <controller> reset
 ```
-- Remove `--force` if you use **0.6.x** version.
+- Remove `--force` if you use older **0.6.x** version.
 
 - `<controller>` part will be **atmega32u4**(for HHKB/FC660C/FC980C Alt Controllers and USB-USB Conveter) or **atmega32u2**(for other Converters and Alps64). 
 
