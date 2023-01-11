@@ -56,6 +56,24 @@ https://wiki.wireshark.org/CaptureSetup/USB
 https://www.kernel.org/doc/Documentation/usb/usbmon.txt
 
 
+# Bus state
+https://www.usbmadesimple.co.uk/ums_3.htm
+
+https://en.wikipedia.org/wiki/USB_(Communications)#Signaling_state
+
+|Bus State      |D+     |D-     |Description    |
+|-              |-      |-      |-              |
+|Differential 0 |L      |H      |               |
+|Differential 1 |H      |L      |               |
+|Single Ended 0 |L      |L      |Disconnect(>=2us)|
+|Single Ended 1 |H      |H      |Illegal        |
+|Data J(Low)    |L      |H      |Idle / Connect |
+|Data J(Full)   |H      |L      |Idle / Connect |
+|Data K(Low)    |H      |L      |               |
+|Data K(Full)   |L      |H      |               |                                              
+
+
+
 # STALL
 > The STALL packet indicates that the endpoint has halted, or a control pipe does not support a certain request.
 
