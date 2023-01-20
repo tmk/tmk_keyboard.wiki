@@ -636,6 +636,23 @@ https://forum.pjrc.com/threads/52752-USBHost-for-Griffin-Powermate?p=181527&view
 
 ## Ducky One 2 Mini
 This keyboad doesn't have Boot Keyboard support.
+```
+Interface0
+    wMaxPacketSize=8
+    bInterval=1
+    6KRO keyboard(not-boot)
+Interface1
+    wMaxPacketSize=4
+    bInterval=1
+Interface2
+    wMaxPacketSize=64
+    bInterval=1
+    **62KRO** keyboard(not-boot)
+Interface3
+    wMaxPacketSize=4
+    bInterval=1
+    Consumer keys
+```
 
 https://gist.github.com/tmk/6c9b88c117725446dd768a4270847019
 
