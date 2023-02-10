@@ -4,6 +4,8 @@ With this converter you can use NeXT keyboard(non-ADB) on modern computer.
 You can support this project by buying prebuilt TMK NeXT Keyboard Converter.
 - Prebuilt converter: https://geekhack.org/index.php?topic=72052.0
 
+TMK NeXT Keyboard Converter does not support mouse at this point.(2023-02)
+
 
 ## Souce Code
 https://github.com/tmk/tmk_keyboard/tree/master/converter/next_usb
@@ -122,7 +124,7 @@ Power key line is normally high and is pulled to ground when pressed.
         d: L-Command
         e: R-Command
         f: L-Alt
-        e: R-Alt
+        g: R-Alt
 
 
 ## Host to Keyboard
@@ -188,7 +190,9 @@ Power key line is normally high and is pulled to ground when pressed.
 
 ![](https://i.imgur.com/31IXT1b.png?1)
 
-# NeXT Mouse Protocol
+Mouse is connected to keyboard and host queries to keyboard for mouse data.
+
+# NeXT Keyboard Protocol for Mouse
 - https://www.drak.org/proj/next-keyboard-protocol/
 
 ## Host to Keyboard
@@ -200,6 +204,19 @@ Power key line is normally high and is pulled to ground when pressed.
            1   3   1   3
 
 Not confirmed.
+
+## Keyboard to Host
+### MOUSE
+    Mouse event:
+          0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
+     ____   _______________   _   _______________   ____
+         \_/_X_____________\_/ \_/_X_____________\_/
+            B 0 1 2 3 4 5 6       B 0 1 2 3 4 5 6
+     B: Button (0: pressed)
+     X: X-movement
+     B: Button (0: pressed)
+     Y: Y-movement
+
 
 # Resources
 - NeXT Keyboard: https://deskthority.net/wiki/NeXT
