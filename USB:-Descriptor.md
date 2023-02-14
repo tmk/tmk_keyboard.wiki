@@ -762,7 +762,7 @@ https://geekhack.org/index.php?topic=69169.msg3122987#msg3122987
 
 
 ## COOLER MASTER CK352 Mechanlcal Keyboard
-- 3 boot keyboards
+- 3 boot keyboard interfaces
 
 https://gist.github.com/tmk/68d50a2c3d3e3803d5df294bff79a4ab
 
