@@ -260,7 +260,7 @@ device that has not detected the collision completes sending its random address 
 the bus.
 In response, the ADB Manager sends to the original address a Listen Register 3
 command that contains a new ADB device address and a device handler ID of $FE. A
-new ADB device address is always a value between $8 and $E. A device handler ID of
+new ADB device address is always a value between $8 and $E($F?). A device handler ID of
 $FE instructs a device to change to the new device address only if it does not detect a
 collision. Any detecting devices will therefore ignore the next Listen Register 3 command
 containing a new ADB device address. As a result, only the device that did not detect the
@@ -448,7 +448,7 @@ millisecond reset pulse. Your application should never send the SendReset comman
 
 Default address 0 is used by the ADB host; addresses 8 through 15 are used as locations for locating devices dynamically.
 
-The default address $0 is reserved for the Macintosh computer. Addresses $8 through $E are reserved by the ADB Manager for dynamically relocating devices to resolve address collision. (p.5-12 Guide)
+The default address $0 is reserved for the Macintosh computer. Addresses $8 through $E($F?) are reserved by the ADB Manager for dynamically relocating devices to resolve address collision. (p.5-12 Guide)
 
 ### Handler ID
 |ID|Description|
