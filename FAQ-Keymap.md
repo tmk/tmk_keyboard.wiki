@@ -152,14 +152,18 @@ https://github.com/tekezo/Karabiner/issues/403
 ## Esc and `~ on a key
 With some keyboards like [Vortex Pok3r](https://deskthority.net/wiki/Vortex_Pok3r) and [Leopold FC660C](https://deskthority.net/wiki/Leopold_FC660C) you can get `~`(tilde) with pressing `Shift` and `Esc`.
 
-To realize the behaviour in TMK you can use `ACTION_LAYER_MODS` action.
-https://github.com/tmk/tmk_core/blob/master/doc/keymap.md#35-momentary-switching-with-modifiers
+To realize the behaviour in TMK you can use [`ACTION_LAYER_MODS`](https://github.com/tmk/tmk_core/blob/master/doc/keymap.md#35-momentary-switching-with-modifiers) action with `MOD_LSFT` or `MOD_RSFT` as parameter.
 
-This keymap emulates FC660C behaviour, refer to both shift keys in Layer 0.
-https://github.com/tmk/tmk_keyboard/blob/5f6550a0be8b332f24ad6a7798e1237b2970ef85/keyboard/fc660c/unimap_emu.c
+[This keymap file](https://github.com/tmk/tmk_keyboard/blob/5f6550a0be8b332f24ad6a7798e1237b2970ef85/keyboard/fc660c/unimap_emu.c
+) uses the action to emulate FC660C behaviour, refer to Shift keys in Layer 0.
 
-Otherwise, you can write your own code like this.
-https://github.com/p3lim/keyboard_firmware/commit/fd799c12b69a5ab5addd1d4c03380a1b8ef8e9dc
+[Keymap Editor for TMK FC660C Controller](https://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?fc660c_emu
+) uses this trick, check Shift keys on Layer0 and ``` ` ```(`Esc`) on Layer2.
+You can use 'Code Edit' tab to edit action of the Shift keys.
+
+
+Note: Origianl Leopold FC660C controller has [a flaw](https://www.reddit.com/r/MechanicalKeyboards/comments/2bnt9c/guide_using_ctrlshiftesc_with_your_f660_keyboard/) that you never be able to register `Shift + Esc` combination. With our keymap press `Fn + Q` to invert `Esc` into ``` ` ``` then press `Fn + Shift + Esc`.
+
 
 
 ## 32 Fn keys are not enough?
