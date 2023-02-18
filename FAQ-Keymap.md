@@ -157,12 +157,11 @@ To realize the behaviour in TMK you can use [`ACTION_LAYER_MODS`](https://github
 [This keymap file](https://github.com/tmk/tmk_keyboard/blob/5f6550a0be8b332f24ad6a7798e1237b2970ef85/keyboard/fc660c/unimap_emu.c
 ) uses the action to emulate FC660C behaviour, refer to Shift keys in Layer 0.
 
-[Keymap Editor for TMK FC660C Controller](https://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?fc660c_emu
-) uses this trick, check Shift keys on Layer0 and ``` ` ```(`Esc`) on Layer2.
-You can use 'Code Edit' tab to edit action of the Shift keys.
+[Keymap Editor](https://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?fc660c_emu
+) for [TMK FC660C Controller](https://geekhack.org/index.php?topic=90317.0) uses this trick, check Shift keys on Layer0 and ``` ` ```(`Esc`) on Layer2.
+You can  use 'Code Edit' tab to edit action of the Shift keys.
 
-
-Note: Origianl Leopold FC660C controller has [a flaw](https://www.reddit.com/r/MechanicalKeyboards/comments/2bnt9c/guide_using_ctrlshiftesc_with_your_f660_keyboard/) that you never be able to register `Shift + Esc` combination. With our keymap press `Fn + Q` to invert `Esc` into ``` ` ``` then press `Fn + Shift + Esc`.
+Note: Origianl Leopold FC660C controller has [a flaw](https://www.reddit.com/r/MechanicalKeyboards/comments/2bnt9c/guide_using_ctrlshiftesc_with_your_f660_keyboard/) that you never be able to register `Shift + Esc` combination. With our keymap you can press `Fn + Q` to invert `Esc` key into ``` ` ```, then press `Fn + Shift + Esc`.
 
 
 
