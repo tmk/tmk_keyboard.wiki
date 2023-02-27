@@ -90,4 +90,10 @@ http://blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-
 http://imgur.com/a/QIv6p
 
 ## suniversal
-https://github.com/xelalexv/suniversal
+https://codeberg.org/xelalexv/suniversal
+
+## mouse converter
+http://www.rosenau-ka.de/ps2sun/
+
+## MouseSystems 5-byte mouse protocol
+http://www.bitsavers.org/pdf/mouseSystems/300771-001_Mouse_Systems_Optical_Mouse_Technical_Reference_Models_M2_and_M3_1985.pdf
