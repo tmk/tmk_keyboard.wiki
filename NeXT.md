@@ -183,6 +183,10 @@ Power key line is normally high and is pulled to ground when pressed.
 *: pseudo scan code
 ```
 
+There are two variants for keyboard layout. Note that `Return` and `\` key are different.
+
+https://www.nextcomputers.org/forums/index.php?topic=4918.msg29168#msg29168
+
 
 # NeXT Mouse non-ADB
 ## Pinouts
