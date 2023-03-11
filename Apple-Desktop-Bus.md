@@ -27,16 +27,16 @@ Supported Device
 See [this](https://github.com/tmk/tmk_keyboard/issues/736) for the latest info.
 
 ### Keyboard
-Default address of keyboard is 2.
+Default address of keyboard is 2. Most of other keyboards should be supported.
 
-- Apple Standard Keyboard(1) - M0116, M0118
+- Apple Standard Keyboard(1) - M0116
 - Apple Extended Keyboard(2) - M0115, M3501
-- Apple Adjustable Keyboard(10) - M1242
-- Apple Desktop Bus Keyboard - 658-4081
-- Most of other keyboards should be supported.
-- Apple Standard Keyboard Protocol
 - Apple Extended Keyboard Protocol(3)
+- Apple Standard Keyboard ISO(4) - M0118
+- Apple Adjustable Keyboard($10) - M1242
+- Apple Desktop Bus Keyboard - 658-4081
 - Supported layouts - ANSI, ISO, JIS
+
 
 ### Mouse
 Default address of mouse is 3. Mouse handler ID below are curretnly supported.
