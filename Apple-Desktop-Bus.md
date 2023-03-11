@@ -551,6 +551,8 @@ NeXT: https://geekhack.org/index.php?topic=14290.msg2996688#msg2996688
 
 M0487 JIS: https://geekhack.org/index.php?topic=14290.msg3121108#msg3121108
 
+M0118: https://github.com/tmk/tmk_keyboard/issues/756#issuecomment-1464950762
+
 ### Keyboard Extended Protocol
 On Standard Keyboards left and right modifiers cannot be discriminated. Right Shift acts just as left Shift for example.
 
