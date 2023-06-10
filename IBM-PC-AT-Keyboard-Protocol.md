@@ -865,6 +865,29 @@ The keyobard stars up with Code Set 2 and can be switched to Code Set 3. Code Se
 - https://geekhack.org/index.php?topic=103648.msg2894275#msg2894275
 - https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 
+### Siemens F500
+https://github.com/tmk/tmk_keyboard/pull/760#issuecomment-1585421234
+- Keyboard ID: AB83
+
+'TERM FUNC' key sneds special scan code sequence.
+<details><summary>Open</summary>
+
+```
+TMK:b604da/LUFA:d6a7df
+
+USB configured.
+
+Loop start.
+I2500 I2500 
+2501 PRT:10 ISR:EA90 rAA A5501 wFF rFA A5504 wFF R R R R R R R R R R rAA W6213 
+6213 ERR:11 ISR:8000 wF2 rFA rAB r83 R6719 
+ID:AB83(AT) S6719 wED rFA w02 rFA L6726 X6726 
+
+rE0 r12 rE0 r00 rE0 rF0 r00 rE0 rF0 r12
+```
+</details>
+
+
 ### Siemens S26381-K257-L120
 https://geekhack.org/index.php?topic=103648.msg3033910#msg3033910
 - Keyboard ID: AB83
