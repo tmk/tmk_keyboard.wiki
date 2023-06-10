@@ -417,8 +417,9 @@ Most of PS/2 Keyboards has this ID.
 - IBM 5576-A01
 - OADG 104/109
 - AX Keyboard
-- Siemens S26381-K257-L120
+- [Siemens S26381-K257-L120](https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527)
 - [Tandberg TDV 5020](#tandberg-tdv-5020) (with 0x80-prefix codes)
+- [Siemens F500](https://github.com/tmk/tmk_keyboard/pull/760#issuecomment-1585421234)
 
 ## AB84
 Many short keyboards without numeric keypad, like IBM ThinkPads, and Spacesaver keyboards(Tenkeyless)
