@@ -887,6 +887,7 @@ rE0 r12 rE0 r00 rE0 rF0 r00 rE0 rF0 r12
 ```
 </details>
 
+https://deskthority.net/viewtopic.php?t=22062
 
 ### Siemens S26381-K257-L120
 https://geekhack.org/index.php?topic=103648.msg3033910#msg3033910
