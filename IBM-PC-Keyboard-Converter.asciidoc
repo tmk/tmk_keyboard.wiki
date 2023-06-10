@@ -496,7 +496,7 @@ TMK Converter displays it  as `ISR:AA90` on debug console.
 - XT host is expected to ignore two preceding 0 before start bit and recognize it as `AA`.
 
 
-TMK IBMPC converter supports this type of Auto-Switching. It can't handle the 'two preceding 0' in XT and always interprets as AT protocol.
+TMK IBMPC converter supports this type of Auto-Switching and interprets the signaling as parity error in AT protocol.
 
 https://github.com/tmk/tmk_keyboard/issues/708
 
