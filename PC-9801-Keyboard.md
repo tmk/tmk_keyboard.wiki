@@ -1,4 +1,4 @@
-# PC98-USB Converter
+# TMK PC98-USB Converter
 Prebuilt converter is available here: https://geekhack.org/index.php?topic=72052.0
 ## Firmware source code
 https://github.com/tmk/tmk_keyboard/tree/master/converter/pc98_usb
@@ -142,7 +142,7 @@ This inhibiting feature seems to be supported only by newer keyboards.
 - NEC PC-9801V Keyboard
 - Digital Wave Dboard sono1
 - PC9801-106 98標準キーボード without Windows key
-- [PC-9801-114 KBDP03 PC-PTOS](https://imgur.com/a/3Zq7nyV) - PC-PTOS specific keys are not supported. [You can use PC-9801 compabible keys.](https://support.nec-lavie.jp/support/product/data/spec/acb/95074002-1.html)
+- [PC-9801-114 KBDP03 PC-PTOS](https://imgur.com/a/3Zq7nyV) - PC-PTOS specific keys are not supported by TMK PC98-USB converter. [You can use PC-9801 compabible keys.](https://support.nec-lavie.jp/support/product/data/spec/acb/95074002-1.html)
 - PC-9801-115 文豪DPキーボード - not confirmed.
 - [PC9801-116](https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-1.html) compatible with PC/AT 106-key - not confirmed.
 - PC-9801-119 98標準キーボード with Windows key
