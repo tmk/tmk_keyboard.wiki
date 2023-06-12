@@ -1,24 +1,17 @@
 # TMK PC98-USB Converter
+The converter allows PC98 keyboard to be connected to modern computer with USB interface.
+
 Prebuilt converter is available here: https://geekhack.org/index.php?topic=72052.0
+
 ## Firmware source code
 https://github.com/tmk/tmk_keyboard/tree/master/converter/pc98_usb
 
-## Keyboard Interface
-The converter doesn't need external pull-up resisters usually but having them on all of four lines won't hurt and can avoid unexpected behaviour at powerup phase.
 
-TODO: Check keyboard and host side schematic.
 
-    Pin mini DIN        MCU
-    ----------------------------------
-    1  ~RST(TXD)        PD3
-    2   GND             GND
-    3  ~RDY             PD4
-    4   RXD             PD2
-    5  ~RTY             PD1
-    6   NC
-    7   NC
-    8   5V              VCC
 
+# PC98 Keyboard Protocol
+
+## Interface
 ```
 On host/converter:
     8Pin mini DIN
@@ -29,20 +22,25 @@ On host/converter:
      \_ 2   1 _/
        \_____/
      (receptacle)
+
+    Pin mini DIN        AVR Pins on TMK converter
+    ---------------------------------------------
+    1  ~RST(TXD)        PD3
+    2   GND             GND
+    3  ~RDY             PD4
+    4   RXD             PD2
+    5  ~RTY             PD1
+    6   NC
+    7   NC
+    8   5V              VCC
+
 ```
 
+The converter doesn't need external pull-up resisters usually but having them on all of four lines won't hurt and can avoid unexpected behaviour at powerup phase.
 
+TODO: Check keyboard and host side schematic.
 
-# References
-- [Technical DataBook - Keyboard Protocol](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n151)
-- [Technical DataBook - Keyboard Interface](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n355)
-- [Keyboard Interface & Commands](http://www.webtech.co.jp/company/doc/undocumented_mem/io_kb.txt)
-
-
-
-
-
-## Signal
+### Signal
 - DATA high at idle
 - ~RDY 0:Permit
 - ~RTY 0:Resend
@@ -51,7 +49,17 @@ On host/converter:
 Data format: 1 start bit, 8 data bit, odd parity, 1 stop bit
 
 
+## Commands
+### Inhibiting key repeating
+You can inhibit some keyboards to repeat key with two-byte command: 0x9C 0x70.
+- [PC-9801 to PS/2 Keyboard Adaptor 'GKA-98AT' Ver1.28(asm code)](http://www.tsp.ne.jp/~sawada/mago/src/gka98at.asm)
+
+This inhibiting feature seems to be supported only by newer keyboards.
+- https://ixsvr.dyndns.org/usb2pc98#i-6
+
+
 ## Scan Codes
+### PC-9801
 ```
 ,---. ,---. ,------------------------. ,------------------------. ,------------------------.
 | 60| | 61| | 62 | 63 | 64 | 65 | 66 | | 67 | 68 | 69 | 6A | 6B | | 52 | 53 | 54 | 55 | 56 |
@@ -94,7 +102,7 @@ Data format: 1 start bit, 8 data bit, odd parity, 1 stop bit
 - [Scan Codes](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n167)
 - [Scan Codes(Win, App)](https://ixsvr.dyndns.org/wp-content/uploads/2020/10/PC-9821W_CODE.png)
 
-### PC-9801-114 KBDP03 PC-PTOS
+### PC-PTOS KBDP03 PC-9801-114
 Not confirmed.
 ```
 ,-------------------------------------------------------------------------------------------.
@@ -128,21 +136,15 @@ Not confirmed.
 `-------------------------------------------------------------' `-------'  `-------------------'
 ```
 
-# Inhibiting key repeating
-You can inhibit some keyboards to repeat key with two-byte command: 0x9C 0x70.
-- [PC-9801 to PS/2 Keyboard Adaptor 'GKA-98AT' Ver1.28(asm code)](http://www.tsp.ne.jp/~sawada/mago/src/gka98at.asm)
-
-This inhibiting feature seems to be supported only by newer keyboards.
-- https://ixsvr.dyndns.org/usb2pc98#i-6
 
 
-# Keyboards
+# PC98 Keyboards
 - [NEC PC-9801-98-S02 楽々キーボード - raku raku keyboard](https://deskthority.net/photos-f62/nec-pc-9801-98-s02-t5212.html)
 - [NEC FC-9801-KB6](https://github.com/tmk/tmk_keyboard/issues/666)
 - NEC PC-9801V Keyboard
 - Digital Wave Dboard sono1
 - PC9801-106 98標準キーボード without Windows key
-- [PC-9801-114 KBDP03 PC-PTOS](https://imgur.com/a/3Zq7nyV) - PC-PTOS specific keys are not supported by TMK PC98-USB converter. [You can use PC-9801 compabible keys.](https://support.nec-lavie.jp/support/product/data/spec/acb/95074002-1.html)
+- [PC-9801-114 KBDP03 PC-PTOS](https://imgur.com/a/3Zq7nyV) - [PC-PTOS specific keys are not supported](https://support.nec-lavie.jp/support/product/data/spec/acb/95074002-1.html) by TMK PC98-USB converter at this point.
 - PC-9801-115 文豪DPキーボード - not confirmed.
 - [PC9801-116](https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-1.html) compatible with PC/AT 106-key - not confirmed.
 - PC-9801-119 98標準キーボード with Windows key
@@ -158,7 +160,7 @@ In NICOLA modes the two space bars in the center are hard-coded for Thumb-shift 
 In JIS mode all of the three space bars act just as space. They are logically identical key, you can remap them but all of them act in same way. 
 
 ## PC9801-106 98標準キーボード without Windows key
-### PC98 vs PC/AT
+Key legend difference
 |PC9801-116   |PC98      |
 |-            |-         |
 |End          |HELP      |
@@ -173,6 +175,14 @@ In JIS mode all of the three space bars act just as space. They are logically id
 
 https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-2.html
 
-# Other Conveters
+
+
+# References
+- [Technical DataBook - Keyboard Protocol](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n151)
+- [Technical DataBook - Keyboard Interface](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n355)
+- [Keyboard Interface & Commands](http://www.webtech.co.jp/company/doc/undocumented_mem/io_kb.txt)
+
+
+## Other Conveters
 - [PC-9801キーボード→USB 変換器](https://www.okqubit.net/kbd98usb/)
 - [GKA-98AT](http://www.tsp.ne.jp/~sawada/mago/c_gka98at.htm)
