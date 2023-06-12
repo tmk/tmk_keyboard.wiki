@@ -61,7 +61,7 @@ This inhibiting feature seems to be supported only by newer keyboards.
 
 PC-9801V keyboard does not support the command, it just replies with same code(0x9C).
 
-Dboard sono1 recognizes the command but it does not stop repeating.
+Dboard sono1 recognizes the command but it does not stop repeating. It applies with 0xFA(ACK) even to unsupported command apparently.
 
 
 ### Enabling Windows key and Menu key
