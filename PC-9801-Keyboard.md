@@ -59,9 +59,34 @@ You can inhibit some keyboards to repeat key with two-byte command: `0x9C 0x70`
 This inhibiting feature seems to be supported only by newer keyboards.
 - https://ixsvr.dyndns.org/usb2pc98#i-6
 
+PC-9801V keyboard does not support the command, it just replies with same code(0x9C).
+
+Dboard sono1 recognizes the command but it does not stop repeating.
+
+
 ### Enabling Windows key and Menu key
 Command: `0x95 0x03` enables the keys.
 Not confirmed.
+
+```
+PC-9801V: Not supported
+TMK:b604da/LUFA:d6a7df
+
+Keyboard Type: s9F r009F [OLD]
+Inhibit Repeat: s9C r009C 
+Enable Winkey: s95 r0095 
+USB configured.
+```
+
+```
+Dboard sono1: Seems to recognze buy without Windows key
+TMK:b604da/LUFA:d6a7df
+
+Keyboard Type: s9F rFFFF [OLD]
+Inhibit Repeat: s9C r00FA s70 r00FA 
+Enable Winkey: s95 r00FA s03 r00FA 
+USB configured.
+```
 
 
 ## Scan Codes
