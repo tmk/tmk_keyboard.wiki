@@ -1,7 +1,9 @@
 # TMK PC98-USB Converter
 The converter allows PC98 keyboard to be connected to modern computer with USB interface.
 
-Prebuilt converter is available here: https://geekhack.org/index.php?topic=72052.0
+Buy Prebuilt converter here to support: https://geekhack.org/index.php?topic=72052.0
+
+Discussion: https://geekhack.org/index.php?topic=110094.0
 
 ## Firmware source code
 https://github.com/tmk/tmk_keyboard/tree/master/converter/pc98_usb
