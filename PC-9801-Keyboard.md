@@ -9,6 +9,24 @@ https://github.com/tmk/tmk_keyboard/tree/master/converter/pc98_usb
 ## Keymap Editor
 https://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?pc98_usb
 
+Default mapping:
+```
+,---.,---. ,------------------------.,------------------------.    ,------------------------.
+|   ||PrS| | F1 | F2 | F3 | F4 | F5 || F6 | F7 | F8 | F9 | F10|    | F11| F12| F13| F14| F15|
+`---'`---' `------------------------'`------------------------'    `------------------------'
+,-------------------------------------------------------------.   -------.  ,---------------.
+| Esc|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|JPY|Bspc|  |Ins|Del|  |Hom|End|  -|  /| 
+|-------------------------------------------------------------|  |-------|  |---------------|
+| Tab  |  Q|  W|  E|  R|  T|  Y|  U|  I|  O|  P|  [|  ]|      |  |PgD|PgU|  |  7|  8|  9|  *| 
+|-------------------------------------------------------`Enter|  |-------|  |---------------|
+|Ctl|Cap|  A|  S|  D|  F|  G|  H|  J|  K|  L|  ;|  '|  \|     |  |  Up   |  |  4|  5|  6|  +| 
+|-------------------------------------------------------------|,-----------.|---------------|
+| Shift   |  Z|  X|  C|  V|  B|  N|  M|  ,|  .|  /| RO| Shift ||Lef|Mut|Rig||  1|  2|  3|  =| 
+`-------------------------------------------------------------|`-----------'|---------------|
+    |Kana|Gui|Alt|MHEN|       Space              |HENK|Gui|App|  | Down  |  |  0|  ,|  .|Ent| 
+    `---------------------------------------------------------'  `-------'  `---------------'
+```
+
 ## Connection order
 Converter doesn't support hotplugging basically due to limitation of PC-9801 keyboard.
 You will have to connect keyboard with converter first, and then plug them into USB port.
