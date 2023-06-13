@@ -248,4 +248,4 @@ https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-2.html
 
 ## Other Conveters
 - [PC-9801キーボード→USB 変換器](https://www.okqubit.net/kbd98usb/)
-- [GKA-98AT](http://www.tsp.ne.jp/~sawada/mago/c_gka98at.htm)
+- [GKA-98AT](http://www.tsp.ne.jp/~sawada/mago/c_gka98at.htm) [ASM Code](http://www.tsp.ne.jp/~sawada/mago/c_gka98at.htm)
