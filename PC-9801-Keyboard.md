@@ -3,7 +3,7 @@ The converter allows PC98 keyboard to be connected to modern computer with USB i
 
 Buy prebuilt converter here to support: https://geekhack.org/index.php?topic=72052.0
 
-Discussion: https://geekhack.org/index.php?topic=110094.0
+Discussion thread: https://geekhack.org/index.php?topic=110094.0
 
 ## Firmware source code
 https://github.com/tmk/tmk_keyboard/tree/master/converter/pc98_usb
