@@ -27,6 +27,8 @@ Default mapping:
     `---------------------------------------------------------'  `-------'  `---------------'
 ```
 
+Stop key is assigned to [Magic key](https://github.com/tmk/tmk_keyboard/wiki#magic-commands-for-debug).
+
 ## Connection order
 Converter doesn't support hotplugging basically due to limitation of PC-9801 keyboard.
 You will have to connect keyboard with converter first, and then plug them into USB port.
