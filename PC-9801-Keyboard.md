@@ -66,7 +66,7 @@ Dboard sono1 recognizes the command but it does not stop repeating. It applies w
 
 ### Enabling Windows key and Menu key
 Command: `0x95 0x03` enables the keys.
-Not confirmed.
+Confirmed with CMP-6D1Y7.
 
 ```
 PC-9801V: Not supported
