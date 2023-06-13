@@ -52,21 +52,42 @@ Data format: 1 start bit, 8 data bit, odd parity, 1 stop bit
 ## Commands
 http://www.webtech.co.jp/company/doc/undocumented_mem/io_kb.txt
 
+```
+response from keyboard:
+
+    FAh: ACK
+    FCh: NACK
+```
+
+### LED control
+`9Dh 7xh`
+
+    second byte:
+    0111 xxxx
+         |||`- NumLock
+         ||`-- ?
+         |`--- CapsLock
+         `---- Kana
+
 ### Inhibiting key repeating
-You can inhibit some keyboards to repeat key with two-byte command: `0x9C 0x70`
+`0x9C 0x70`
+
+This inhibits some keyboards from repeating keys.
+
 - [PC-9801 to PS/2 Keyboard Adaptor 'GKA-98AT' Ver1.28(asm code)](http://www.tsp.ne.jp/~sawada/mago/src/gka98at.asm)
+
+Old keyboards do not recognize the command at all, some reply with ACK but cause no effect.
+- PC-9801V keyboard does not support the command, it just replies with same code(0x9C).
+- Dboard sono1 recognizes the command but it does not stop repeating. It applies with 0xFA(ACK) even to unsupported command apparently.
+- Raku Raku keybaord supports this.
 
 This inhibiting feature seems to be supported only by newer keyboards.
 - https://ixsvr.dyndns.org/usb2pc98#i-6
 
-PC-9801V keyboard does not support the command, it just replies with same code(0x9C).
+### Enabling Windows/Menu key
+`0x95 0x03`
 
-Dboard sono1 recognizes the command but it does not stop repeating. It applies with 0xFA(ACK) even to unsupported command apparently.
-
-
-### Enabling Windows key and Menu key
-Command: `0x95 0x03` enables the keys.
-Confirmed with CMP-6D1Y7.
+This enables Windows and Menu key on PC-9821 keyboards. Confirmed with PC-9801-119(CMP-6D1Y7).
 
 ```
 PC-9801V: Not supported
