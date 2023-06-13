@@ -50,10 +50,12 @@ The converter doesn't need external pull-up resisters usually but having them on
 TODO: Check keyboard and host side schematic.
 
 ### Signal
-- DATA high at idle
-- ~RDY 0:Permit
-- ~RTY 0:Resend
-- ~RST 0:Reset
+Asynchronous, Positive logic, 19200baud, Least bit first
+
+- DATA - high at idle
+- ~RDY - 0:Ready
+- ~RTY - 0:Resend
+- ~RST - 0:Reset
 
 Data format: 1 start bit, 8 data bit, odd parity, 1 stop bit
 
