@@ -189,7 +189,7 @@ Not confirmed.
 - [PC-9801-114 KBDP03 PC-PTOS](https://imgur.com/a/3Zq7nyV) - [PC-PTOS specific keys are not supported](https://support.nec-lavie.jp/support/product/data/spec/acb/95074002-1.html) by TMK PC98-USB converter at this point.
 - PC-9801-115 文豪DPキーボード - not confirmed.
 - [PC-9801-116](https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-1.html) - looks like PC/AT 106 keyboard without Windows key
-- PC-9801-119 98標準キーボード with Windows key
+- [PC-9801-119](https://support.nec-lavie.jp/support/product/data/spec/acb/95110065-1.html) - PC98 keyboard with Windows and Menu key for PC-9821 - labeled as CMP-6D1Y7, CMP-6D0Y7
 
 ## Digital Wave Dboard sono1
 - [Digital Wave Dboard sono1](https://i.imgur.com/bmZ7V8Z.jpg)
