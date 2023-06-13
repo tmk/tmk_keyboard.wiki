@@ -185,7 +185,7 @@ Not confirmed.
 - [NEC FC-9801-KB6](https://github.com/tmk/tmk_keyboard/issues/666)
 - NEC PC-9801V Keyboard
 - Digital Wave Dboard sono1
-- PC9801-106 98標準キーボード without Windows key
+- [PC9801-106](https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-1.html)  looks like PC/AT 106 keyboard without Windows key
 - [PC-9801-114 KBDP03 PC-PTOS](https://imgur.com/a/3Zq7nyV) - [PC-PTOS specific keys are not supported](https://support.nec-lavie.jp/support/product/data/spec/acb/95074002-1.html) by TMK PC98-USB converter at this point.
 - PC-9801-115 文豪DPキーボード - not confirmed.
 - [PC9801-116](https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-1.html) compatible with PC/AT 106-key - not confirmed.
