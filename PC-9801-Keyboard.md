@@ -57,6 +57,13 @@ TODO: Check keyboard and host side schematic.
 
 Data format: 1 start bit, 8 data bit, odd parity, 1 stop bit
 
+#### RDY
+PC98 host keeps RDY line high to prevent keyboard from sending data while processing.
+
+PC-9801V keyboard requires RDY pulse as acknowledgement from host, it doesn't next data without this. Dboard doesn't need this.
+
+https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n359
+
 
 ## Commands
 http://www.webtech.co.jp/company/doc/undocumented_mem/io_kb.txt
@@ -77,6 +84,10 @@ response from keyboard:
          ||`-- ?
          |`--- CapsLock
          `---- Kana
+
+- Dboard has LEDs and replies with FA to 9D command but ignore it. The LED indicates just its internal states. 
+- PC-9801V has no LEDs and doesn't accept LED command. It replys with 9D to 9D command.
+
 
 ### Inhibiting key repeating
 `0x9C 0x70`
@@ -258,3 +269,4 @@ https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-2.html
 ## Other Conveters
 - [PC-9801キーボード→USB 変換器](https://www.okqubit.net/kbd98usb/)
 - [GKA-98AT](http://www.tsp.ne.jp/~sawada/mago/c_gka98at.htm) | [ASM Code](http://www.tsp.ne.jp/~sawada/mago/c_gka98at.htm)
+- http://ixsvr.dyndns.org/usb2pc98
