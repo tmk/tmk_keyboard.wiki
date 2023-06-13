@@ -6,7 +6,16 @@ Prebuilt converter is available here: https://geekhack.org/index.php?topic=72052
 ## Firmware source code
 https://github.com/tmk/tmk_keyboard/tree/master/converter/pc98_usb
 
+## Connection order
+Converter doesn't support hotplugging basically due to limitation of PC-9801 keyboard.
+You will have to connect keyboard with converter first, and then plug them into USB port.
 
+PC-9801V requires for host to send any command before starting to send scan code.
+
+## Key repeating
+Key repeating is controlled by PC98 keyboard basically. This means changing repeating rate on host won't work well.
+
+Some of newer PC98 keyboards have 'inhibit key repeating' feature.
 
 
 # PC98 Keyboard Protocol
