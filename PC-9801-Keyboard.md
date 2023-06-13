@@ -6,6 +6,9 @@ Prebuilt converter is available here: https://geekhack.org/index.php?topic=72052
 ## Firmware source code
 https://github.com/tmk/tmk_keyboard/tree/master/converter/pc98_usb
 
+## Keymap Editor
+https://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?pc98_usb
+
 ## Connection order
 Converter doesn't support hotplugging basically due to limitation of PC-9801 keyboard.
 You will have to connect keyboard with converter first, and then plug them into USB port.
