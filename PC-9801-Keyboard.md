@@ -88,6 +88,17 @@ Enable Winkey: s95 r00FA s03 r00FA
 USB configured.
 ```
 
+CMP-6D1Y7: New type and Windows key is enabled
+```
+TMK:6a6c07/LUFA:d6a7df
+
+Keyboard Type: s9F r00FA r00A0 r0080 [NEW]
+Inhibit Repeat: s9C r00FA s70 r00FA
+Enable Winkey: s95 r00FA s03 r00FA
+USB configured.
+```
+https://geekhack.org/index.php?topic=110094.msg3164146#msg3164146
+
 
 ## Scan Codes
 ### PC-9801
