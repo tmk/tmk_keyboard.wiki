@@ -100,9 +100,13 @@ response from keyboard:
 
     FAh: ACK
     FCh: NACK
-    FBh: ????(Undocumented)
+    FBh: Not Ready?(Undocumented)
 ```
 FBh: https://geekhack.org/index.php?topic=110094.msg3164367#msg3164367
+
+Apparently, you need to receive extra byte when receiving FBh response. Confirmed with PC-9801-119(CMP-6D1Y7).
+https://geekhack.org/index.php?topic=110094.msg3164441#msg3164441
+
 
 ### LED control
 `9Dh 7xh`
