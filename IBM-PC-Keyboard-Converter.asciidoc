@@ -608,6 +608,31 @@ https://geekhack.org/index.php?topic=103648.msg3047679#msg3047679
 ====
 
 
+== Siemens F500
+Auto-switching is not confirmed. It looks like a normal AT keyboard and works with TMK converter in AT protocol.
+Soarer's converter works in XT protocol reportedly.
+
+https://github.com/tmk/tmk_keyboard/pull/760#issuecomment-1593436959
+
+.Debug log
+[%collapsible.result]
+====
+```
+TMK:b604da/LUFA:d6a7df
+
+USB configured.
+
+Loop start.
+I2500 I2500 
+2501 PRT:10 ISR:EA90 rAA A5501 wFF rFA A5504 wFF R R R R R R R R R R rAA W6213 
+6213 ERR:11 ISR:8000 wF2 rFA rAB r83 R6719 
+ID:AB83(AT) S6719 wED rFA w02 rFA L6726 X6726 
+
+rE0 r12 rE0 r00 rE0 rF0 r00 rE0 rF0 r12
+```
+====
+
+
 == IBM Enhanced Keyboard
 Some of Model M IBM Enhanced keyboards is known to be compatible to both AT and XT protocol.
 
