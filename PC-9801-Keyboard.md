@@ -100,7 +100,9 @@ response from keyboard:
 
     FAh: ACK
     FCh: NACK
+    FBh: ????(Undocumented)
 ```
+FBh: https://geekhack.org/index.php?topic=110094.msg3164367#msg3164367
 
 ### LED control
 `9Dh 7xh`
