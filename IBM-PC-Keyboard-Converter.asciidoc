@@ -609,7 +609,9 @@ https://geekhack.org/index.php?topic=103648.msg3047679#msg3047679
 
 
 == Siemens F500
-Auto-switching is not confirmed. It looks like a normal AT keyboard and works with TMK converter in AT protocol.
+Auto-switching behaviour is not confirmed.
+
+As of 2023-06 it is recognized as normal AT keyboard and works with TMK IBMPC converter. 
 Soarer's converter works in XT protocol reportedly.
 
 https://github.com/tmk/tmk_keyboard/pull/760#issuecomment-1593436959
@@ -631,6 +633,9 @@ ID:AB83(AT) S6719 wED rFA w02 rFA L6726 X6726
 rE0 r12 rE0 r00 rE0 rF0 r00 rE0 rF0 r12
 ```
 ====
+
+The keyboard was recoginized as XT with TMK IBMPC converter as of 2020-11.
+https://geekhack.org/index.php?topic=103648.msg2984619#msg2984619
 
 
 == IBM Enhanced Keyboard
