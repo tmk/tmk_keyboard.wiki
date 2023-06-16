@@ -869,7 +869,7 @@ The keyobard stars up with Code Set 2 and can be switched to Code Set 3. Code Se
 https://github.com/tmk/tmk_keyboard/pull/760#issuecomment-1585421234
 - Keyboard ID: AB83
 
-'TERM FUNC' key sneds special scan code sequence.
+'TERM FUNC' key sneds special scan code sequence: `rE0 r12 rE0 r00 rE0 rF0 r00 rE0 rF0 r12`
 <details><summary>Open</summary>
 
 ```
