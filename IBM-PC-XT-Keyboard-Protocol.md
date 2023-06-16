@@ -584,6 +584,15 @@ Pravetz 16 is Bulgarian IBM PC/XT clone computer. Its keyboard has two specific 
 https://i.imgur.com/zqpAMm2.jpg
 https://github.com/tmk/tmk_keyboard/pull/578#issuecomment-432908900
 
+### Siemens F500
+Scan code of 'TERM FUNC' key is `0x65`.
+
+https://geekhack.org/index.php?topic=103648.msg2984619#msg2984619
+
+The keyboard seems to support AT/XT Auto-Switching.
+
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-Keyboard-Converter#siemens-f500
+
 ### AT/XT Auto Switching keyboards
 Some keyboards change its protocols according to host automatically.
 
