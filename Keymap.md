@@ -338,12 +338,12 @@ Turns off layer state on press and activates on release.
 
 
 #### 2.2.9 Set layer
-Turn on layer only.
+Turn on a layer only with disabling other layers.
 `layer_state = (1<<layer) [layer: 0-31]`
 
     ACTION_LAYER_SET(layer, on)
 
-Turns on layer only and clear all layer on release..
+Turns on a layer only with disabling other layers on press and clear all layer on release.
 
     ACTION_LAYER_SET_CLEAR(layer)
 
