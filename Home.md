@@ -45,6 +45,8 @@ Build with proper makefile such as `Makefile.unimap`.
     $ make clean -f Makefile.unimap
     $ make all   -f Makefile.unimap
 
+You will see firmware HEX file in current directory.
+
 ## Build with custom keymap
 To build with your custom keymap file you need to add `KEYMAP=<keymap_name>` to the commands.
 `<keymap_name>` is `hasu` if your kemap file is `unimap_hasu.c`, for example.
