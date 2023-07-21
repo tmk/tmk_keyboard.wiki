@@ -51,8 +51,8 @@ You will see firmware HEX file in current directory.
 To build with your custom keymap file you need to add `KEYMAP=<keymap_name>` to the commands.
 `<keymap_name>` is `hasu` if your kemap file is `unimap_hasu.c`, for example.
 
-    $ KEYMAP=<keymap_name> make clean -f Makefile.unimap
-    $ KEYMAP=<keymap_name> make all   -f Makefile.unimap
+    $ make clean -f Makefile.unimap KEYMAP=<keymap_name>
+    $ make all   -f Makefile.unimap KEYMAP=<keymap_name> 
 
 
 ## Build environment
