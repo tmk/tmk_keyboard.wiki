@@ -29,6 +29,32 @@ Keymap editor is available for TMK products. You can edit keymap and download fi
 
 
 # Build firmware
+## Source code
+Use `git clone` to get codes in this repo. 'Download ZIP' link [**won't work**](https://github.com/tmk/tmk_keyboard/issues/742) because you need to `git submodule` to get libraries.
+
+    $ git clone https://github.com/tmk/tmk_keyboard.git
+    $ cd tmk_keyboard
+    $ git submodule init
+    $ git submodule update
+
+Move to project directory.
+
+    $ {keyboard, converter}/<project_name>
+
+Build with proper makefile such as `Makefile.unimap`.
+
+    $ make clean -f Makefile.unimap
+    $ make all   -f Makefile.unimap
+
+## Build with custom keymap
+To build with your custom keymap file you need to add `KEYMAP=<keymap_name>` to the commands.
+`<keymap_name>` is `hasu` if your kemap file is `unimap_hasu.c`, for example.
+
+    $ KEYMAP=<keymap_name> make clean -f Makefile.unimap
+    $ KEYMAP=<keymap_name> make all   -f Makefile.unimap
+
+
+
 ## AVR GCC
 Cofirmed that AVR GCC 5.4.0(ubuntu) and 7.3.0(Microchip/Atmel) works.
 
@@ -39,8 +65,7 @@ Use [toolchain provided by Microchip/Atmel](https://www.microchip.com/en-us/tool
 GCC Release Notes: https://gcc.gnu.org/releases.html
 
 
-## Source code
-Use `git clone` to get codes in this repo, ['Download ZIP' **won't work**](https://github.com/tmk/tmk_keyboard/issues/742) because you need to `git submodule` to build firmware.
+
 
 ## Build on Windows
 Don't use WinAVR with TMK anymore unless you know what you are doing and can help yourself. Instead use one of methods below.
