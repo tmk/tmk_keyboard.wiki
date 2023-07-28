@@ -35,8 +35,9 @@ Default address of keyboard is 2. Most of other keyboards should be supported.
 - Apple Standard Keyboard ISO(4) - M0118
 - Apple Adjustable Keyboard($10) - M1242
 - Apple Desktop Bus Keyboard - 658-4081
-- Supported layouts - ANSI, ISO, JIS
+- [Key Tronic TrakPro(Mac) with track ball](https://www.computerhistory.org/collections/catalog/102730905)
 
+Supported layouts: ANSI, ISO, JIS
 
 ### Mouse
 Default address of mouse is 3. Mouse handler ID below are curretnly supported.
