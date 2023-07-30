@@ -275,8 +275,8 @@ In NICOLA modes the two space bars in the center are hard-coded for Thumb-shift 
 
 In JIS mode all of the three space bars act just as space. They are logically identical key, you can remap them but all of them act in same way. 
 
-## PC9801-106 98標準キーボード without Windows key
-Key legend difference
+## PC9801-116
+Key legend difference with PC-9801-106:
 |PC9801-116   |PC98      |
 |-            |-         |
 |End          |HELP      |
@@ -288,6 +288,13 @@ Key legend difference
 |Print Screen |COPY      |
 |F11          |vf1       |
 |F12          |vf2       |
+
+These keys are specific to PC-9801-116.
+- 右CTRL
+- Num Lock
+- 右Atl
+- 半角/全角
+- Scroll Lock
 
 https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-2.html
 
