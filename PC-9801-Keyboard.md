@@ -255,15 +255,14 @@ Not confirmed.
 
 
 # PC98 Keyboards
-- [NEC PC-9801-98-S02 楽々キーボード - raku raku keyboard](https://deskthority.net/photos-f62/nec-pc-9801-98-s02-t5212.html)
-- [NEC FC-9801-KB6](https://github.com/tmk/tmk_keyboard/issues/666)
 - NEC PC-9801V Keyboard
-- Digital Wave Dboard sono1
 - [PC-9801-106](https://support.nec-lavie.jp/support/product/data/spec/acb/95010028-1.html) - 標準キーボード
 - [PC-9801-114 KBDP03 PC-PTOS](https://imgur.com/a/3Zq7nyV) - [PC-PTOS specific keys are not supported](https://support.nec-lavie.jp/support/product/data/spec/acb/95074002-1.html) by TMK PC98-USB converter at this point.
 - PC-9801-115 文豪DPキーボード - not confirmed.
 - [PC-9801-116](https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-1.html) - looks like PC/AT 106 keyboard without Windows key
 - [PC-9801-119](https://support.nec-lavie.jp/support/product/data/spec/acb/95110065-1.html) - 標準キーボード（９５）with Windows and Menu key for PC-9821 - labeled as CMP-6D1Y7, CMP-6D0Y7
+- [NEC PC-9801-98-S02 楽々キーボード - raku raku keyboard](https://deskthority.net/photos-f62/nec-pc-9801-98-s02-t5212.html)
+- [NEC FC-9801-KB6](https://github.com/tmk/tmk_keyboard/issues/666)
 
 ## Digital Wave Dboard sono1
 - [Digital Wave Dboard sono1](https://i.imgur.com/bmZ7V8Z.jpg)
@@ -271,7 +270,7 @@ Not confirmed.
 
 The keyboard has slide switch on right side to select between three modes. Two of them for NICOLA(Thumb-shift) and the last one is JIS.
 
-In NICOLA modes the two space bars in the center are hard-coded for Thumb-shift Japanese input and it is impossilbe to remap them. The right sapce bar acts just as sapce and it can be remapped. Unless you use this keyboard for Japanese input these modes won't be unuseful for you.
+In NICOLA modes the two space bars in the center are hard-coded for Thumb-shift Japanese input and it is impossilbe to remap them. The right sapce bar acts just as sapce and it can be remapped. Unless you use this keyboard for Japanese input these modes won't be useful for you.
 
 In JIS mode all of the three space bars act just as space. They are logically identical key, you can remap them but all of them act in same way. 
 
@@ -289,7 +288,7 @@ Key legend difference with PC-9801-106:
 |F11          |vf1       |
 |F12          |vf2       |
 
-These keys are specific to PC-9801-116.
+These keys are specific to PC-9801-116. Scan codes for them are unknown.(TODO)
 - 右CTRL
 - Num Lock
 - 右Atl
