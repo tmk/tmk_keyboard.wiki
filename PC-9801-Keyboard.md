@@ -153,7 +153,7 @@ USB configured.
 ```
 
 ```
-Dboard sono1: Seems to recognze buy without Windows key
+Dboard sono1: Seems to recognze but without Windows key
 TMK:b604da/LUFA:d6a7df
 
 Keyboard Type: s9F rFFFF [OLD]
