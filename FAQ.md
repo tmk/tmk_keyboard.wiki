@@ -95,24 +95,24 @@ In C `1` means one of **int** type which is **16bit** in case of AVR so you can'
 
 
 ## Pull-up Resistor
-Keyboard converter should have pull up resistor on signal line. Without the resistors it may not work correctly. Place the resistor between VCC and signal like diagram below.
+Keyboard converter needs pull up resistor on signal lines in most cases. Without the pull-up resistors it may not work correctly.
 
-Proper resistor value depends on your keyboard and controller.
-1K-4.7K Ohm is recommended but 10K also works in many cases.
+Place the resistor between VCC and signal line like diagram below. In general 1K-4.7K Ohm is recommended for keyboard converters. Consult with instructions of target converter.
 
-For example:
+IBMPC converter(for example):
 ```
-Keyboard       Conveter
-               ,------.
-5V------+------|VCC   |
-        |      |      |
-        R      |      |
-        |      |      |
-Signal--+------|PD0   |
-               |      |
-GND------------|GND   |
-               `------'
-R: 1K Ohm resistor
+Keyboard                                       MCU(AVR)
+   -----.                                      ,-----.
+      5V|------------------------------+--+----|VCC  |
+        |                              |  |    |     |
+        |                              R  R    |     |
+        |                              |  |    |     |
+    DATA|------------------------------|--+----|PD0  |
+   CLOCK|------------------------------+-------|PD1  |
+        |                                      |     |
+     GND|--------------------------------------|GND  |
+   -----'                                      `-----'
+R: 1K-4.7K Ohm resistor
 ```
 
 https://github.com/tmk/tmk_keyboard/issues/71
