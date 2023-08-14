@@ -719,3 +719,21 @@ TMK converter translates the key into Keypad* on USB HID.
 === Special Key Combo
 - https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#special-key-combo
 - https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#scan-code-special-handling
+
+
+== Pull-Up Resistor
+Pull up resistors of 1-4.7K Ohm on both Data and Clock line are strongly recommended, without them it won't work in some cases.
+```
+Keyboard                                       MCU(AVR)
+   -----.                                      ,-----.
+      5V|------------------------------+--+----|VCC  |
+        |                              |  |    |     |
+        |                              R  R    |     |
+        |                              |  |    |     |
+    DATA|------------------------------|--+----|PD0  |
+   CLOCK|------------------------------+-------|PD1  |
+        |                                      |     |
+     GND|--------------------------------------|GND  |
+   -----'                                      `-----'
+R: 1K-4.7K Ohm resistor
+```
