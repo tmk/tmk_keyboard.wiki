@@ -722,7 +722,7 @@ TMK converter translates the key into Keypad* on USB HID.
 
 
 == Pull-Up Resistor
-Pull up resistors of 1-4.7K Ohm on both Data and Clock line are strongly recommended, without them it won't work in some cases.
+Pull-up resistors of 1-4.7K Ohm on both Data and Clock line are strongly recommended, without them it won't work in some cases.
 ```
 Keyboard                                       MCU(AVR)
    -----.                                      ,-----.
