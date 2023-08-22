@@ -105,6 +105,11 @@ v0.99  First public release
 ```
 
 # MEMO
+## Code Behaviours
+> my software attempts to track both the rising and falling edges of the clock signal
+
+https://geekhack.org/index.php?topic=17458.msg362823#msg362823
+
 ## force command
 The force command disables the auto-detection of keyboard type. It is only very rarely needed!
 
