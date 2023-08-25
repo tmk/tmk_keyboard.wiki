@@ -1,5 +1,10 @@
-# AMIGA
+# AMIGA Keyboard
 https://www.amigarealm.com/computing/knowledge/hardref/aph.htm
+
+## Pinouts
+compatible to IBM PC AT/XT
+
+![](http://www.kbdbabel.org/conn/kbd_connector_amiga.png)
 
 # SGI Keyboard
 Keyboard:
