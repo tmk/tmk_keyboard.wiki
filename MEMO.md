@@ -2,7 +2,12 @@
 https://www.amigarealm.com/computing/knowledge/hardref/aph.htm
 
 ## Pinouts
-compatible to IBM PC AT/XT
+compatible to IBM PC AT and PS/2
+
+| model | connector|
+| - | - |
+| AMIGA 2000/3000 | DIN-5P|
+| AMIG 4000 | Mini-DIN-6P|
 
 ![](http://www.kbdbabel.org/conn/kbd_connector_amiga.png)
 
