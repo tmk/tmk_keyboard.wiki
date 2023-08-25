@@ -11,6 +11,8 @@ compatible to IBM PC AT and PS/2
 
 ![](http://www.kbdbabel.org/conn/kbd_connector_amiga.png)
 
+https://allpinouts.org/pinouts/connectors/input_device/keyboard-amiga-6-pin/
+
 # SGI Keyboard
 Keyboard:
 http://www.sgistuff.net/hardware/other/input.html
