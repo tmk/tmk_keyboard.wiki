@@ -1,6 +1,8 @@
 # AMIGA Keyboard
 https://www.amigarealm.com/computing/knowledge/hardref/aph.htm
 
+https://archive.org/details/amiga-hardware-reference-manual-3rd-edition/page/357/mode/2up?view=theater
+
 ## Pinouts
 compatible to IBM PC AT and PS/2
 
