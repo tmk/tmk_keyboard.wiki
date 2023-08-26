@@ -4,6 +4,7 @@ https://www.amigarealm.com/computing/knowledge/hardref/aph.htm
 https://archive.org/details/amiga-hardware-reference-manual-3rd-edition/page/357/mode/2up?view=theater
 
 ## Scan Codes
+https://archive.org/details/amiga-hardware-reference-manual-3rd-edition/page/254/mode/1up?view=theater
 ```
 AMIGA 500/2000/3000
 
