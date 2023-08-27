@@ -34,7 +34,7 @@
 - http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
 # Pinouts
-Mini-DIN-6P female socket from the front:
+Mini-DIN-6P Female socket from the front:
 ```
       ,--_--.       1: Data
      / o6 5o \      2: (Data2)
@@ -44,7 +44,7 @@ Mini-DIN-6P female socket from the front:
                     6: (Clock2)
 ```
 
-DIN-5P(180-deg) Female 
+DIN-5P(180-deg) Female socket from the front:
 ```
      .---. .---.
     /    |_|    \
