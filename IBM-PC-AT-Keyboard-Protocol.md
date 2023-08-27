@@ -34,15 +34,26 @@
 - http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
 # Pinouts
-```
 Mini-DIN-6P female socket from the front:
-
+```
       ,--_--.       1: Data
      / o6 5o \      2: (Data2)
     | o4   3o |     3: GND
      - 2o o1 -      4: 5V
       `-___-'       5: Clock
                     6: (Clock2)
+```
+
+DIN-5P(180-deg) Female 
+```
+     .---. .---.
+    /    |_|    \
+   /             \    1: Clock
+  | 3           1 |   2: Data
+  | o  5     4  o |   3: Reset(XT Type-1)
+   \  o   2   o  /    4: GND
+    \     o     /     5: 5V
+     `--.___,--'
 ```
 
 # Protocol
