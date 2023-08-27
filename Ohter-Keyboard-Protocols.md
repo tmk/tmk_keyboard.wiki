@@ -4,8 +4,7 @@
 # Pinouts
 Mini-DIN-6P (NOT compatible to PS/2)
 
-PS/2 female socket from the front:
-
+    female socket from the front:
       ,--_--.       1: Reset
      / o6 5o \      2: NC
     | o4   3o |     3: GND
