@@ -356,7 +356,17 @@ https://en.wikipedia.org/wiki/Intel_MCS-48#Variants
 
 
 ## Connector
-DIN 5P 180-degree
+DIN-5P(180-deg) Female socket from the front:
+```
+     .---. .---.
+    /    |_|    \
+   /             \    1: Clock
+  | 3           1 |   2: Data
+  | o  5     4  o |   3: Reset(XT Type-1)
+   \  o   2   o  /    4: GND
+    \     o     /     5: 5V
+     `--.___,--'
+```
 
 ![](https://web.archive.org/web/20191117093845if_/http://www.kbdbabel.org/conn/kbd_connector_ibmpc.png)
 
