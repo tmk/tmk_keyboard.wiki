@@ -1,4 +1,5 @@
 - [Technical Reference](#technical-reference)
+- [Pinouts](#pinouts)
 - [Protocol](#protocol)
     - [Clock and Data Signals](#clock-and-data-signals)
     - [Waveform](#waveform)
