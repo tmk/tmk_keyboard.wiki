@@ -255,8 +255,9 @@ Not confirmed.
 
 
 # PC98 Keyboards
-- NEC PC-9801 Keyboard (dark cable, without NFER)
-- NEC PC-9801V Keyboard
+- PC-9801 First Gen. (DIN-8P, not Mini-DIN)
+- PC-9801 Keyboard (dark cable, without NFER)
+- PC-9801V Keyboard
 - [PC-9801-106](https://support.nec-lavie.jp/support/product/data/spec/acb/95010028-1.html) - 標準キーボード
 - [PC-9801-114 KBDP03 PC-PTOS](https://imgur.com/a/3Zq7nyV) - [PC-PTOS specific keys are not supported](https://support.nec-lavie.jp/support/product/data/spec/acb/95074002-1.html) by TMK PC98-USB converter at this point.
 - PC-9801-115 文豪DPキーボード - not confirmed.
