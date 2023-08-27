@@ -1,3 +1,11 @@
+# ACORN ARCHIMEDES Keyboard
+- A3000 Technical Reference Manual p.14 https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_A3000TRM.pdf
+
+# Pinouts
+Mini-DIN-6P (NOT compatible to PS/2)
+
+- A300 Service Manual p.21 https://www.retro-kit.co.uk/user/custom/Acorn/32bit/A310/manuals/Acorn-A300-ServiceManual.pdf
+
 # AMIGA Keyboard
 https://www.amigarealm.com/computing/knowledge/hardref/aph.htm
 
