@@ -8,7 +8,7 @@ Mini-DIN-6P (NOT compatible to PS/2)
       ,--_--.       1: Reset
      / o6 5o \      2: NC
     | o4   3o |     3: GND
-     - 2o o1 -      4: VCC
+     - 2o o1 -      4: 5V
       `-___-'       5: In(from keyboard)
                     6: Out(to keyboard)
 
@@ -71,6 +71,16 @@ compatible to IBM PC AT and PS/2
 | - | - |
 | AMIGA 2000/3000 | DIN-5P|
 | AMIG 4000 | Mini-DIN-6P|
+
+```
+Mini-DIN-6P female socket from the front:
+  ,--_--.       1: Data
+ / o6 5o \      2: NC
+| o4   3o |     3: GND
+ - 2o o1 -      4: 5V
+  `-___-'       5: Clock
+                6: NC
+```
 
 ![](http://www.kbdbabel.org/conn/kbd_connector_amiga.png)
 
