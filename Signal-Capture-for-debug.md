@@ -34,6 +34,10 @@ Signal Capture prints signal data in text format on [`hid_listen`](https://githu
 ### Convert into VCD format
 Capture records need to be convertered into [Value Change Dump(VCD)](https://en.wikipedia.org/wiki/Value_change_dump) format using [tmk_core/common/capture2vcd.py](https://github.com/tmk/tmk_keyboard/blob/signal_capture/tmk_core/common/capture2vcd.py) to see signal.
 
+You need to install [pyvcd](https://github.com/westerndigitalcorporation/pyvcd) (not `vcd`).
+
+    $ pip3 install pyvcd
+
 
     $ python3 capture2vcd.py <capture_file>
 
