@@ -48,7 +48,7 @@ or
 
 
 ### View signals
-You can see converted VCD data with tool like [sigrok PulsView](https://sigrok.org/wiki/Downloads).
+You can see converted VCD data with tool like [Sigrok PulsView](https://sigrok.org/wiki/Downloads).
 
 
 ![](https://i.imgur.com/om5h8ez.png)
