@@ -1,5 +1,3 @@
-https://github.com/tmk/tmk_keyboard/wiki/FAQ#pull-up-resistor
-
 Keyboard converter needs pull up resistor on signal lines in most cases. Without the pull-up resistors it may not work correctly.
 
 Place the resistor between VCC and signal line like diagram below. In general 1K-4.7K Ohm is recommended for keyboard converters. Consult with instructions of target converter.
