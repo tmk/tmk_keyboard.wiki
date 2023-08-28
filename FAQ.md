@@ -97,7 +97,11 @@ In C `1` means one of **int** type which is **16bit** in case of AVR so you can'
 ## Pull-up Resistor
 Keyboard converter needs pull up resistor on signal lines in most cases. Without the pull-up resistors it may not work correctly.
 
-Place the resistor between VCC and signal line like diagram below. In general 1K-4.7K Ohm is recommended for keyboard converters. Consult with instructions of target converter.
+Place the resistor between VCC and signal line like diagram below. In general 1K-4.7K Ohm is recommended for keyboard converters. You can use 1/10W or higher power rating of resistor.
+
+See [this](https://github.com/tmk/tmk_keyboard/wiki/Pull%E2%80%90Up-Resistor
+) for more details.
+
 
 IBMPC converter(for example):
 ```
@@ -114,11 +118,8 @@ Keyboard                                       MCU(AVR)
    -----'                                      `-----'
 R: 1K-4.7K Ohm resistor
 ```
+Consult with instructions of target converter.
 
-https://github.com/tmk/tmk_keyboard/issues/71
-
-### Pull-up for ADB converter
-Check this. https://github.com/tmk/tmk_keyboard/wiki/Apple-Desktop-Bus#pull-up-resistor
 
 
 
