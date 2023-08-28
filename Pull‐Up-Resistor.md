@@ -23,6 +23,10 @@ R: 1K-4.7K Ohm resistor
 https://github.com/tmk/tmk_keyboard/issues/71
 
 
+# Troubles
+People have had many troubles without pull-up.
+
+https://geekhack.org/index.php?topic=103648.msg3170365#msg3170365
 
 
 # Power rating
