@@ -59,15 +59,24 @@ You can see converted VCD data with tool like [Sigrok PulsView](https://sigrok.o
 ### Capture record format
 Captured data are stored in ring buffer at AVR SRAM(0x100-2FF) temporarily and then, printed in format below.
 
-TBD:
 ```
-    # Pin change:
-    #     TTTP
-    # Timer overflow:
-    #     CC0P
-    # P:Pin(4bit)
-    # T:Timer(12bit)[us]
-    # C:Overflow count(8bit)
+Capture record format:
+
+    P: pin state(4-bit)
+    T: timer(us)
+    C: overflow count(4096 per count)
+
+    1. Pin change:      TTTP
+    pin state should be changed from state of previous record.
+    TTT indicates time(12-bit):     0-FFFh(4095)
+
+    2. Time elapsed:    CC0P
+    pin state should be same as state of previous record.
+    CC indicates time elapsed:      CC(1-255) * 1000h(4096)
+
+    3. Time elapsed:    000P
+    pin state should be same as state of previous record.
+    this indicates time elapsed:    256 * 1000h(4096)
 ```
 
 # Sigrok
