@@ -5,14 +5,20 @@
 This is not that useful if you have already logic analyzer or oscilloscope.
 This can be used by users who don't have such equipments to see signal of their keyboard.
 
-There are firmwares with 'Signal Capture' feature enabled.
+'Signal Capture' firmwares code is available for converters listed below.
 
-For IBMPC converter: https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/ibmpc_usb
+- IBMPC converter: https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/ibmpc_usb
 
-For PC98 converter: https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/pc98_usb
+- PC98 converter: https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/pc98_usb
 
+## Prebuilt firmware
+Download proper firmware `*_capture_*.hex` for your converter.
 
-Build 'Signal Capture' firmware and flash it onto your converter with command below.
+- https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/ibmpc_usb/binary
+- https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/pc98_usb/binary
+
+## Build firmware
+Build 'Signal Capture' firmware and flash it onto your converter with commands like below.
 
     make -f Makefile.capture clean
     make -f Makefile.capture
