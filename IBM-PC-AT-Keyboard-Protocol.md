@@ -436,8 +436,8 @@ Most of PS/2 Keyboards has this ID.
 - Cherry G84-4100
 - Topre Realforce 101 ML0100
 - IBM 101 US English
-- IBM 5576-A01
-- OADG 104/109
+- IBM 5576-A01([OADG 4-14](https://archive.org/details/OADG1991/page/n252/mode/1up))
+- OADG 104/109(OADG 4-14)
 - AX Keyboard
 - [Siemens S26381-K257-L120](https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527)
 - [Tandberg TDV 5020](#tandberg-tdv-5020) (with 0x80-prefix codes)
