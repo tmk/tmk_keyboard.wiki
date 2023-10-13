@@ -12,7 +12,7 @@ Mini-DIN-6P (NOT compatible to PS/2)
       `-___-'       5: In(from keyboard)
                     6: Out(to keyboard)
 
-- A300 Service Manual p.21 https://www.retro-kit.co.uk/user/custom/Acorn/32bit/A310/manuals/Acorn-A300-ServiceManual.pdf
+- A300 Service Manual p.67 https://www.retro-kit.co.uk/user/custom/Acorn/32bit/A310/manuals/Acorn-A300-ServiceManual.pdf
 
 
 # AMIGA Keyboard
