@@ -1,18 +1,3 @@
-# ACORN ARCHIMEDES Keyboard
-- A3000 Technical Reference Manual p.14 https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_A3000TRM.pdf
-
-# Pinouts
-Mini-DIN-6P (NOT compatible to PS/2)
-
-    Mini-DIN-6P female socket from the front:
-      ,--_--.       1: Reset
-     / o6 5o \      2: NC
-    | o4   3o |     3: GND
-     - 2o o1 -      4: 5V
-      `-___-'       5: In(from keyboard)
-                    6: Out(to keyboard)
-
-- A300 Service Manual p.67 https://www.retro-kit.co.uk/user/custom/Acorn/32bit/A310/manuals/Acorn-A300-ServiceManual.pdf
 
 
 # AMIGA Keyboard
