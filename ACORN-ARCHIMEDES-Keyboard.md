@@ -15,3 +15,11 @@ Mini-DIN-6P (NOT compatible to PS/2)
 ![](https://i.imgur.com/8XQgdCq.png)
 
 [A300 Service Manual p.67](https://www.retro-kit.co.uk/user/custom/Acorn/32bit/A310/manuals/Acorn-A300-ServiceManual.pdf)
+
+## Reset pin
+Reset pin indicates that reset button on keyboard is pushed by user. This is pulled down to ground and used to reset chips on system.
+
+## NC pin
+According to schematics this pin is given 12V on system. Keyboard is not connected to the pin.
+
+[A300 Service Manual p.126](https://www.retro-kit.co.uk/user/custom/Acorn/32bit/A310/manuals/Acorn-A300-ServiceManual.pdf)
