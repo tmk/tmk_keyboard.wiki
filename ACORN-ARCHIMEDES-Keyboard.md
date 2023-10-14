@@ -25,3 +25,9 @@ Reset pin indicates that reset button on keyboard is pushed by user. This is pul
 Notice that this pin is given 12V on system according to schematics. A300 Keytronic keyboard is not connected to the pin.
 
 [A300 Service Manual p.126](https://www.retro-kit.co.uk/user/custom/Acorn/32bit/A310/manuals/Acorn-A300-ServiceManual.pdf)
+
+
+# Resources
+## Acorn Manuals
+https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Manuals.html
+https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Manuals.html
