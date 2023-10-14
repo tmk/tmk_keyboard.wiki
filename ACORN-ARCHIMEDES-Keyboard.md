@@ -2,6 +2,8 @@
 
 # Protocol
 - A3000 Technical Reference Manual p.14 https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_A3000TRM.pdf
+- IOC Datasheet p.11
+https://bitsavers.org/pdf/acorn/IOC_Datasheet_Sep86.pdf
 
 # Pinouts
 Mini-DIN-6P (NOT compatible to PS/2)
@@ -28,6 +30,8 @@ Notice that this pin is given 12V on system according to schematics. A300 Keytro
 
 
 # Resources
-## Acorn Manuals
+- Acorn Manuals
 https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Manuals.html
-https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Manuals.html
+
+- Bitsavers
+https://bitsavers.org/pdf/acorn/
