@@ -5,6 +5,10 @@
 - IOC Datasheet p.11
 https://bitsavers.org/pdf/acorn/IOC_Datasheet_Sep86.pdf
 
+## KART
+## IOC
+
+
 # Pinouts
 Mini-DIN-6P (NOT compatible to PS/2)
 
