@@ -18,6 +18,8 @@ You can make your own coverter easily if you are familiar to AVR. Reset pin is o
         In(from keyboard)   PD1
         Out(to keyboard)    PD3
         Reset               PD0
+        5V                  VCC
+        GND                 GND
 
 
 # Protocol
