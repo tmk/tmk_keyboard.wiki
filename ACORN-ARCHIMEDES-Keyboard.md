@@ -101,7 +101,6 @@ pulse width: 32us = 1sec / 31250
 
 
 # Pinouts
-Mini-DIN-6P (NOT compatible to PS/2)
 
     Mini-DIN-6P female socket from the front:
       ,--_--.       1: Reset
@@ -122,6 +121,22 @@ Reset pin indicates that reset button on keyboard is pushed by user. This is pul
 Notice that this pin is given 12V on system according to schematics. A300 Keytronic keyboard is not connected to the pin.
 
 [A300 Service Manual p.126](https://www.retro-kit.co.uk/user/custom/Acorn/32bit/A310/manuals/Acorn-A300-ServiceManual.pdf)
+
+
+
+# TMK Archimedes keyboard converter
+tmk_keyboard/converter/archimedes_usb/
+
+Target microcontroller is Atmel ATMega32U2 by default but porting this project to other 8-bit AVR controllers would be easy.
+
+### wirings
+
+        Archimedes          AVR pin
+        ----------------------------
+        In(from keyboard)   PD1
+        Out(to keyboard)    PD3
+        Reset               PD0
+
 
 
 # Resources
