@@ -2,23 +2,68 @@
 - [A3000 Technical Reference Manual](https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_A3000TRM.pdf) p.14 
 - [IOC Datasheet](https://bitsavers.org/pdf/acorn/IOC_Datasheet_Sep86.pdf) p.11
 
+## Commands
 
-## KART
+    HRST    FFh                         keyboard reset
+    RAK1    FEh                         response in reset protocol
+    RAK2    FDh                         response in reset protocol
+    RQMP    22h                         request for mouse data
+    PRST    21h                         do nothing
+    RQID    20h                         request keyboard ID
+    LEDS    0000 0xxx                   Set LED state
+                  ||`--- Caps Lock
+                  |`---- Num Lock
+                  `----- Scroll Lock
+    RQPD    0100 xxxx                   request to echo data. keyboard replies with PDAT.
+                 ````--- Data
+    BACK    3Fh
+    NACK    30h
+    SACK    31h
+    MACK    32h
+    SMAK    33h
+
+    KDDA    1100 xxxx                   key down data comprised of two bytes
+                 ````--- Row(first byte)/Col(second byte)
+    KUDA    1101 xxxx                   key up data comprised of two bytes
+                 ````--- Row(first byte)/Col(second byte)
+
+## Reset
+Keyboard sends `HRST` to System when it powers up and detects user reset or error.
+Also keyboard reply with `HRST` to `HRST` command from system.
+
+Reset sequence:
+
+    System                      Keyboard
+    ------------------------------------------------------
+    sends HRST
+                                sends HRST(as reply)
+    sends RAK1
+                                sends RAK1(as reply)
+    sends RAK2
+                                sends RAK2(as reply)
+    sends SMAK/SACK/MACK
+                                no reply for last ack
+
+
+## Data
 The protocol is essentially half duplex, so in normal operation the keyboard controller will not send a second byte until it has received an Ack.
 
-## IOC
 
-## Key Matrix
+### Scan code
+Keyboard sends code for key event with command `KDDA`(key down) or `KUDA`(key up).
+
 |R/C|  0|  1|  2|  3|  4|  5|  6|  7|  8|  9|  A|  B|  C|  D|  E|  F|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  0|ESC| F1| F2| F3| F4| F5| F6| F7| F8| F9|F10|F11|F12|PrS|Scr|Brk|
+|  0|ESC| F1| F2| F3| F4| F5| F6| F7| F8| F9|F10|F11|F12|Prt|ScL|Brk|
 |  1| `~|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0| -_| =+|  £| BS|Ins|
 |  2|Hom|PgU|NmL| P/| P*| P#|Tab|  Q|  W|  E|  R|  T|  Y|  U|  I|  O|
 |  3|  P| [{| ]}| \||Del|Cpy|PgD| P7| P8| P9|  -|LCt|  A|  S|  D|  F|
-|  4|  G|  H|  J|  K|  L| ;:| '"|Rtn| P4| P5| P6|  +|LSh|   |  Z|  X|
+|  4|  G|  H|  J|  K|  L| ;:| '"|Rtn| P4| P5| P6| P+|LSh|   |  Z|  X|
 |  5|  C|  V|  B|  N|  M| ,<| .>| /?|RSh| Up| P1| P2| P3|Cap|LAl|Spc|
 |  6|Ral|RCt|Lef|Dow|Rig| P0| P.|PEn|   |   |   |   |   |   |   |   |
 |  7|SW1|SW2|SW3|   |   |   |   |   |   |   |   |   |   |   |   |   |
+
+SW*: mouse button
 
 
 
