@@ -1,3 +1,24 @@
+# TMK Archimedes keyboard converter
+Preassembled converter will be available [here](https://geekhack.org/index.php?topic=72052.0) soon later.
+
+Archimedes converter hardware is identical to IBMPC[PS/2] converter.
+
+Source code:
+tmk_keyboard/converter/archimedes_usb/
+
+Mouse is not supported yet at this time. Contact if you have Archimedes and test the converter.
+
+Target microcontroller is Atmel ATMega32U2 by default but porting this project to other 8-bit AVR controllers would be easy.
+
+## Wirings
+
+        Archimedes          AVR pin
+        ----------------------------
+        In(from keyboard)   PD1
+        Out(to keyboard)    PD3
+        Reset               PD0
+
+
 # Protocol
 - [A3000 Technical Reference Manual](https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_A3000TRM.pdf) p.14 
 
@@ -124,20 +145,6 @@ Notice that this pin is given 12V on system according to schematics. A300 Keytro
 
 
 
-# TMK Archimedes keyboard converter
-tmk_keyboard/converter/archimedes_usb/
-
-Target microcontroller is Atmel ATMega32U2 by default but porting this project to other 8-bit AVR controllers would be easy.
-
-Mouse is not supported yet at this time.
-
-## Wirings
-
-        Archimedes          AVR pin
-        ----------------------------
-        In(from keyboard)   PD1
-        Out(to keyboard)    PD3
-        Reset               PD0
 
 
 
