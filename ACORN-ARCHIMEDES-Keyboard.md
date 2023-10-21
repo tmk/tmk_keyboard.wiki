@@ -68,8 +68,21 @@ SW*: mouse button
 # Signal
 31250 baud, 8-bit data(LSB-first), non-parity, active low
 
-start bit(0), 8-bit data(LSB first), stop bit(1)
+Format: start bit(0), 8-bit data(LSB first), stop bit(1)
 
+    0     ___ ___ ___ ___ ___ ___ ___ ___ ___
+    1 ___/   \___X___X___X___X___X___X___X___\______
+           S   0   1   2   3   4   5   6   7   S
+
+For example,
+
+    0     ___  
+    1 ___/   \______________________________________    HRST(FFh)
+           S   0   1   2   3   4   5   6   7   S
+
+    0     ___         _______         _______  
+    1 ___/   \_______/       \_______/       \______    SMAK(33h)  
+           S   0   1   2   3   4   5   6   7   S
 
 pulse width: 32us = 1sec / 31250
 
