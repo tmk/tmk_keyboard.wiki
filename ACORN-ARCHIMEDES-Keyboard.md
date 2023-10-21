@@ -26,6 +26,9 @@
                  ````--- Row(first byte)/Col(second byte)
     KUDA    1101 xxxx                   key up data comprised of two bytes
                  ````--- Row(first byte)/Col(second byte)
+    MDAT    0xxx xxxx
+             ``` ````--- X(first byte)/Y(second byte)
+                                        mouse data
 
 
 ## Reset
@@ -53,6 +56,9 @@ The protocol is essentially half duplex, so in normal operation the keyboard con
 ### Scan code
 Keyboard sends code for key event with command `KDDA`(key down) or `KUDA`(key up).
 
+    Scan code = (Row << 4) | Col
+
+Key matrix:
 |R/C|  0|  1|  2|  3|  4|  5|  6|  7|  8|  9|  A|  B|  C|  D|  E|  F|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  0|ESC| F1| F2| F3| F4| F5| F6| F7| F8| F9|F10|F11|F12|Prt|ScL|Brk|
