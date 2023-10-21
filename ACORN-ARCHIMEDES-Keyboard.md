@@ -31,7 +31,7 @@
                                         mouse data
 
 
-## Reset
+## Reset sequence
 Keyboard sends `HRST` to System when it powers up and detects user reset or error.
 Also keyboard reply with `HRST` to `HRST` command from system.
 
@@ -49,7 +49,7 @@ Reset sequence:
                                 no reply for last ack
 
 
-## Data
+## Data Transmission
 The protocol is essentially half duplex, so in normal operation the keyboard controller will not send a second byte until it has received `BACK`.
 
 
