@@ -160,3 +160,6 @@ https://bitsavers.org/pdf/acorn/
 
 - Photos
 https://imgur.com/a/1DNHK9C
+
+- Archimedes to PS/2 adapter
+https://stardot.org.uk/forums/viewtopic.php?t=9334
