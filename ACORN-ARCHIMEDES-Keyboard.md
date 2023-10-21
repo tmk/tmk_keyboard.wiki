@@ -15,16 +15,18 @@
                   `----- Scroll Lock
     RQPD    0100 xxxx                   request to echo data. keyboard replies with PDAT.
                  ````--- Data
-    BACK    3Fh
-    NACK    30h
-    SACK    31h
-    MACK    32h
-    SMAK    33h
+ 
+    BACK    3Fh                         ack for first byte
+    NACK    30h                         disable key and mouse
+    SACK    31h                         enable key
+    MACK    32h                         enable mouse
+    SMAK    33h                         enable key and mouse
 
     KDDA    1100 xxxx                   key down data comprised of two bytes
                  ````--- Row(first byte)/Col(second byte)
     KUDA    1101 xxxx                   key up data comprised of two bytes
                  ````--- Row(first byte)/Col(second byte)
+
 
 ## Reset
 Keyboard sends `HRST` to System when it powers up and detects user reset or error.
