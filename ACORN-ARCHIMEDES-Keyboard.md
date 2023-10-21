@@ -11,7 +11,7 @@ Mouse is not supported yet at this time. Contact if you have Archimedes and test
 Target microcontroller is Atmel ATMega32U2 by default but porting this project to other 8-bit AVR controllers would be easy.
 
 ## Wirings
-You can make your own coverter with AVR.
+You can make your own coverter easily if you are familiar to AVR. Reset pin is optional.
 
         Archimedes          AVR pin
         ----------------------------
