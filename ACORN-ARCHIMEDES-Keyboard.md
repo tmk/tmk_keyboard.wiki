@@ -50,11 +50,12 @@ Reset sequence:
 
 
 ## Data
-The protocol is essentially half duplex, so in normal operation the keyboard controller will not send a second byte until it has received an Ack.
+The protocol is essentially half duplex, so in normal operation the keyboard controller will not send a second byte until it has received `BACK`.
 
 
 ### Scan code
 Keyboard sends code for key event with command `KDDA`(key down) or `KUDA`(key up).
+Key data comprised of two bytes, byte1 encodes Row and byte2 does Col.
 
     Scan code = (Row << 4) | Col
 
@@ -71,6 +72,10 @@ Key matrix:
 |  7|SW1|SW2|SW3|   |   |   |   |   |   |   |   |   |   |   |   |   |
 
 SW*: mouse button
+
+### Mouse data
+Keyboard send mouse movement data with command `MDAT`.
+Mouse movement data comprised of two bytes, byte1 encodes X counts and byte2 does Y counts.
 
 
 # Signal
