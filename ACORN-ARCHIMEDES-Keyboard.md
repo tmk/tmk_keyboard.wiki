@@ -65,6 +65,14 @@ Keyboard sends code for key event with command `KDDA`(key down) or `KUDA`(key up
 SW*: mouse button
 
 
+# Signal
+31250 baud, 8-bit data(LSB-first), non-parity, active low
+
+start bit(0), 8-bit data(LSB first), stop bit(1)
+
+
+pulse width: 32us = 1sec / 31250
+
 
 # Pinouts
 Mini-DIN-6P (NOT compatible to PS/2)
