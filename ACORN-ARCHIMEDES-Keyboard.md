@@ -129,7 +129,9 @@ tmk_keyboard/converter/archimedes_usb/
 
 Target microcontroller is Atmel ATMega32U2 by default but porting this project to other 8-bit AVR controllers would be easy.
 
-### wirings
+Mouse is not supported yet at this time.
+
+## Wirings
 
         Archimedes          AVR pin
         ----------------------------
