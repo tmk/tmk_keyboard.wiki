@@ -1,6 +1,5 @@
 # Protocol
 - [A3000 Technical Reference Manual](https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_A3000TRM.pdf) p.14 
-- [IOC Datasheet](https://bitsavers.org/pdf/acorn/IOC_Datasheet_Sep86.pdf) p.11
 
 ## Commands
 
@@ -97,3 +96,4 @@ https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Manuals.html
 
 - Bitsavers
 https://bitsavers.org/pdf/acorn/
+
