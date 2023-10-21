@@ -131,3 +131,5 @@ https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Manuals.html
 - Bitsavers
 https://bitsavers.org/pdf/acorn/
 
+- Photos
+https://imgur.com/a/1DNHK9C
