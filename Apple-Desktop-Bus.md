@@ -62,7 +62,7 @@ Default address of mouse is 3. Mouse handler ID below are curretnly supported.
 - Macally 2-button Mouse (0x42) 
 - Logitech MouseMan/TrackMan Proprietary protocol (0x4C*)
 - Logitech MouseMan/TrackMan Extended protocol (0x4D*)
-- Micrspeed MacTrac (0x2F, 0x5F) - Not confirmed
+- Microspeed MacTrac (0x2F, 0x5F) - Not confirmed
 - Contour Design Countour Mouse (0x66)
 - Mouse Systems A3 Mouse/Trackball (0x03) - Not confirmed
 - CH Products Tracball Pro/DT225 (0x42) - Not confirmed
