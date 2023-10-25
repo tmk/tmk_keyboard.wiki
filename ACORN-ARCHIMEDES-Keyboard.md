@@ -136,7 +136,6 @@ pulse width: 32us = 1sec / 31250
       `-___-'       5: In(from keyboard)
                     6: Out(to keyboard)
 
-![](https://i.imgur.com/8XQgdCq.png)
 
 ### Reset pin
 Reset pin indicates that reset button on keyboard is pushed by user. This is pulled down to ground and used to reset chips on system.
