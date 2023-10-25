@@ -172,7 +172,7 @@ Rise and fall time 20 maximum, Vol to Voh or Voh to Vol. Each
 mouse switch operates with a contact closure to 0 V. The switch
 debounce period is 20 ms minimum.
 
-
+Confirmed that SW1/2/3 on A300 keyboard with TMK converter. Proper key data appeared when the pins were pulled down with 1K ohm resistor. 2023-10-25
 
 
 
