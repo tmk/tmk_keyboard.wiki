@@ -125,7 +125,9 @@ pulse width: 32us = 1sec / 31250
 
 
 # Pinouts
+[A300 Service Manual p.67](https://www.retro-kit.co.uk/user/custom/Acorn/32bit/A310/manuals/Acorn-A300-ServiceManual.pdf)
 
+## Keyboard
     Mini-DIN-6P female socket from the front:
       ,--_--.       1: Reset
      / o6 5o \      2: NC
@@ -136,16 +138,39 @@ pulse width: 32us = 1sec / 31250
 
 ![](https://i.imgur.com/8XQgdCq.png)
 
-[A300 Service Manual p.67](https://www.retro-kit.co.uk/user/custom/Acorn/32bit/A310/manuals/Acorn-A300-ServiceManual.pdf)
-
-## Reset pin
+### Reset pin
 Reset pin indicates that reset button on keyboard is pushed by user. This is pulled down to ground and used to reset chips on system.
 
-## NC pin
+### NC pin
 Notice that this pin is given 12V on system according to schematics. A300 Keytronic keyboard is not connected to the pin.
 
 [A300 Service Manual p.126](https://www.retro-kit.co.uk/user/custom/Acorn/32bit/A310/manuals/Acorn-A300-ServiceManual.pdf)
 
+
+## Mouse
+9-pin Mini DIN(not interchangeable with Microsoft bus mouse)
+
+        ______
+      /________\
+     / o9o8  o7 \
+    | o6 o5 o4 o3|
+      |  o2 o1 |
+       `------'
+
+    Pin number  Pin function            
+    6           5v supply for Mouse     
+    4           0v return for Mouse     
+    2           Switch 1                
+    3           Switch 2                
+    8           Switch 3
+    1           X Reference             
+    5           X Direction             
+    7           Y Reference             
+    9           Y Direction             
+
+Rise and fall time 20 maximum, Vol to Voh or Voh to Vol. Each
+mouse switch operates with a contact closure to 0 V. The switch
+debounce period is 20 ms minimum.
 
 
 
