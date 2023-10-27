@@ -302,7 +302,35 @@ System Sleep            E0 3F       F23            01 82
 System Wake             E0 5E       F22            01 83
         
 ```
+
 - http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
+
+
+==== Silitek SK-7100P
+[%collapsible]
+====  
+```
+Key                     Scan code   TMK default
+-------------------------------------------
+Close                   E0 43       F20*
+CD                      E0 42       F21*
+Video                   E0 44       F22*
+www                     E0 3A       F19
+U/P                     E0 1C       F18*
+RR                      E0 15       F15
+Pause                   E0 24       F17*
+Play                    E0 34       F13
+Stop                    E0 3B       F14
+FF                      E0 4D       F16
+Vol-                    E0 21       VOLD
+Vol+                    E0 32       VOLU
+Mute                    E0 23       MUTE
+Display                 E0 4B       F24*
+```
+
+- http://park10.wakwak.com/~jpspace/key/kaitai_wless.html
+- https://github.com/tmk/tmk_keyboard/commit/bd79124479be22adcc6c8e808edaf59805eb916d
+====
 
 
 == Terminal - Scan Code Set 3
