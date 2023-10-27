@@ -769,9 +769,37 @@ https://github.com/tmk/tmk_keyboard/blob/c6a6049bc85609b05a6502dbbed524d669b2b7a
 
 
 #### System Request and Print Screen
-The 'System Request' key(0x84) was introduced on IBM PC/AT 84-key and integrated into 'Print Screen' key later on Enhanced 101-key. Alt + 'Print Screen' generates scan code 0x84.
+The 'System Request' key(0x84) was introduced on IBM PC/AT 84-key and integrated into 'Print Screen' key later on Enhanced 101-key. Alt + 'Print Screen' generates scan code 0x84 on Enhanced keyboard.
 
 https://en.wikipedia.org/wiki/System_request
+
+### Media keys
+```
+Key                     Scan Code   HID
+----------------------------------------------
+Scan Next Track         E0 4D       0C 00B5
+Scan Previous Track     E0 15       0C 00B6
+Stop                    E0 3B       0C 00B7
+Play/ Pause             E0 34       0C 00CD
+Mute                    E0 23       0C 00E2
+Volume Up               E0 32       0C 00E9
+Volume Down             E0 21       0C 00EA
+Media Select            E0 50       0C 0183
+Mail                    E0 48       0C 018A
+Calculator              E0 2B       0C 0192
+My Computer             E0 40       0C 0194
+WWW Search              E0 10       0C 0221
+WWW Home                E0 3A       0C 0223
+WWW Back                E0 38       0C 0224
+WWW Forward             E0 30       0C 0225
+WWW Stop                E0 28       0C 0226
+WWW Refresh             E0 20       0C 0227
+WWW Favorites           E0 18       0C 022A
+System Power            E0 37       01 81
+System Sleep            E0 3F       01 82
+System Wake             E0 5E       01 83
+```
+- http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
 
 
 ### IBM AT 84-key
