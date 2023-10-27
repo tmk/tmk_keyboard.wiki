@@ -273,6 +273,37 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#tandberg-td
 ====
 
 
+=== Media Keys
+```
+Keys described in Microsoft document                                                                                   
+
+Key                     Scan Code   TMK default    HID                                                                 
+-------------------------------------------------------------
+Scan Next Track         E0 4D       F16            0C 00B5                                                             
+Scan Previous Track     E0 15       F15            0C 00B6
+Stop                    E0 3B       F14            0C 00B7
+Play/ Pause             E0 34       F13            0C 00CD    
+Mute                    E0 23       MUTE           0C 00E2    
+Volume Up               E0 32       VOLU           0C 00E9    
+Volume Down             E0 21       VOLD           0C 00EA    
+Media Select            E0 50       F17            0C 0183
+Mail                    E0 48       F21            0C 018A
+Calculator              E0 2B       F22            0C 0192
+My Computer             E0 40       F20            0C 0194    
+WWW Search              E0 10       F13            0C 0221    
+WWW Home                E0 3A       F19            0C 0223
+WWW Back                E0 38       F18            0C 0224
+WWW Forward             E0 30       F17            0C 0225
+WWW Stop                E0 28       F16            0C 0226
+WWW Refresh             E0 20       F15            0C 0227
+WWW Favorites           E0 18       F14            0C 022A                                                             
+System Power            E0 37       F24            01 81
+System Sleep            E0 3F       F23            01 82
+System Wake             E0 5E       F22            01 83
+        
+```
+- http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
+
 
 == Terminal - Scan Code Set 3
 === 122-key
