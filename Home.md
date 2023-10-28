@@ -103,16 +103,21 @@ for ARM Cortex-M:
 
 
 # Flash firmware
-To flash firmware there are several tools you can use with keyboard or converter.
+To flash firmware you can use one of following tools.
+
+If you are familiar with command line interface **dfu-programmer** is recommended. Newer version of **avrdude** can be used also.
+
+If you prefer graphical inteface you can try **QMK Toolbox** or **Atmel FLIP**.
 
 - dfu-programmer
 - avrdude
 - QMK Toolbox
 - Atmel FLIP
 
+## dfu-programmer
+Install **dfu-programmer** with package manager like Brew, Mac Port, pacman, apt or anything. Or you can just download prebuilt binary file from [here](https://github.com/dfu-programmer/dfu-programmer/releases).
 
-## dfu-programmer for Windows, Mac and Linux
-Install **dfu-programmer** with package manager like Brew, Mac Port, pacman, apt or anything. Or you can just download prebuilt binary file from [here](https://github.com/dfu-programmer/dfu-programmer/releases). For Windows see [this](https://github.com/tmk/tmk_keyboard/wiki/dfu-programmer-for-Windows) also.
+For Windows see [this](https://github.com/tmk/tmk_keyboard/wiki/dfu-programmer-for-Windows) also.
 
 0. Boot your device into **Flash(Programming) mode** before flashing. Usually you can start the mode by **pressing button** on the device.
 
@@ -133,14 +138,13 @@ On Linux and Mac OSX you will need proper permission to program a microcontrolle
 
 
 ## avrdude
+Newer versoins supports AVR controllers.
+
 https://manpages.debian.org/testing/avrdude/avrdude.1.en.html
 
-    $ avrdude -patmega32u4 -cflip1 -Uflash:w:example.hex
-
-Or
+You can use this command like below:
 
     $ avrdude -patmega32u2 -cflip1 -Uflash:w:example.hex
-
 
 
 ## QMK Toolbox
