@@ -114,7 +114,7 @@ To flash firmware there are several tools you can use with keyboard or converter
 ## dfu-programmer for Windows, Mac and Linux
 Install **dfu-programmer** with package manager like Brew, Mac Port, pacman, apt or anything. Or you can just download prebuilt binary file from [here](https://github.com/dfu-programmer/dfu-programmer/releases). For Windows see [this](https://github.com/tmk/tmk_keyboard/wiki/dfu-programmer-for-Windows) also.
 
-0. Boot your device into **programming mode or bootloader** before flashing. Usually you can start bootloader with **pressing program button** or specific key combo, consult with document of your device.
+0. Boot your device into **Flash(Programming) mode** before flashing. Usually you can start the mode by **pressing button** on the device.
 
 1. To flash firmware run three commands in terminal(cmd.exe for Windows/Terminal.app for Mac).
 ```
@@ -158,9 +158,9 @@ Download from: https://www.microchip.com/developmenttools/ProductDetails/FLIP
 See [[Driver-install-on-Windows]].
 
 ### How to use FLIP
-0. Boot your device into **programming mode or bootloader**. Usually you can start bootloader with **pressing program button** or specific key combo, consult with document of your device.
+0. Boot your device into **Flash(Programming) mode**. Usually you can start the mode by **pressing button** on the device.
 1. On menu bar click **Device** -> **Select**, then choose your chip name. (In most cases **ATmega32U2** or **ATmega32U4**)
-2. On menu bar click **Settings** -> **Communication** -> **USB**, then click **Open** button on **USB Port Connection** dialog. At this point you'll have to plug into USB and start bootloader.
+2. On menu bar click **Settings** -> **Communication** -> **USB**, then click **Open** button on **USB Port Connection** dialog. At this point you'll have to plug into USB and start the Flash mode.
 3. On menu bar click **File** -> **Load HEX File**, then select your firmware hex file on File Selector dialog.
 4. On **Operations Flow** panel click **Run** button to load the firmware binary to the chip. Note that you should keep **Erase**, **Blank Check**, **Program** and **Verify** check boxes selected.
 5. Re-plug USB cord or click **Start Application** button to restart your controller.
