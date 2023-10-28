@@ -14,7 +14,7 @@ Done.
 
 See also [FLIP instructions](http://www.atmel.com/Images/doc7769.pdf) if needed.
 
-### Troubleshoot
+## Troubleshoot
 First, try to remove current driver and re-install from Device Manager. See [[Driver-install-on-Windows#troubleshooting]].
 
 - FLIP: AtLibUsbDfu.dll not found
