@@ -12,7 +12,7 @@ To start Flash mode push button on your device.
 Right click on Widnows start button and select 'Device Manager' from popup menu. Or press `Windows+R` and type `devmgmt.msc`.
 
 
-== Find Device name
+== Find Device
 You can find your device under *'Other Devices'*. It is labeled as *'ATmega32U2 DFU'* or *'ATmega32U4 DFU'* probably.
 
 image::http://i.imgur.com/HbWkXbE.png?1[Before install]
