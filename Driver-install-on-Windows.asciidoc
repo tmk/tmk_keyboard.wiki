@@ -1,4 +1,4 @@
-== Note for 1.x.x version of dfu-programmer
+== Note for dfu-programmer 1.x.x
 You have to install WinUSB driver, instead. Check https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver[this page].
 
 
