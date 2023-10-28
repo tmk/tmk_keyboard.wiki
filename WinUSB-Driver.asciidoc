@@ -24,7 +24,7 @@ image::http://i.imgur.com/Kg8SAnV.png?1[After install]
 image::https://i.imgur.com/8ZczrmH.png[After install 2]
 
 
-== Diver Install
+== Driver Install
 image::https://i.imgur.com/s5CrwhCl.png[1]
 image::https://i.imgur.com/sQ7IBSbl.png[2]
 image::https://i.imgur.com/6k3Dhd5l.png[3]
@@ -34,3 +34,10 @@ image::https://i.imgur.com/HW1FpRLl.png[6]
 image::https://i.imgur.com/y2UkctGl.png[7]
 image::https://i.imgur.com/Uj9Bd3Fl.png[8]
 
+
+
+== Troubleshoot
+On Windows 7 you may have a problem.
+https://community.silabs.com/s/article/manually-install-winusb-driver-on-windows-7?language=en_US
+
+You can install and run https://zadig.akeo.ie/[Zadig] to install WinUSB driver instead of process above.
