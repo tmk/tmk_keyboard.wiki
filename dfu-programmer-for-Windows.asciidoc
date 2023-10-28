@@ -2,8 +2,9 @@
 
 You can use dfu-programmer to program Atmel AVR controllers on Windows.
 
-Download dfu-programmer-x64-1.1.0.zip and unzip it at Desktop, for example.
+Download `dfu-programmer-x64-x.x.x.zip` and unzip it at Desktop, for example.
 
+https://github.com/dfu-programmer/dfu-programmer/releases
 
 == Programming command
 Run three commands to program your controller with firmware(hex file). In following command example ``atmega32u2`` part may be ``atmega32u4`` or other depending on your device. The first command remove existing firmware on controller you have to erase it before programming controller. The second programs new firmware actually, `your_firmware.hex` is filename or filepath of your firmware. The third restarts controller and exits from programming mode. You may have to re-plung to restart your device for some reason.
