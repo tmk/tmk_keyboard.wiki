@@ -17,7 +17,7 @@ You can find your device under *'Other Devices'*. It is labeled as *'ATmega32U2 
 
 image::http://i.imgur.com/HbWkXbE.png?1[Before install]
 
-If you cannot find it under *'Other Devices'* it will be located under *'LibUSB-Win32 Devices'* or under *'Atmel USB Devices'*. In this case you will have to select *'Uninstall device'* from menu before install WinUSB driver.
+If you cannot it will be located under *'LibUSB-Win32 Devices'* or under *'Atmel USB Devices'*. This means that different driver is already installed. In this case you will have to select *'Uninstall device'* from menu before installing WinUSB driver.
 
 image::http://i.imgur.com/Kg8SAnV.png?1[After install]
 
