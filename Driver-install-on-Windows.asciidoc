@@ -1,5 +1,9 @@
+== Note for 1.x.x version of dfu-programmer
+You have to install WinUSB driver, instead. Check https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver[this page].
+
+
 == Get driver
-You have to install dfu-programmer or Atmel FLIP, frist. Those packages include virtually identical driver you can use the flash tools either without replacing driver.
+You have to install dfu-programmer *0.7.2* or Atmel FLIP, frist. Those packages include virtually identical driver you can use the flash tools either without replacing driver.
 
 
 == Start bootloader(Programming mode)
