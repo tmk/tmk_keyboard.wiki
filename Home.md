@@ -138,7 +138,7 @@ On Linux and Mac OSX you will need proper permission to program a microcontrolle
 
 
 ## avrdude
-Newer versoins supports AVR controllers.
+Newer versoins supports AVR DFU protocol.
 
 https://manpages.debian.org/testing/avrdude/avrdude.1.en.html
 
