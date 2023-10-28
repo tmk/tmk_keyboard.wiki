@@ -1,8 +1,8 @@
 = dfu-programmer for Windows
 
-You can use dfu-programmer to program Atmel AVR controllers on Windows.
+You can use *dfu-programmer* to program you device(Atmel AVR controller) on Windows.
 
-Download `dfu-programmer-x64-1.x.x.zip` and unzip it at Desktop, for example.
+Download `dfu-programmer-x64-1.x.x.zip` and unzip all files in a folder.
 
 https://github.com/dfu-programmer/dfu-programmer/releases
 
@@ -14,26 +14,39 @@ Follow https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver[these instructions
 
 
 
-== Programming command
-Run three commands to program your controller with firmware(hex file). In following command example ``atmega32u2`` part may be ``atmega32u4`` or other depending on your device. The first command remove existing firmware on controller you have to erase it before programming controller. The second programs new firmware actually, `your_firmware.hex` is filename or filepath of your firmware. The third restarts controller and exits from programming mode. You may have to re-plung to restart your device for some reason.
+== Program Device
+
+First, You need to start Flash mode to program your device. *Just press button on the device.*
+
+
+=== Flash Firmware
+Then, run three commands to flash new firmware on your device.
+
+The first command removes existing firmware on controller you have to erase it before programming controller.
+
+The second one programs new firmware actually, `your_firmware.hex` is filename or filepath of your firmware.
+
+The third one restarts your device and starts new firmware. This command is optionaly, you just can re-plung instead.
 
 ----
 dfu-programmer.exe atmega32u2 erase --force
 dfu-programmer.exe atmega32u2 flash your_firmware.hex
-dfu-programmer.exe atmega32u2 reset
+dfu-programmer.exe atmega32u2 launch
 ----
 
-First plug-in your device and turn it into programming mode, for example, by pressing button on controller board.
+In this example `atmega32u2` part may be `atmega32u4` or other depending on your device.
 
-Open unzipped dfu-programmer folder in File Explorer and select 'Open command prompt' from File menu.
+
+
+
+=== How to Open Command Window
+Open unzipped dfu-programmer folder in File Explorer and select *'Open command prompt'*(or *'Open Windows PowerShell'*) from 'File' menu.
 
 image::http://i.imgur.com/FxqmtWv.png[open command prompt]
-
-Note that your folder path is showed in comand prompt. And type and run above commands line by line. Optionally you can drag and drop your firmware file from File Explorer to Command prompt window instead of typing long file path.
 
 image::http://i.imgur.com/Fpc80yl.png[commands, link="http://i.imgur.com/SvfcECQ.jpg"]
 
 Click to see image at full resolution.
 
-
+Note that your folder path is showed in comand prompt. And type and run above commands line by line. Optionally you can drag and drop your firmware file from File Explorer to Command prompt window instead of typing long file path.
 
