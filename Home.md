@@ -112,7 +112,7 @@ To flash firmware there are several tools you can use with keyboard or converter
 
 
 ## dfu-programmer for Windows, Mac and Linux
-Install [`dfu-programmer`](https://github.com/dfu-programmer/dfu-programmer) with package manager like Brew, Mac Port or apt. Or you can just download prebuilt binary file from [here](https://github.com/dfu-programmer/dfu-programmer/releases). For Windows see [[dfu-programmer-for-Windows]] also.
+Install **dfu-programmer** with package manager like Brew, Mac Port, pacman, apt or anything. Or you can just download prebuilt binary file from [here](https://github.com/dfu-programmer/dfu-programmer/releases). For Windows see [this](https://github.com/tmk/tmk_keyboard/wiki/dfu-programmer-for-Windows) also.
 
 0. Boot your device into **programming mode or bootloader** before flashing. Usually you can start bootloader with **pressing program button** or specific key combo, consult with document of your device.
 
