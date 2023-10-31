@@ -1,7 +1,7 @@
 # TMK Archimedes keyboard converter
 Preassembled converter is available [here](https://geekhack.org/index.php?topic=72052.0).
 
-Archimedes converter hardware is identical to IBMPC[PS/2] converter, if you have one you just can try this by changing firmware.
+Archimedes converter hardware is identical to 'TMK IBMPC[PS/2] converter', if you already have one you just can try this by changing firmware.
 
 
 ## Firmware
