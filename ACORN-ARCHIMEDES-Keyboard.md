@@ -1,14 +1,13 @@
 # TMK Archimedes keyboard converter
-Preassembled converter will be available [here](https://geekhack.org/index.php?topic=72052.0) soon later.
+Preassembled converter is available [here](https://geekhack.org/index.php?topic=72052.0).
 
-Archimedes converter hardware is identical to IBMPC[PS/2] converter.
+Archimedes converter hardware is identical to IBMPC[PS/2] converter, if you have one you just can try this by changing firmware.
 
+
+## Firmware
 Source code:
 tmk_keyboard/converter/archimedes_usb/
 
-Mouse is not supported yet at this time. Contact if you have Archimedes and test the converter.
-
-Target microcontroller is Atmel ATMega32U2 by default but porting this project to other 8-bit AVR controllers would be easy.
 
 ## Wirings
 You can make your own coverter easily if you are familiar to AVR. Reset pin is optional.
@@ -20,6 +19,15 @@ You can make your own coverter easily if you are familiar to AVR. Reset pin is o
         Reset               PD0
         5V                  VCC
         GND                 GND
+
+Target microcontroller is Atmel ATMega32U2 by default but porting this project to other 8-bit AVR controllers would be easy.
+
+
+## Mouse support
+Mouse is supported but it should work somehow. I don't have Archimedes mouse to test.
+Contact me if you have Archimedes mouse and can test.
+
+
 
 
 # Protocol
