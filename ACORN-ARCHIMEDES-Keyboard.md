@@ -12,13 +12,14 @@ tmk_keyboard/converter/archimedes_usb/
 ## Wirings
 You can make your own coverter easily if you are familiar to AVR. Reset pin is optional.
 
-        Archimedes          AVR pin
-        ----------------------------
-        In(from keyboard)   PD1
-        Out(to keyboard)    PD3
-        Reset               PD0
-        5V                  VCC
-        GND                 GND
+                Connector                   AVR pin                                                               
+                    ------------------------------------                                                              
+      ,--_--.       1: Reset                    PD0
+     / o6 5o \      2: NC                                                                                             
+    | o4   3o |     3: GND                      GND                                                                   
+     - 2o o1 -      4: 5V                       VCC                                                                   
+      `-___-'       5: In(from keyboard)        PD1                                                                   
+                    6: Out(to keyboard)         PD3    
 
 Target microcontroller is Atmel ATMega32U2 by default but porting this project to other 8-bit AVR controllers would be easy.
 
