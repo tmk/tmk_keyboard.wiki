@@ -3,11 +3,15 @@ Preassembled converter is available [here](https://geekhack.org/index.php?topic=
 
 Archimedes converter hardware is identical to 'TMK IBMPC[PS/2] converter', if you already have one you just can try this by changing firmware.
 
+Discussion:
+https://geekhack.org/index.php?topic=121747.0
+
 
 ## Firmware
 Source code:
-tmk_keyboard/converter/archimedes_usb/
+https://github.com/tmk/tmk_keyboard/tree/master/converter/archimedes_usb
 
+Tested with A300 keyboard.
 
 ## Wirings
 You can make your own coverter easily if you are familiar to AVR. Reset pin is optional.
