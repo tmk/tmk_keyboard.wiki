@@ -136,6 +136,9 @@ For example,
 
 pulse width: 32us = 1sec / 31250
 
+- Reset sequence:https://i.imgur.com/hbDONtf.png
+- Key down:https://i.imgur.com/Iag9AXD.png
+- Key up:https://i.imgur.com/6UPmcMe.png
 
 # Pinouts
 [A300 Service Manual p.67](https://www.retro-kit.co.uk/user/custom/Acorn/32bit/A310/manuals/Acorn-A300-ServiceManual.pdf)
