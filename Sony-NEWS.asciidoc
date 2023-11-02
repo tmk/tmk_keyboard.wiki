@@ -141,3 +141,10 @@ Thumb shift keyboard according to 'NWS-15xx Service Manual'
 
 == Keyboard layout
 http://www.pfu.fujitsu.com/hhkeyboard/kb_collection/#sony
+
+
+
+= Mouse
+Mini-DIN 8P, Serial output 1200 bps
+
+https://bitsavers.org/pdf/sony/news/NWS-3250/News_mouse_pcb.jpg
