@@ -211,6 +211,11 @@ Resolution 8 count/mm (200 CPI)
 Interface TIL level Serial Interface 1200 bps 
 ```
 
+netbsd source reference:
+
+https://github.com/NetBSD/src/blob/trunk/sys/arch/news68k/dev/ms.c#L69
+https://github.com/NetBSD/src/blob/trunk/sys/arch/newsmips/dev/ms_hb.c#L118
+
 
 
 = Keyboard Variants
