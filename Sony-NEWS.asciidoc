@@ -155,3 +155,11 @@ http://www.pfu.fujitsu.com/hhkeyboard/kb_collection/#sony
 Mini-DIN 8P, Serial output 1200 bps
 
 https://bitsavers.org/pdf/sony/news/NWS-3250/News_mouse_pcb.jpg
+
+```
+Buttons 3
+Dimensions 62 x 29 x 100 mm 0N x H x D, not including cord)
+Weight Approx. 200g
+Resolution 8 count/mm (200 CPI)
+Interface TIL level Serial Interface 1200 bps 
+```
