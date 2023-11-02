@@ -152,9 +152,27 @@ http://www.pfu.fujitsu.com/hhkeyboard/kb_collection/#sony
 
 
 = Mouse
+p.4-11
+https://bitsavers.org/pdf/sony/news/Sony_NEWS_Technical_Manual_3ed_199103.pdf
+
 Mini-DIN 8P, Serial output 1200 bps
 
+data bit structure:
+start 1 bit, stop 2 bit, data 8 bit, no parity (transfered from LSB side)
+
+|===
+|        |0   |1   |2   |3   |4   |5   |6   |7
+|S       |SW1 |SW2 |SW3 |X7  |Y7  |0   |0   |1
+|X       |X0  |X1  |X2  |X3  |X4  |X5  |X6  |0
+|Y       |Y0  |Y1  |Y2  |Y3  |Y4  |Y5  |Y6  |0
+|===
+
+
+
+
 Pinout
+image:https://i.imgur.com/MJjfGnp.png[]
+
 ```
        ___ ___
       /  |_|  \
@@ -168,7 +186,9 @@ Pinout
 5 GND
 6 mouse data
 ```
-
+Input output level
+V (OL) =less than 0.4V (logic O)
+V (OH)= more than 2.4V (logic 1)
 
 https://bitsavers.org/pdf/sony/news/NWS-3250/News_mouse_pcb.jpg
 
