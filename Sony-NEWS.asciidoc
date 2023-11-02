@@ -154,6 +154,22 @@ http://www.pfu.fujitsu.com/hhkeyboard/kb_collection/#sony
 = Mouse
 Mini-DIN 8P, Serial output 1200 bps
 
+Pinout
+```
+       ___ ___
+      /  |_|  \
+     / 8  7  6 \
+    | 5    4  3 |
+     \_ 2   1 _/
+       \_____/
+     (receptacle)
+
+4 VCC
+5 GND
+6 mouse data
+```
+
+
 https://bitsavers.org/pdf/sony/news/NWS-3250/News_mouse_pcb.jpg
 
 ```
