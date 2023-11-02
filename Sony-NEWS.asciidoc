@@ -104,6 +104,21 @@ Source Code: https://github.com/tmk/tmk_keyboard/tree/master/converter/news_usb
 image::https://i.imgur.com/Oq1gS5Nh.jpg?1[,600]
 
 
+== Keyboard Buzzer
+3-7-2. keyboard Buzzer
+
+> The NEWS series keyboard features a built-in buzzer which can
+be buzzed by a signal from the system unit. In the NWS-1500,
+the external oscillator circuit is activated when the
+keyboard buzzer port is accessed, producing the sound of a
+buzzer. The buzzer frequency is different depending on
+whether the port is read or write accessed. With READ, the
+tone produced is approximately 2.2kHz, with WRITE,
+approximately l.4kHz. A flowchart of this process is given
+below. 
+
+
+
 = Keyboard
 
 == NWP-411A
