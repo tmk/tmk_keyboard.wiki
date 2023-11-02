@@ -129,28 +129,7 @@ below.
 
 
 
-= Keyboard
 
-== NWP-411A
-https://deskthority.net/wiki/Sony_NEWS_NWP-411A
-
-image::https://deskthority.net/wiki/images/f/f7/Sony_NEWS_NWP-411A_Front.jpg[,600]
-
-== NWP-411?
-http://bitsavers.trailing-edge.com/pdf/sony/news/NWS-841/
-
-image::http://bitsavers.trailing-edge.com/pdf/sony/news/NWS-841/2.jpg[,600]
-
-== NWP-5461
-https://deskthority.net/wiki/Sony_NEWS_NWP-5461
-
-image::https://deskthority.net/wiki/images/f/f6/Sony_NEWS_NWP-5461_Front.JPG[,600]
-
-== NWP-410
-Thumb shift keyboard according to 'NWS-15xx Service Manual'
-
-== Keyboard layout
-https://happyhackingkb.com/jp/special/kb_collection/#sony
 
 
 = Mouse
@@ -201,3 +180,28 @@ Weight Approx. 200g
 Resolution 8 count/mm (200 CPI)
 Interface TIL level Serial Interface 1200 bps 
 ```
+
+
+
+= Keyboard Variants
+
+== NWP-411A
+https://deskthority.net/wiki/Sony_NEWS_NWP-411A
+
+image::https://deskthority.net/wiki/images/f/f7/Sony_NEWS_NWP-411A_Front.jpg[,600]
+
+== NWP-411?
+http://bitsavers.trailing-edge.com/pdf/sony/news/NWS-841/
+
+image::http://bitsavers.trailing-edge.com/pdf/sony/news/NWS-841/2.jpg[,600]
+
+== NWP-5461
+https://deskthority.net/wiki/Sony_NEWS_NWP-5461
+
+image::https://deskthority.net/wiki/images/f/f6/Sony_NEWS_NWP-5461_Front.JPG[,600]
+
+== NWP-410
+Thumb shift keyboard according to 'NWS-15xx Service Manual'
+
+== Keyboard layout
+https://happyhackingkb.com/jp/special/kb_collection/#sony
