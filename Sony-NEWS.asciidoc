@@ -1,3 +1,14 @@
+= Sony NEWS Keyboard Converter
+
+https://geekhack.org/index.php?topic=25759.0[Sony NEWS keyboard converter]
+
+Source Code: https://github.com/tmk/tmk_keyboard/tree/master/converter/news_usb
+
+image::https://i.imgur.com/Oq1gS5Nh.jpg?1[,600]
+
+Preassembled converter is available here: https://geekhack.org/index.php?topic=72052.0
+
+
 = Resouces
 
 https://bitsavers.org/pdf/sony/news/
@@ -98,12 +109,6 @@ NEWS protocol is a usual asynchronous serial communication. You can receive data
 
 Data is received as serial input at 9600 bps from the keyboard and 1200 bps from the mouse. 
 
-== Protocol Converter
-https://geekhack.org/index.php?topic=25759.0[Sony NEWS keyboard converter]
-
-Source Code: https://github.com/tmk/tmk_keyboard/tree/master/converter/news_usb
-
-image::https://i.imgur.com/Oq1gS5Nh.jpg?1[,600]
 
 
 == Keyboard Buzzer
