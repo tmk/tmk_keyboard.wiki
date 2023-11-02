@@ -147,8 +147,7 @@ image::https://deskthority.net/wiki/images/f/f6/Sony_NEWS_NWP-5461_Front.JPG[,60
 Thumb shift keyboard according to 'NWS-15xx Service Manual'
 
 == Keyboard layout
-http://www.pfu.fujitsu.com/hhkeyboard/kb_collection/#sony
-
+https://happyhackingkb.com/jp/special/kb_collection/#sony
 
 
 = Mouse
