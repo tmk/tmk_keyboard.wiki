@@ -1,27 +1,28 @@
 = Sony NEWS Keyboard Converter
 
-https://geekhack.org/index.php?topic=25759.0[Sony NEWS keyboard converter]
+Discussion: https://geekhack.org/index.php?topic=25759.0[Sony NEWS keyboard converter]
 
 Source Code: https://github.com/tmk/tmk_keyboard/tree/master/converter/news_usb
-
-image::https://i.imgur.com/Oq1gS5Nh.jpg?1[,600]
 
 Preassembled converter is available here: https://geekhack.org/index.php?topic=72052.0
 
 
-= Resouces
-- https://en.wikipedia.org/wiki/Sony_NEWS
+== Wiring
+Use PD2(USART RXD) for 'Keyboard Data' pin and give power with VCC and GND. Other pins are optional and not supported at this point.
 
-- https://bitsavers.org/pdf/sony/news/
+    AVR     NEWS
+    ------------------------
+    PD2     Keyboard Data 
+    PD3     Keyboard Command
+    PD4     Mouse Data
+    PD0     BZ
 
-- Pics: https://imgur.com/a/JyMzw
+Target microcontroller is Atmel ATMega32U2 by default but porting this project to other 8-bit AVR controllers would be easy.
 
-- https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-12.html#block3
-
-
-== NWS-15xx Service Manual
-http://bitsavers.trailing-edge.com/pdf/sony/news/1580/9-974-300-11_NWS-1510_1530_1580_EK_Model_Service_Manual_1989.pdf
-
+== Limitations
+- Buzzer is not supported.
+- LEDs on NWP-5461 is not supported.
+- Mouse connection is not supported.
 
 
 = Keyboard
@@ -240,3 +241,16 @@ Thumb shift keyboard according to 'NWS-15xx Service Manual'
 
 == Keyboard layout
 https://happyhackingkb.com/jp/special/kb_collection/#sony
+
+
+
+= Resouces
+- https://en.wikipedia.org/wiki/Sony_NEWS
+
+- https://bitsavers.org/pdf/sony/news/
+
+- Pics: https://imgur.com/a/JyMzw
+
+- https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-12.html#block3
+
+- NWS-15xx Service Manual: http://bitsavers.trailing-edge.com/pdf/sony/news/1580/9-974-300-11_NWS-1510_1530_1580_EK_Model_Service_Manual_1989.pdf
