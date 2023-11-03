@@ -10,16 +10,18 @@ Preassembled converter is available here: https://geekhack.org/index.php?topic=7
 
 
 = Resouces
+- https://en.wikipedia.org/wiki/Sony_NEWS
 
-https://bitsavers.org/pdf/sony/news/
+- https://bitsavers.org/pdf/sony/news/
 
-Pics:
-https://imgur.com/a/JyMzw
+- Pics: https://imgur.com/a/JyMzw
 
+- https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-12.html#block3
 
 
 == NWS-15xx Service Manual
 http://bitsavers.trailing-edge.com/pdf/sony/news/1580/9-974-300-11_NWS-1510_1530_1580_EK_Model_Service_Manual_1989.pdf
+
 
 
 = Keyboard
