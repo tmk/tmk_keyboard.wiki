@@ -23,35 +23,28 @@ http://bitsavers.trailing-edge.com/pdf/sony/news/1580/9-974-300-11_NWS-1510_1530
 image::https://i.imgur.com/hJn4sDC.png[,600]
 
 ----
-NWP-5461
-     -------------
-     \ 1 2 3 x 5 /
-      \ 6 7 8 9 /
-       ---------
-    1 VCC
-    2 BZ(Speaker)
-    3 Keyboard Data(from keyboard MCU TxD)
-    4 NC
-    5 GND
-    6 Keyboard Command?(to MCU RxD via two schmitt triggers of Z8 74LS14)
-    7 Mouse Data(from Mouse Ext connector)
-    8 Power switch(directly to the switch via diode)
-    9 FG
-
- NWP-411A
-    -------------
-    \ 1 2 3 x 5 /
-     \ x 7 x 9 /
-      ---------
-    1 VCC
-    2 BZ(Speaker)
-    3 Keyboard Data(from keyboard MCU TxD)
-    4 NC
-    5 GND
-    6 NC
-    7 Mouse Data(from Mouse Ext connector)
-    8 NC
-    9 FG
+NWP-5461                                                                                                            
+     -------------    1 VCC                                                                                         
+     \ 1 2 3 x 5 /    2 BZ(Speaker)                                                                                 
+      \ 6 7 8 9 /     3 Keyboard Data(from keyboard MCU TxD)                                                        
+       ---------      4 NC                                                                                          
+                      5 GND                                                                                         
+                      6 Keyboard Command?(to MCU RxD via two schmitt triggers of Z8 74LS14)                         
+                      7 Mouse Data(from Mouse Ext connector)                                                        
+                      8 Power switch(directly to the switch via diode)                                              
+                      9 FG                                                                                          
+                                                                                                                    
+                                                                                                                    
+ NWP-411A                                                                                                           
+    -------------    1 VCC                                                                                          
+    \ 1 2 3 x 5 /    2 BZ(Speaker)                                                                                  
+     \ x 7 x 9 /     3 Keyboard Data(from keyboard MCU TxD)                                                         
+      ---------      4 NC                                                                                           
+                     5 GND                                                                                          
+                     6 NC                                                                                           
+                     7 Mouse Data(from Mouse Ext connector)                                                         
+                     8 NC                                                                                           
+                     9 FG
 ----
 
 == Scan Code
