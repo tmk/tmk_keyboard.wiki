@@ -118,8 +118,8 @@ Key matrix:
 SW*: mouse button
 
 ### Mouse data
-Keyboard send mouse movement data with command `MDAT`.
-Mouse movement data comprised of two bytes, byte1 encodes X counts and byte2 does Y counts.
+Keyboard sends two mouse movement data for X and Y with command `MDAT` at once.
+First command encodes 7-bit X counts and sencond does 7-bit Y counts(-64 to 63).
 
 
 # Signal
