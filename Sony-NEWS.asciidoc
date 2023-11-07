@@ -143,6 +143,26 @@ NEWS protocol is a usual asynchronous serial communication. You can receive data
 Data is received as serial input at 9600 bps from the keyboard and 1200 bps from the mouse. 
 
 
+== Commands
+### Found Commands
+
+----
+80      Reset?                                
+        FB           
+81      replies whether LED command is enabled
+        7B [00|01] FB                                                                                                  
+82      enable LED command       
+83      replies DIP switches status
+        7B 00 0X FB
+                                 
+B0 0X   set LED status
+        0000 xx00
+             |`---- CapsLock
+             `----- かな                                       
+    
+`FB` means ACK probably.
+`7B` indicates start of reply bytes.
+----
 
 == Keyboard Buzzer
 3-7-2. keyboard Buzzer
