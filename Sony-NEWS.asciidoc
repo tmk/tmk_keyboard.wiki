@@ -158,7 +158,9 @@ Data is received as serial input at 9600 bps from the keyboard and 1200 bps from
 B0 0X   set LED status
         0000 xx00
              |`---- CapsLock
-             `----- かな                                       
+             `----- かな
+B1      replies LED status
+        7B 0X FB                                
     
 `FB` means ACK probably.
 `7B` indicates start of reply bytes.
