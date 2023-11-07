@@ -164,6 +164,78 @@ B0 0X   set LED status
 `7B` indicates start of reply bytes.
 ----
 
+
+### Other Commands possible
+[%collapsible]
+====
+```
+s80 rFB
+s81 r7B r00 rFB
+s82 rFB
+s83 r7B r00 r0F rFB
+s84 rFB
+s85
+s86
+s87
+s88
+s89
+s8A
+s8B
+s8C
+s8D
+s8E
+s8F
+s90 rFB
+s91 r7B r00 rFB
+s92 rFB
+s93
+s94
+s95
+s96
+s97
+s98
+s99
+s9A
+s9B
+s9C
+s9D
+s9E
+s9F
+sA0 rFB
+sA1 r7B r00 rFB
+sA2 rFB
+sA3 rFB
+sA4
+sA5
+sA6
+sA7
+sA8
+sA9
+sAA
+sAB
+sAC
+sAD
+sAE
+sAF
+sB0
+sB1
+sB2
+sB3
+sB4
+sB5 r7B r00 rFB
+sB6
+sB7
+sB8
+sB9
+sBA
+sBB
+sBC
+sBD
+sBE
+sBF
+```
+====
+
 == Keyboard Buzzer
 3-7-2. keyboard Buzzer
 
