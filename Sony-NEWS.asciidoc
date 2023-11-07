@@ -155,11 +155,16 @@ I found some commands below with brute force trials.
 82      enable LED command       
 83      replies DIP switches status
         7B 00 0X FB
-                                 
+        0000 xxxx     0:OFF, 1:ON 
+             |||`---- DIPSW-1
+             ||`----- DIPSW-2
+             |`------ DIPSW-3
+             `------- DIPSW-4
+        
 B0 0X   set LED status
-        0000 xx00
-             |`---- CapsLock
-             `----- かな
+        0000 xx00     0:OFF 1:ON
+             |`------ CapsLock                                                                                         
+             `------- かな 
 B1      replies LED status
         7B 0X FB                                
     
