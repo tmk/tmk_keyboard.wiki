@@ -20,7 +20,6 @@ Use PD2(USART RXD) for 'Keyboard Data' pin and give power with VCC and GND. Othe
 Target microcontroller is Atmel ATMega32U2 by default but porting this project to other 8-bit AVR controllers would be easy.
 
 == Limitations
-- LEDs on NWP-5461 is not supported.
 - Mouse connection is not supported.
 
 
