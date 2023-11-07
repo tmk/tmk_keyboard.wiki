@@ -246,6 +246,10 @@ netbsd source reference:
 https://github.com/NetBSD/src/blob/trunk/sys/arch/news68k/dev/ms.c#L69
 https://github.com/NetBSD/src/blob/trunk/sys/arch/newsmips/dev/ms_hb.c#L118
 
+fj.sys.news:
+
+https://groups.google.com/g/fj.sys.news/c/oBs-OsauWy0
+
 
 
 = Keyboard Variants
