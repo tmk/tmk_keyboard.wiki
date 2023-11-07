@@ -241,6 +241,9 @@ Resolution 8 count/mm (200 CPI)
 Interface TIL level Serial Interface 1200 bps 
 ```
 
+Mouse Data(6) is just connected to keyboard conecctor pin(7) through two inverters(HD7416P and HD74LS14P) in NWP411A.
+
+
 netbsd source reference:
 
 https://github.com/NetBSD/src/blob/trunk/sys/arch/news68k/dev/ms.c#L69
