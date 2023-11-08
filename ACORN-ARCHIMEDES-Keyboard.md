@@ -36,8 +36,8 @@ Target microcontroller is Atmel ATMega32U2 by default but porting this project t
 
 
 ## Mouse support
-Mouse is supported but it should work somehow. I don't have Archimedes mouse to test.
-Contact me if you have Archimedes mouse and can test.
+Have not tested with mouse yet, but it should work somehow. I don't have an Archimedes mouse to test.
+Contact me if you have Archimedes mouse and can test this.
 
 
 
