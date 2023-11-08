@@ -8,7 +8,6 @@ Preassembled converter is available here: https://geekhack.org/index.php?topic=7
 
 
 == Wiring
-Use PD2(USART RXD) for 'Keyboard Data' pin and give power with VCC and GND. Other pins are optional and not supported at this point.
 
     AVR     NEWS
     ------------------------
@@ -18,7 +17,9 @@ Use PD2(USART RXD) for 'Keyboard Data' pin and give power with VCC and GND. Othe
     PD0     2 BZ
     VCC     1 VCC
     GND     5 GND
+
 Target microcontroller is Atmel ATMega32U2 by default but porting this project to other 8-bit AVR controllers would be easy.
+
 
 == Limitations
 - Mouse connection is not supported.
