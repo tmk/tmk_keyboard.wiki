@@ -142,8 +142,18 @@ NEWS protocol is a usual asynchronous serial communication. You can receive data
 Data is received as serial input at 9600 bps from the keyboard and 1200 bps from the mouse. 
 
 
+Format: start bit(0), 8-bit data(LSB first), stop bit(1)
+
+    1 ___     ___ ___ ___ ___ ___ ___ ___ ___ ______
+    0    \___/___X___X___X___X___X___X___X___/      
+           S   0   1   2   3   4   5   6   7   S
+
+
+
 == Commands
 ### Found Commands
+NWP-5461 supports commands from host(pin 6) while NWP-411A does not at all.
+
 I found some commands below with brute force trials.
 
 ----
@@ -271,6 +281,8 @@ image::http://bitsavers.trailing-edge.com/pdf/sony/news/NWS-841/2.jpg[,600]
 https://deskthority.net/wiki/Sony_NEWS_NWP-5461
 
 image::https://deskthority.net/wiki/images/f/f6/Sony_NEWS_NWP-5461_Front.JPG[,600]
+
+It seems that DIP switches do not change keyboard behaviour. 
 
 == NWP-410
 Thumb shift keyboard according to 'NWS-15xx Service Manual'
