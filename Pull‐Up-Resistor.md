@@ -70,3 +70,13 @@ People have had many troubles without pull-up.
 - Low value resistor like 100 Ohm doesn't work also: https://geekhack.org/index.php?topic=14290.msg2903590#msg2903590
 - Rise time: http://geekhack.org/index.php?topic=14290.msg1070139#msg1070139
 - Signal form: http://geekhack.org/index.php?topic=14290.msg296052#msg296052
+
+
+
+# UART
+UART works without pull-up resistor when connected with device constantly.
+But it can read garbage without pull-up resistor when its pin is open or no device is connected.
+
+Receive pin(RXD) needes pull-up resistor particularly. Pull-up resisotr for TXD may be unnecessary but would not be harmful.
+
+In case of inverted UART pull-down resistor would be useful instead.
