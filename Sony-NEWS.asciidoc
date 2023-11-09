@@ -13,8 +13,8 @@ Preassembled converter is available here: https://geekhack.org/index.php?topic=7
     ------------------------
     PD2     3 Keyboard Data 
     PD3     6 Keyboard Command
-    PD4     7 Mouse Data
-    PD0     2 BZ
+    PD0     7 Mouse Data
+    PD1     2 BZ
     VCC     1 VCC
     GND     5 GND
 
