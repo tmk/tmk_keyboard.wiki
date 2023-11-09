@@ -22,7 +22,7 @@ Target microcontroller is Atmel ATMega32U2 by default but porting this project t
 
 
 == Limitations
-- Mouse connection is not supported.
+- Mouse connection is not supported.(I'll work on when obtaining it)
 
 
 = Keyboard
