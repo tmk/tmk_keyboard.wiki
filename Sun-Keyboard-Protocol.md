@@ -1,5 +1,7 @@
 TMK SUN-USB Converter
 =====================
+Prebuilt converter is available here: https://geekhack.org/index.php?topic=72052.0
+
 ## Source code
 https://github.com/tmk/tmk_keyboard/tree/master/converter/sun_usb
 
