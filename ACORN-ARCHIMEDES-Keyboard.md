@@ -170,7 +170,7 @@ Notice that this pin is given 12V on system according to schematics. A300 Keytro
 
 
 ## Mouse
-9-pin Mini DIN(not interchangeable with Microsoft bus mouse)
+9-pin Mini DIN([not interchangeable](https://deskthority.net/wiki/Bus_mouse#9-pin_mini-DIN) with Microsoft bus mouse)
 
         ______
       /________\
