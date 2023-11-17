@@ -161,7 +161,9 @@ pulse width: 32us = 1sec / 31250
 
 
 ### Reset pin
-Reset pin indicates that reset button on keyboard is pushed by user. This is pulled down to ground when reset button is pressed.
+Reset pin is pulled down when reset button on keyboard is pressed by user.
+
+Keyboard microcontroller is also restarted when the button is pressed and Reset sequence begins again.
 
 ### NC pin
 Notice that this pin is given 12V on system according to schematics. A300 Keytronic keyboard is not connected to the pin.
