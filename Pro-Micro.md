@@ -204,20 +204,20 @@ It seems that some have SparkFun bootloader and others have Arduino one.
 Press reset button **twice** in quick successsion to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool **within 8 seconds** to program firmware into Pro Micro.
 #### Source Code
 https://github.com/sparkfun/Arduino_Boards/tree/master/sparkfun/avr/bootloaders/caterina
-
-https://github.com/sparkfun/Arduino_Boards/blob/master/sparkfun/avr/bootloaders/caterina/Caterina-promicro16.hex
-
-### Arduino Leonardo Caterina
-Press reset button to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool **within 8 seconds** to program firmware into Pro Micro.
-#### Source Code
-https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
-
 #### Hex File
 For 16MHz:
 https://github.com/sparkfun/Arduino_Boards/blob/master/sparkfun/avr/bootloaders/caterina/Caterina-promicro16.hex
 
 For 8MHz:
 https://github.com/sparkfun/Arduino_Boards/blob/master/sparkfun/avr/bootloaders/caterina/Caterina-promicro8.hex
+
+
+### Arduino Leonardo Caterina
+Press reset button to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool **within 8 seconds** to program firmware into Pro Micro.
+#### Source Code
+https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
+
+
 
 
 ## Fuse/Lock Bits setting
