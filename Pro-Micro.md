@@ -215,15 +215,15 @@ https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
 ## Fuse/Lock Bits setting
 | Bit | Pro Micro 5V | Pro Micro 3.3V | Leonardo |
 |-----|--------------|----------------|----------|
-|Ext Fuse | CB | FE| CB |
+|Ext Fuse | CB | FE(CE)| CB |
 |Low Fuse | FF | FF| FF |
 |High Fuse| D8 | D8| D8 |
 |Lock | 2F | 2F | 2F |
 |UnLock| 3F | 3F | 3F |
 
-https://github.com/sparkfun/Arduino_Boards/blob/master/sparkfun/avr/boards.txt#L74
+https://github.com/sparkfun/Arduino_Boards/blob/925a6214389f76ff0a9b8d549aa2e77d884140f5/sparkfun/avr/boards.txt#L74
 
-https://github.com/arduino/ArduinoCore-avr/blob/master/boards.txt#L282
+https://github.com/arduino/ArduinoCore-avr/blob/dd01e5ad03a00a14771a700646d948b4b14d383d/boards.txt#L413-L415
 
 ### A0-3(PF4-7)
 OCD, JTAG debug is disabled(1) in Fuse High byte. A0-3(PF4-7) pins can be used without care of JTD bit in MCUCSR.
