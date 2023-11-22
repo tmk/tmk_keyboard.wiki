@@ -213,13 +213,21 @@ https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
 
 
 ## Fuse/Lock Bits setting
-| Bit | Pro Micro 5V | Pro Micro 3.3V | Leonardo |
-|-----|--------------|----------------|----------|
-|Ext Fuse | CB | FE(CE)| CB |
-|Low Fuse | FF | FF| FF |
-|High Fuse| D8 | D8| D8 |
-|Lock | 2F | 2F | 2F |
-|UnLock| 3F | 3F | 3F |
+Configurations in Arduino boards.txt
+
+| Bit | Pro Micro 5V | Pro Micro 3.3V | Leonardo || ATmega32U4-AU(default) |
+|-----|--------------|----------------|----------|-|-|
+|Ext Fuse | CB | FE(CE)| CB || F3 |
+|High Fuse| D8 | D8| D8 || 99 |
+|Low Fuse | FF | FF| FF || 5E |
+|Lock | 2F | 2F | 2F || |
+|UnLock| 3F | 3F | 3F || |
+| | | | || |
+| HWBE | disabled | disabled | disabled || **enabled** |
+| BODLEVEL | 2.6V | 2.0V | 2.6V || 2.6V |
+| JTAGEN | disabled | disabled | disabled || **enabled** |
+| BOOTRST | enabled | enabled | enabled ||  **disabled** |
+| CKDIV8 | disabled | disabled | disabled ||  **enabled** |
 
 https://github.com/sparkfun/Arduino_Boards/blob/925a6214389f76ff0a9b8d549aa2e77d884140f5/sparkfun/avr/boards.txt#L74
 
