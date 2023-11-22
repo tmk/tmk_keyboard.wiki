@@ -220,7 +220,7 @@ Configurations in Arduino boards.txt
 |Ext Fuse | CB | FE(CE)| CB || F3 |
 |High Fuse| D8 | D8| D8 || 99 |
 |Low Fuse | FF | FF| FF || 5E |
-|Lock | 2F | 2F | 2F || |
+|Lock | 2F | 2F | 2F || EC(2C) |
 |UnLock| 3F | 3F | 3F || |
 | | | | || |
 | HWBE | disabled | disabled | disabled || **enabled** |
