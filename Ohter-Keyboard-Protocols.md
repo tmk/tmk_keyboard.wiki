@@ -47,7 +47,8 @@ AMIGA 500/2000/3000
 
 https://bboah.claunia.com/a4000keyb_german_big.jpg
 
-https://scontent-nrt1-2.xx.fbcdn.net/v/t1.6435-9/141816086_1038725079957336_7190317493765473393_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=730e14&_nc_ohc=iXuzgoSD9gcAX-JM3Fb&_nc_ht=scontent-nrt1-2.xx&oh=00_AfAQ1Hj-BnsV6tGriRSwUKEOOxYXzYzBLH8YmcnnVQ_oiA&oe=6510CDAB
+https://androidarts.com/Amiga/A500top.jpg
+
                                                                                                  
 ## Pinouts
 compatible to IBM PC AT and PS/2
