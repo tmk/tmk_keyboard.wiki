@@ -8,13 +8,15 @@ Preassembled converter is available here: https://geekhack.org/index.php?topic=7
 
 
 == Wiring
+Use PD2(USART RXD) for 'Keyboard Data' pin and give power with VCC and GND. Other pins are optional.
 
-    AVR     NEWS
-    ------------------------
-    PD2     3 Keyboard Data 
-    PD3     6 Keyboard Command
+   AVR     NEWS                                                                                                       
+    ------------------------                                                                                           
     PD0     7 Mouse Data
-    PD1     2 BZ
+    PD1     2 BZ(Speaker)
+    PD2     3 Keyboard Data
+    PD3     6 Keyboard Command(NWP-5461 only)
+    PD4     8 POWER ON Switch(NWP-5461 only)
     VCC     1 VCC
     GND     5 GND
 
@@ -37,7 +39,7 @@ NWP-5461
       \ 6 7 8 9 /     3 Keyboard Data(from keyboard MCU TxD)                                                        
        ---------      4 NC                                                                                          
                       5 GND                                                                                         
-                      6 Keyboard Command?(to MCU RxD via two schmitt triggers of Z8 74LS14)                         
+                      6 Keyboard Command(to keyboard MCU RxD via two schmitt triggers of Z8 74LS14)                         
                       7 Mouse Data(from Mouse Ext connector)                                                        
                       8 Power switch(directly to the switch via diode)                                              
                       9 FG                                                                                          
