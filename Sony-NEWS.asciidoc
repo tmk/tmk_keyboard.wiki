@@ -41,7 +41,7 @@ NWP-5461
                       5 GND                                                                                         
                       6 Keyboard Command(to keyboard MCU RxD via two schmitt triggers of Z8 74LS14)                         
                       7 Mouse Data(from Mouse Ext connector)                                                        
-                      8 Power switch(directly to the switch via diode)                                              
+                      8 Power switch(directly to the switch via diode D1)                                              
                       9 FG                                                                                          
                                                                                                                     
                                                                                                                     
@@ -131,6 +131,9 @@ For example 0x29 is sent when 'a' key is pressed and 0xA9 when released.
  * `-------------------------------------------------------------'  `---------------'
  */
 ----
+
+POWER ON Switch registers scan code 0x7A(0xFA) and pin 8 is not needed actually.
+
 
 == Protocol
 
