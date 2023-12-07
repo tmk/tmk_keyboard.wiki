@@ -73,6 +73,15 @@ Hold `Space` and `Backspace` down and then plug into USB port to clear Boot Magi
 https://github.com/tmk/tmk_keyboard#boot-magic-configuration---virtual-dip-switch
 
 
+
+# EEPROM
+EEPROM can be messed up accidentally and you may want to erase EEPROM content when in trouble.
+
+Just flash `eeprom_wipe.hex` and replug to erase EEPROM.
+
+https://github.com/tmk/tmk_keyboard/tree/master/tmk_core/tool/avr
+
+
 # Mac
 ## Mac Power Saving
 |mode           |RAM powered    |Data stored    |hibernatemode  | Desc |
