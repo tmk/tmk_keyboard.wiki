@@ -46,7 +46,13 @@ usbhid-dump -eall -t10000 -d feed:caaa
  00 00 04 00 00 00 00 00
 ```
 
-# Wireshark USB capture
+# USB Capture
+## logman
+https://learn.microsoft.com/ja-jp/windows-hardware/drivers/usbcon/how-to-capture-a-usb-event-trace
+
+https://github.com/MicrosoftDocs/windows-driver-docs/blob/staging/windows-driver-docs-pr/usbcon/how-to-capture-a-usb-event-trace.md
+
+## Wireshark
 https://wiki.wireshark.org/CaptureSetup/USB
 
     sudo modprobe usbmon
