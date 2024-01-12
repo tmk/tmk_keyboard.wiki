@@ -114,4 +114,9 @@ static inline unsigned hub_power_on_good_delay(struct usb_hub *hub)
 
 
 # Clone Incompatibility
+## 74HC125 vs 74AHC125
 https://www.printed-droid.com/kb/usb-host-shield-repair/
+
+## Clone Issues
+- People have had problems with clones. https://github.com/felis/USB_Host_Shield_2.0/issues/76#issuecomment-159269359
+- Fake doesn't work at all. https://github.com/felis/USB_Host_Shield_2.0/issues/744#issuecomment-1284358537
