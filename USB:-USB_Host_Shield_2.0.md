@@ -111,3 +111,7 @@ static inline unsigned hub_power_on_good_delay(struct usb_hub *hub)
 		return max(delay, 100U);
 }
 ```
+
+
+# Clone Incompatibility
+https://www.printed-droid.com/kb/usb-host-shield-repair/
