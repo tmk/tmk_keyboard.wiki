@@ -21,6 +21,12 @@ Signaling:
 - http://www.kbdbabel.org/signaling/kbd_signaling_mac.png
 - http://typematic.blog.shinobi.jp/Entry/14/
 
+Raw/Scan codes:
+- Page 22 of Tech Info for 128K/512K
+- Page 07 of Tech Info for Plus
+- http://m0115.web.fc2.com/m0110.jpg
+- http://m0115.web.fc2.com/m0110a.jpg
+
 
 ## Raw Codes
 ### M0110
@@ -56,7 +62,7 @@ Signaling:
 
 ## Scan Codes
 TMK converer uses following scan codes instead of M0110 raw codes.
-TMK scan codes are converted from raw codes basically like below. MSB(bit7) is set when key is released.
+The scan codes are converted from raw codes basically like below. MSB(bit7) is set when key is released.
 
         scancode = ((raw&0x80) | ((raw&0x7F)>>1))
 
@@ -132,10 +138,6 @@ https://github.com/tmk/tmk_keyboard/blob/5208d3165768f93e23e7b46358e1fed252baa24
 
 
 
-- Page 22 of Tech Info for 128K/512K
-- Page 07 of Tech Info for Plus
-- http://m0115.web.fc2.com/m0110.jpg
-- http://m0115.web.fc2.com/m0110a.jpg
 
 ## Pinouts
 ```
