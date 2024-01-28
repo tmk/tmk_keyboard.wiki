@@ -99,3 +99,43 @@ https://hardware.majix.org/computers/sgi/keyboards.shtml
 - https://geekhack.org/index.php?topic=72052.msg3123937#msg3123937
 
 
+
+# Apple M0110
+https://geekhack.org/index.php?topic=24965.0
+
+## M0110 Protocol - technical resource
+Source code
+- https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/protocol/m0110.c
+
+Technical Info for 128K/512K and Plus
+- https://www.apple.asimov.net/documentation/macintosh/Mac%20Hardware%20Info%20-%20Mac%20128K.pdf
+- https://www.apple.asimov.net/documentation/macintosh/Mac%20Hardware%20Info%20-%20Mac%20Plus.pdf
+
+Protocol:
+- Page 20 of Tech Info for 128K/512K
+- http://www.mac.linux-m68k.org/devel/plushw.php
+
+Connector:
+- Page 20 of Tech Info for 128K/512K
+- http://www.kbdbabel.org/conn/kbd_connector_macplus.png
+
+Signaling:
+- http://www.kbdbabel.org/signaling/kbd_signaling_mac.png
+- http://typematic.blog.shinobi.jp/Entry/14/
+
+Scan Codes:
+- Page 22 of Tech Info for 128K/512K
+- Page 07 of Tech Info for Plus
+- http://m0115.web.fc2.com/m0110.jpg
+- http://m0115.web.fc2.com/m0110a.jpg
+
+## Pinouts
+```
+Mac 128k/512k/Plus Keyboard pinout
+.---------, 
+| 1 2 3 4 | 1 GND
+|         | 2 Clock
+|         | 3 Data
+`---___---' 4 5V
+from front of connector
+```
