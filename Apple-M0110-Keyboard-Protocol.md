@@ -29,7 +29,7 @@ Raw/Scan codes:
 
 
 ## Raw Codes
-### M0110
+### M0110 / M0120
 
 ![m0110_rawcodes](https://github.com/tmk/tmk_keyboard/assets/424590/edcc9872-5509-46eb-9fd6-dafe7e17cc59)
 
@@ -71,7 +71,7 @@ And keys on keypad are converted exceptionally.
 https://github.com/tmk/tmk_keyboard/blob/5208d3165768f93e23e7b46358e1fed252baa241/tmk_core/protocol/m0110.c#L157-L313
 
 
-### M0110 and M0120
+### M0110 / M0120
 
     ,---------------------------------------------------------.    ,---------------.
     |  `|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|Backs|    |Clr|  -|Lft|Rgt|
