@@ -51,7 +51,8 @@ Signaling:
     |   75|     6F|            63             | 55|+0D|+05|+11| |    +25|+03|   |
     `---------------------------------------------------------' `---------------'
     + 0x79, 0xDD / 0xF1, 0xUU
-    * 0x71, 0x79,DD / 0xF1, 0x79, 0xUU
+    * 0x71, 0x79, 0xDD / 0xF1, 0x79, 0xUU
+    where DD and UU indicates code for press and release
 
 ## Scan Codes
 TMK converer uses following scan codes instead of M0110 raw codes.
