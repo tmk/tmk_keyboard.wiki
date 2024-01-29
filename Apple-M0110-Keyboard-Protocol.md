@@ -301,7 +301,7 @@ Discussion thread
 Source code
 - https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/protocol/m0110.c
 
-Technical Info for 128K/512K and Plus
+Apple Macintosh Computer Technical Information
 - https://archive.org/details/Mac_Hardware_Info_Mac_128K
 - https://archive.org/details/Mac_Hardware_Info_Mac_Plus
 - https://www.apple.asimov.net/documentation/macintosh/Mac%20Hardware%20Info%20-%20Mac%20128K.pdf
