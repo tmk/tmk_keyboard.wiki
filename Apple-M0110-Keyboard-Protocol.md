@@ -36,7 +36,7 @@ CLOCK is always from KEYBOARD. DATA are sent with MSB first.
 ```
 
 # Protocol
-## COMMAND
+## Command
 
     Inquiry     0x10    get key event with block
     Instant     0x12    get key event
@@ -48,31 +48,47 @@ CLOCK is always from KEYBOARD. DATA are sent with MSB first.
     Test        0x16    test(ACK:0x7D/NAK:0x77)
 
 
-## KEY EVENT
+## Response
+### Key Event
+Raw Code:
 
     bit 7       key state(0:press 1:release)
     bit 6-1     scan code(see below)
     bit 0       always 1
-    To get scan code use this: ((bits&(1<<7)) | ((bits&0x7F))>>1).
 
-    Note: On the M0110A, Keypad keys and Arrow keys are preceded by 0x79.
-          Moreover, some Keypad keys(=, /, * and +) are preceded by 0x71 on press and 0xF1 on release.
+### Model Number
 
-
+    Model                   Code    Layout  Made in     Desc
+    ---------------------------------------------------------------------
+    M0110(GS536)            0x03    US      USA
+    M0110(GS624)            0x09    US      USA
+    M0110F                  0x03    French  Ireland     https://github.com/tmk/tmk_keyboard/issues/771
+    M0110A(M923)            0x0B    US
+    M0110AJ(M839)           0x0B    US
+    M0110AJ(A615)           0x0B    US
+    M0120(BCG9GRM0120)      0x11
+    M0120 & M0110(G536)     0x13
+    M0120 & M0110(G624)     0x19
+    M0120 & M0110A(M923)    0x1B
 
 
 
 
 
 # Raw Codes
+
+.
+
+
 ## M0110 / M0120
 
 ![m0110_rawcodes](https://github.com/tmk/tmk_keyboard/assets/424590/edcc9872-5509-46eb-9fd6-dafe7e17cc59)
 
 All keys on M0120 keypad are prefixed with 0x79 simply:
 
-    press: 0x79, 0xDD where DD = raw code
-    release: 0x79, 0xUU where UU = raw code | 0x80
+    press: 0x79, 0xDD
+    release: 0x79, 0xUU
+    where DD = <raw code> and UU = <raw code> | 0x80
 
 
 
@@ -99,9 +115,27 @@ All keys on M0120 keypad are prefixed with 0x79 simply:
     |---------------------------------------------------------' |-----------|+19|
     |   75|     6F|            63             | 55|+0D|+05|+11| |    +25|+03|   |
     `---------------------------------------------------------' `---------------'
-    + 0x79, 0xDD / 0xF1, 0xUU
-    * 0x71, 0x79, 0xDD / 0xF1, 0x79, 0xUU
-    where DD and UU indicates code for press and release
+    [+] press: 0x79, 0xDD / release: 0x79, 0xUU
+    [*] press: 0x71, 0x79, 0xDD / release: 0xF1, 0x79, 0xUU
+    where DD = <raw code> and UU = <raw code> | 0x80
+
+On M0110A Keypad keys and Arrow keys are preceded by 0x79 and some of the keys(=, /, * and +) are preceded by 0x71 on press and 0xF1 on release in addtion.
+
+On M0110A note that Arrow keys and Calc keys(+,*,/,= on keypad) share same byte sequence like below.
+Preceding 0x71 and 0xF1 means press and release event of SHIFT. This causes a very confusing situation, it is difficult or impossible to tell Calc key from Arrow key plus SHIFT in some cases.
+
+          press               release
+            ----------------    ----------------
+    Left:         0x79, 0x0D          0x79, 0x8D
+    Right:        0x79, 0x05          0x79, 0x85
+    Up:           0x79, 0x1B          0x79, 0x9B
+    Down:         0x79, 0x11          0x79, 0x91
+    Pad+:   0x71, 0x79, 0x0D    0xF1, 0x79, 0x8D
+    Pad*:   0x71, 0x79, 0x05    0xF1, 0x79, 0x85
+    Pad/:   0x71, 0x79, 0x1B    0xF1, 0x79, 0x9B
+    Pad=:   0x71, 0x79, 0x11    0xF1, 0x79, 0x91
+
+
 
 # Scan Codes
 TMK converer uses following scan codes instead of M0110 raw codes.
