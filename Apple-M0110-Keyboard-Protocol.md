@@ -1,39 +1,82 @@
-## Technical resources
-Discussion thread
-- https://geekhack.org/index.php?topic=24965.0
+# Pinouts
+```
+Mac 128k/512k/Plus Keyboard pinout
+.---------, 
+| 1 2 3 4 | 1 GND
+|         | 2 Clock
+|         | 3 Data
+`---___---' 4 5V
+from front of connector
+```
+![](http://www.kbdbabel.org/conn/kbd_connector_macplus.png)
 
 
-Source code
-- https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/protocol/m0110.c
-
-Technical Info for 128K/512K and Plus
-- https://www.apple.asimov.net/documentation/macintosh/Mac%20Hardware%20Info%20-%20Mac%20128K.pdf
-- https://www.apple.asimov.net/documentation/macintosh/Mac%20Hardware%20Info%20-%20Mac%20Plus.pdf
-
-Protocol:
-- Page 20 of Tech Info for 128K/512K
-- http://www.mac.linux-m68k.org/devel/plushw.php
-
-Connector:
-- Page 20 of Tech Info for 128K/512K
-
-Signaling:
-- http://www.kbdbabel.org/signaling/kbd_signaling_mac.png
-- http://typematic.blog.shinobi.jp/Entry/14/
-
-Raw/Scan codes:
-- Page 22 of Tech Info for 128K/512K
-- Page 07 of Tech Info for Plus
-- http://m0115.web.fc2.com/m0110.jpg
-- http://m0115.web.fc2.com/m0110a.jpg
 
 
-## Raw Codes
-### M0110 / M0120
+# Signaling
+CLOCK is always from KEYBOARD. DATA are sent with MSB first.
+
+```
+1) IDLE: both lines are high.
+    CLOCK ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    DATA  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+2) KEYBOARD->HOST: HOST reads bit on rising edge.
+    CLOCK ~~~~~~~~~~~~|__|~~~|__|~~~|__|~~~|__|~~~|__|~~~|__|~~~|__|~~~|__|~~~~~~~~~~~
+    DATA  ~~~~~~~~~~~~X777777X666666X555555X444444X333333X222222X111111X000000X~~~~~~~
+                      <--> 160us(clock low)
+                         <---> 180us(clock high)
+
+3) HOST->KEYBOARD: HOST asserts bit on falling edge.
+    CLOCK ~~~~~~~~~~~~|__|~~~|__|~~~|__|~~~|__|~~~|__|~~~|__|~~~|__|~~~|__|~~~~~~~~~~~
+    DATA  ~~~~~~|_____X777777X666666X555555X444444X333333X222222X111111X000000X~~~~~~~
+                <----> 840us(request to send by host)                     <---> 80us(hold DATA)
+                      <--> 180us(clock low)
+                         <---> 220us(clock high)
+```
+
+# Protocol
+## COMMAND
+
+    Inquiry     0x10    get key event with block
+    Instant     0x12    get key event
+    Model       0x14    get model number(M0110 responds with 0x09)
+                        bit 7   1 if another device connected(used when keypad exists?)
+                        bit4-6  next device model number
+                        bit1-3  keyboard model number
+                        bit 0   always 1
+    Test        0x16    test(ACK:0x7D/NAK:0x77)
+
+
+## KEY EVENT
+
+    bit 7       key state(0:press 1:release)
+    bit 6-1     scan code(see below)
+    bit 0       always 1
+    To get scan code use this: ((bits&(1<<7)) | ((bits&0x7F))>>1).
+
+    Note: On the M0110A, Keypad keys and Arrow keys are preceded by 0x79.
+          Moreover, some Keypad keys(=, /, * and +) are preceded by 0x71 on press and 0xF1 on release.
+
+
+
+
+
+
+
+# Raw Codes
+## M0110 / M0120
 
 ![m0110_rawcodes](https://github.com/tmk/tmk_keyboard/assets/424590/edcc9872-5509-46eb-9fd6-dafe7e17cc59)
 
-### M0110A
+All keys on M0120 keypad are prefixed with 0x79 simply:
+
+    press: 0x79, 0xDD where DD = raw code
+    release: 0x79, 0xUU where UU = raw code | 0x80
+
+
+
+## M0110A
     ,---------------------------------------------------------. ,---------------.
     |  `|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|Bcksp| |Clr|  =|  /|  *|
     |---------------------------------------------------------| |---------------|
@@ -60,7 +103,7 @@ Raw/Scan codes:
     * 0x71, 0x79, 0xDD / 0xF1, 0x79, 0xUU
     where DD and UU indicates code for press and release
 
-## Scan Codes
+# Scan Codes
 TMK converer uses following scan codes instead of M0110 raw codes.
 The scan codes are converted from raw codes basically like below. MSB(bit7) is set when key is released.
 
@@ -71,7 +114,7 @@ And keys on keypad are converted exceptionally.
 https://github.com/tmk/tmk_keyboard/blob/5208d3165768f93e23e7b46358e1fed252baa241/tmk_core/protocol/m0110.c#L157-L313
 
 
-### M0110 / M0120
+## M0110 / M0120
 
     ,---------------------------------------------------------.    ,---------------.
     |  `|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|Backs|    |Clr|  -|Lft|Rgt|
@@ -96,7 +139,7 @@ https://github.com/tmk/tmk_keyboard/blob/5208d3165768f93e23e7b46358e1fed252baa24
          | 3A|  37|             31              |   34| 3A|        |     52| 41|   |
          `------------------------------------------------'        `---------------'
 
-### M0110 International
+## M0110 International
 
     ,---------------------------------------------------------.
     | 32| 12| 13| 14| 15| 17| 16| 1A| 1C| 19| 1D| 1B| 18|   33|
@@ -110,7 +153,7 @@ https://github.com/tmk/tmk_keyboard/blob/5208d3165768f93e23e7b46358e1fed252baa24
          | 3A|  37|             34              |   31| 3A|
          `------------------------------------------------'
 
-### M0110A
+## M0110A
 
     ,---------------------------------------------------------. ,---------------.
     |  `|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|Bcksp| |Clr|  =|  /|  *|
@@ -139,14 +182,34 @@ https://github.com/tmk/tmk_keyboard/blob/5208d3165768f93e23e7b46358e1fed252baa24
 
 
 
-## Pinouts
-```
-Mac 128k/512k/Plus Keyboard pinout
-.---------, 
-| 1 2 3 4 | 1 GND
-|         | 2 Clock
-|         | 3 Data
-`---___---' 4 5V
-from front of connector
-```
-![](http://www.kbdbabel.org/conn/kbd_connector_macplus.png)
+
+
+
+# Technical resources
+Discussion thread
+- https://geekhack.org/index.php?topic=24965.0
+
+
+Source code
+- https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/protocol/m0110.c
+
+Technical Info for 128K/512K and Plus
+- https://www.apple.asimov.net/documentation/macintosh/Mac%20Hardware%20Info%20-%20Mac%20128K.pdf
+- https://www.apple.asimov.net/documentation/macintosh/Mac%20Hardware%20Info%20-%20Mac%20Plus.pdf
+
+Protocol:
+- Page 20 of Tech Info for 128K/512K
+- http://www.mac.linux-m68k.org/devel/plushw.php
+
+Connector:
+- Page 20 of Tech Info for 128K/512K
+
+Signaling:
+- http://www.kbdbabel.org/signaling/kbd_signaling_mac.png
+- http://typematic.blog.shinobi.jp/Entry/14/
+
+Raw/Scan codes:
+- Page 22 of Tech Info for 128K/512K
+- Page 07 of Tech Info for Plus
+- http://m0115.web.fc2.com/m0110.jpg
+- http://m0115.web.fc2.com/m0110a.jpg
