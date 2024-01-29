@@ -19,9 +19,9 @@ from front of connector
 
 The keyboard data line is bidirectional and is driven by whatever device is sending data. The keyboard clock line is driven by the keyboard only. All data transfers are synchronous with the keyboard clock. Each transmission consists of eight bits, with the highestorder bits first.
 
-When sending data to the Macintosh, the keyboard clock transmits eight 330-usec cycles (160 usee low, 170 usee high) on the normally high clock line. It places the data bit on the data line 40 usee before the falling edge of the clock line and maintains it for 330 usee. The data bit is clocked into the Macintosh's VIA shift register on the rising edge of the keyboard clock cycle.
+When sending data to the Macintosh, the keyboard clock transmits eight 330-usec cycles (160 usec low, 170 usec high) on the normally high clock line. It places the data bit on the data line 40 usec before the falling edge of the clock line and maintains it for 330 usec. The data bit is clocked into the Macintosh's VIA shift register on the rising edge of the keyboard clock cycle.
 
-When the Macintosh sends data to the keyboard, the keyboard clock transmits eight 400-usec cycles (180 usee low, 220 usee high) on the clock line. On the falling edge of the keyboard clock cycle, the Macintosh places the data bit on the data line and holds it there for 400 usee. The keyboard reads the data bit 80 usee after the rising edge of the keyboard clock cycle.
+When the Macintosh sends data to the keyboard, the keyboard clock transmits eight 400-usec cycles (180 usec low, 220 usec high) on the clock line. On the falling edge of the keyboard clock cycle, the Macintosh places the data bit on the data line and holds it there for 400 usec. The keyboard reads the data bit 80 usec after the rising edge of the keyboard clock cycle.
 
 Only the Macintosh can initiate communication over the keyboard lines. On power-up of either the Macintosh or the keyboard, the Macintosh is In charge, and the external device is passive. The Macintosh signals that it's ready to begin communication by pulling the keyboard data line low. Upon detecting this, the keyboard starts clocking and the 
 
