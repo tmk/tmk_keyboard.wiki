@@ -41,10 +41,7 @@ CLOCK is always from KEYBOARD. DATA are sent with MSB first.
     Inquiry     0x10    get key event with block
     Instant     0x12    get key event
     Model       0x14    get model number(M0110 responds with 0x09)
-                        bit 7   1 if another device connected(used when keypad exists?)
-                        bit4-6  next device model number
-                        bit1-3  keyboard model number
-                        bit 0   always 1
+
     Test        0x16    test(ACK:0x7D/NAK:0x77)
 
 
@@ -57,6 +54,14 @@ Raw Code:
     bit 0       always 1
 
 ### Model Number
+
+    bit 7   1 if another device connected(used when keypad exists?)
+    bit4-6  next device model number
+    bit1-3  keyboard model number
+    bit 0   always 1
+
+
+Model Code:
 
     Model                   Code    Layout  Made in     Desc
     ---------------------------------------------------------------------
