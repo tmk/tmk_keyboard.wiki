@@ -265,7 +265,7 @@ Not confirmed.
 - [PC-9801-119](https://support.nec-lavie.jp/support/product/data/spec/acb/95110065-1.html) - 標準キーボード（９５）with Windows and Menu key for PC-9821 - labeled as CMP-6D1Y7, CMP-6D0Y7
 - [NEC PC-9801-98-S02 楽々キーボード - raku raku keyboard](https://deskthority.net/photos-f62/nec-pc-9801-98-s02-t5212.html)
 - [NEC FC-9801-KB6](https://github.com/tmk/tmk_keyboard/issues/666)
-- PC-9801N-23 tenkey
+- PC-9801N-23 TEN KEYBOARD
 
 ## Digital Wave Dboard sono1
 - [Digital Wave Dboard sono1](https://i.imgur.com/bmZ7V8Z.jpg)
