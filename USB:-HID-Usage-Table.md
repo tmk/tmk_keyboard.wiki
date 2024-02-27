@@ -394,6 +394,9 @@ Windowing environment key, examples are Microsoft®RIGHT WIN key, Macintosh®RIG
 Japanese keys on Mac:
 https://github.com/tmk/tmk_keyboard/wiki/FAQ-Keymap#jis-keys-in-mac-osx
 
+## Unusual Keys
+'Keypad Comma' and 'Keypad Equal' are not supported by Windows.
+
 
 # LED Page (0x08)
 |Usage ID    |Usage Name         |Usage Types    |Description|   
