@@ -395,7 +395,7 @@ Japanese keys on Mac:
 https://github.com/tmk/tmk_keyboard/wiki/FAQ-Keymap#jis-keys-in-mac-osx
 
 ## Unusual Keys
-'Keypad Comma' and 'Keypad Equal' are not supported by Windows.
+'Keypad Comma' and 'Keypad Equal' have no default action on Windows.
 
 
 # LED Page (0x08)
