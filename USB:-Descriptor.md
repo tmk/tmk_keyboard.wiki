@@ -766,3 +766,9 @@ https://geekhack.org/index.php?topic=69169.msg3122987#msg3122987
 
 https://gist.github.com/tmk/68d50a2c3d3e3803d5df294bff79a4ab
 
+
+## Unicomp Mini M
+Cypress controller v7.53
+https://sharktastica.co.uk/wiki?id=unicompminim#Controller
+
+https://geekhack.org/index.php?topic=69169.msg3181557#msg3181557
