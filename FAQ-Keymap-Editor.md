@@ -26,7 +26,7 @@ You can find acitons for those keys like `Locking Caps Lock` in **'Function and 
 
 
 
-# How to edit firmware not officially suppored
+# How to edit firmware you supply
 
 0. Download unimap firmware or build with enabling unimap option yourself
 1. Open Keymap Editor
