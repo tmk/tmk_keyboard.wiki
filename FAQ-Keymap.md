@@ -220,11 +220,16 @@ Dual-role key: https://en.wikipedia.org/wiki/Modifier_key#Dual-role_keys
 
 
 ## Eject on Mac OSX
-`EJCT` keycode works on OSX. https://github.com/tmk/tmk_keyboard/issues/250
-It seems Windows 10 ignores the code and Linux/Xorg recognizes but has no mapping by default.
+TMK `KC_EJCT` and `AC_EJECT` is actually 'Stop/Eject - 0xCC of Consumer Page 0x08' as of 2024-03.
+It seems that Windows 10 ignores the code and Linux/Xorg recognizes but has no mapping by default.
 
-Not sure what keycode Eject is on genuine Apple keyboard actually. HHKB uses `F20` for Eject key(`Fn+f`) on Mac mode but this is not same as Apple Eject keycode probably.
+Apple Magic Keyboard Eject key is 'Eject 0xB8 of Consumer Page 0x08'. https://verityj.github.io/2023/06/17/eject.html
 
+HHKB pro/pro2(PD-KB300/400) uses 'F20 - 0x6F of Keyboard Page 0x07' for its Eject key(`Fn+f`). https://github.com/tmk/tmk_keyboard/issues/250
+
+HHKB classic(PD-KB401) uses 'Eject - 0xB8 of Consumer Page 0x08'.
+
+To emulate Apple Magic Keyboard Eject key you can use `ACTION_USAGE_CONSUMER(TRANSPORT_EJECT)'.
 
 
 ## What's weak_mods and real_mods in action_util.c
