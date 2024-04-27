@@ -1,0 +1,1 @@
+http://www.maroon.dti.ne.jp/youkan/pc88/kbd.html
