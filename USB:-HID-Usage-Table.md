@@ -1,6 +1,6 @@
-https://www.usb.org/sites/default/files/hut1_22.pdf
+https://usb.org/documents?search=HID+usage+tables
 
-https://usb.org/sites/default/files/hut1_3_0.pdf
+https://usb.org/sites/default/files/hut1_5.pdf
 
 Terminology:
 - Selectors (Sel)
