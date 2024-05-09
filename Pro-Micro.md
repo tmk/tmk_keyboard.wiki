@@ -49,17 +49,19 @@ Note that 5V Pro Micro has 5V-regulator and 16MHz-cyrstal while 3.3V Pro Mircor 
 
 J1 Solder bridge
 ================
-**It should be bridged for 5V Pro Micro.**
+**It should be bridged for 5V Pro Micro** for keyboard converter using USB bus power.
 
-Without the solder bridge cheap Pro Micro spit out only 4.6V instead of 5V at both VCC and RAW pin. This is due to forward voltage drop of protection diode D2 in schematic below. The low voltage may cause something wrong with old power hog keyboard.
+Without the solder bridge cheap Pro Micro spit out around 4.6V at both VCC and RAW pin. This is due to forward voltage drop of protection diode D2 in schematic below. The low voltage may cause something wrong with old power hog keyboard.
 
 **Cheap Pro Micro clones come without the bridge** unfortunately, I believe it is just laziness or ignorance of its manufacturers or vendors. **Make solder bridge on J1 immediately without asking questions** if you don't want to check schematics or voltage with mulitimeter yourself.
 
-**Use VCC pin to power 5V onto keyboard**, instead of RAW pin. (You may see 5V at RAW pin which is given backward through regulator, but the voltage will drop when supplying power to keyboard and is not good for powre source even with the solder bridge.)
+**Use VCC pin to power 5V onto keyboard.** Do not use RAW pin, which is not good for power source.
 
 Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't have this problem. This is good and SparkFun is reliable but PJRC Teensy 2.0 is still preferable and easy to program for beginners.
 
 ![](https://cdn.sparkfun.com//assets/parts/9/3/2/6/12640-02a.jpg)
+
+(You probably need to make the bridge open when using external power input at RAW pin.)
 
 
 ## Voltage measurement in my setup
@@ -89,7 +91,7 @@ Pinout
 Note that ATmega32u4 pinout **PD0, PD1 and PB6** are maked on Pro Micro PCB as **3, 2 and 10** respectively.
 
 ## VCC vs RAW
- Use **VCC** pin to power 5V onto keyboard, **instead of RAW pin**. Don't forget solder bridge on J1.
+ Use **VCC** pin to power 5V onto keyboard. **Do not use RAW pin**. Don't forget solder bridge on J1.
 
 
 Schematic
