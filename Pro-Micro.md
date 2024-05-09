@@ -40,7 +40,7 @@ https://www.arduino.cc/en/Main/Arduino_BoardLeonardo
 
 5V vs 3.3V
 ==========
-**Get Pro Micro 5V.**
+**Get Pro Micro 5V(16MHz)**
 
 There is no reason for you to select 3.3V one in most cases, for keyboard converter in particular.
 
