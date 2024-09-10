@@ -94,6 +94,31 @@ http://imgur.com/a/QIv6p
 ## suniversal
 https://codeberg.org/xelalexv/suniversal
 
+
+Mouse Protocol
+==============
+Signal: Asynchronous, Negative logic, 1200baud, No Flow control
+
+Frame format: 1-Start bit, 8-Data bits, No-Parity, 1-Stop bit
+
+
+    0      ___ ___ ___ ___ ___ ___ ___ ___ ___      
+    1 ____/   \___X___X___X___X___X___X___X___\_______
+            S   0   1   2   3   4   5   6   7   S
+
+Data Format:
+
+    Bit  |  7  6  5  4  3  2  1  0
+    -----+------------------------
+    Byte1|  1  0  0  0  0  L  M  R
+    Byte2| X7 X6 X5 X4 X3 X2 X1 X0
+    Byte3| Y7 Y6 Y5 Y4 Y3 Y2 Y1 Y0
+    Byte4| X7 X6 X5 X4 X3 X2 X1 X0
+    Byte5| Y7 Y6 Y5 Y4 Y3 Y2 Y1 Y0
+                                     
+
+
+
 ## mouse converter
 http://www.rosenau-ka.de/ps2sun/
 
