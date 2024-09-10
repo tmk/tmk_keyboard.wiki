@@ -82,8 +82,9 @@ Mouse Protocol
 ==============
 Signal: Asynchronous, Negative logic, 1200baud, No Flow control
 
-Frame format: 1-Start bit, 8-Data bits, No-Parity, 1-Stop bit
+Frame format: 
 
+    1-Start bit, 8-Data bits, No-Parity, 1-Stop bit
 
     0      ___ ___ ___ ___ ___ ___ ___ ___ ___      
     1 ____/   \___X___X___X___X___X___X___X___\_______
@@ -107,8 +108,11 @@ Sun mouse protcol is compatible with MouseSystems 5-byte mouse protocol.
 
 http://www.bitsavers.org/pdf/mouseSystems/300771-001_Mouse_Systems_Optical_Mouse_Technical_Reference_Models_M2_and_M3_1985.pdf
 
+Confirmed with ball mouse COMPACT 1 model made by Logitech(FCCID:DZLNSUN1).
+
+
 ### 3-byte format
-netbsd source code indicates its existence.
+Tadpole Sparcbook 3GX uses 3-byte format.
 
     Bit  |  7  6  5  4  3  2  1  0
     -----+------------------------
@@ -116,18 +120,10 @@ netbsd source code indicates its existence.
     Byte2| x7 x6 x5 x4 x3 x2 x1 x0
     Byte3| y7 y6 y5 y4 y3 y2 y1 y0
 
+- https://github.com/IIJ-NetBSD/netbsd-src/commit/6ced885fb6245db5570929dc7ccfd9bca768dfd6
+- https://github.com/IIJ-NetBSD/netbsd-src/commit/468f643f64588ae32a1739982f3fd89e876bd8ed
+- http://cvsweb.netbsd.org/bsdweb.cgi/src/sys/dev/sun/ms.c?rev=1.40&content-type=text/x-cvsweb-markup&only_with_tag=MAIN
 
-
-http://cvsweb.netbsd.org/bsdweb.cgi/src/sys/dev/sun/ms.c?rev=1.40&content-type=text/x-cvsweb-markup&only_with_tag=MAIN
-
-
-	if ((c & 0xb0) == 0x80) {	/* if in 0x80..0x8f of 0xc0..0xcf */
-		if (c & 8) {
-			ms->ms_byteno = 1;	/* short form (3 bytes) */
-		} else {
-			ms->ms_byteno = 0;	/* long form (5 bytes) */
-		}
-	}
 
 
 
