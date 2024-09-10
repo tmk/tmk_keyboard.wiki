@@ -77,23 +77,6 @@ It can be still built with 'make HARDWARE_SERIAL=y' to enable hardware serial if
     0xFF Reset Response(followed by 0x04)
 
 
-Resources
-=========
-## SPARC Keyboard Specification
-http://kentie.net/article/sunkbd/KBD.pdf
-
-## Sun keyboard to USB Converter
-http://kentie.net/article/sunkbd/page2.htm
-
-## Type 3
-http://blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
-
-## CTCSP SHORT TYPE KEYBOARD(Type 5)
-http://imgur.com/a/QIv6p
-
-## suniversal
-https://codeberg.org/xelalexv/suniversal
-
 
 Mouse Protocol
 ==============
@@ -111,16 +94,59 @@ Data Format:
     Bit  |  7  6  5  4  3  2  1  0
     -----+------------------------
     Byte1|  1  0  0  0  0  L  M  R
-    Byte2| X7 X6 X5 X4 X3 X2 X1 X0
-    Byte3| Y7 Y6 Y5 Y4 Y3 Y2 Y1 Y0
+    Byte2| x7 x6 x5 x4 x3 x2 x1 x0
+    Byte3| y7 y6 y5 y4 y3 y2 y1 y0
     Byte4| X7 X6 X5 X4 X3 X2 X1 X0
     Byte5| Y7 Y6 Y5 Y4 Y3 Y2 Y1 Y0
-                                     
+
+X/Y indicates movement recorded after x/y movement occured.
+In the end you can get total mouse movement by adding like x+X/y+Y.
 
 
+Sun mouse protcol is compatible with MouseSystems 5-byte mouse protocol.
+
+http://www.bitsavers.org/pdf/mouseSystems/300771-001_Mouse_Systems_Optical_Mouse_Technical_Reference_Models_M2_and_M3_1985.pdf
+
+### 3-byte format
+netbsd source code indicates its existence.
+
+    Bit  |  7  6  5  4  3  2  1  0
+    -----+------------------------
+    Byte1|  1  x  0  0  1  L  M  R
+    Byte2| x7 x6 x5 x4 x3 x2 x1 x0
+    Byte3| y7 y6 y5 y4 y3 y2 y1 y0
+
+
+
+http://cvsweb.netbsd.org/bsdweb.cgi/src/sys/dev/sun/ms.c?rev=1.40&content-type=text/x-cvsweb-markup&only_with_tag=MAIN
+
+
+	if ((c & 0xb0) == 0x80) {	/* if in 0x80..0x8f of 0xc0..0xcf */
+		if (c & 8) {
+			ms->ms_byteno = 1;	/* short form (3 bytes) */
+		} else {
+			ms->ms_byteno = 0;	/* long form (5 bytes) */
+		}
+	}
+
+
+
+Resources
+=========
+## SPARC Keyboard Specification
+http://kentie.net/article/sunkbd/KBD.pdf
+
+## Sun keyboard to USB Converter
+http://kentie.net/article/sunkbd/page2.htm
+
+## Type 3
+http://blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
+
+## CTCSP SHORT TYPE KEYBOARD(Type 5)
+http://imgur.com/a/QIv6p
+
+## suniversal
+https://codeberg.org/xelalexv/suniversal
 
 ## mouse converter
 http://www.rosenau-ka.de/ps2sun/
-
-## MouseSystems 5-byte mouse protocol
-http://www.bitsavers.org/pdf/mouseSystems/300771-001_Mouse_Systems_Optical_Mouse_Technical_Reference_Models_M2_and_M3_1985.pdf
