@@ -43,7 +43,13 @@ Protocol
 ========
 Signal: Asynchronous, Negative logic, 1200baud, No Flow control
 
-Frame format: 1-Start bit, 8-Data bits, No-Parity, 1-Stop bit
+Frame format: 
+
+    1-Start bit, 8-Data bits, No-Parity, 1-Stop bit
+
+    0      ___ ___ ___ ___ ___ ___ ___ ___ ___      
+    1 ____/   \___X___X___X___X___X___X___X___\_______
+            S   0   1   2   3   4   5   6   7   S
 
 AVR USART engine expects positive logic while Sun keyboard signal is negative.
 To use AVR UART engine you need external inverter in front of RX and TX pin.
