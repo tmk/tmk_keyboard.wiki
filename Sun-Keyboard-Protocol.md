@@ -57,8 +57,8 @@ It can be still built with 'make HARDWARE_SERIAL=y' to enable hardware serial if
 
     0x01 Reset
             Keyboard responds with following byte sequence:
-            Success: 0xFF 0x04 0x7F
-            Fail:    0x7E 0x01 0x7F
+            Success: 0xFF 0x04
+            Fail:    0x7E 0x01
     0x02 Bell On
     0x03 Bell Off
     0x0A Click On
@@ -73,7 +73,7 @@ It can be still built with 'make HARDWARE_SERIAL=y' to enable hardware serial if
 ### Commands From Keyboard To System
     0xFF sent after power up
     0x7F Idle(no keys are pressed)
-    0xFE Layout Response
+    0xFE Layout and dip switch Response
     0xFF 0x04 Reset Response(success)
     0x7E 0x01 Reset Response(failure)
 
