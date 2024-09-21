@@ -124,7 +124,8 @@ Confirmed with ball mouse COMPACT 1 model made by Logitech(FCCID:DZLNSUN1).
 
 
 ### 3-byte format
-Tadpole Sparcbook 3GX uses 3-byte format.
+Tadpole Sparcbook 3GX uses 3-byte format. It is a laptop computer with integrated pointing device.
+TMK converter won't support this format.
 
     Bit  |  7  6  5  4  3  2  1  0
     -----+------------------------
