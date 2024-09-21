@@ -78,7 +78,8 @@ It can be still built with 'make HARDWARE_SERIAL=y' to enable hardware serial if
             bit: 7 6 5 4 3 2 1 0
             DIP: x 2 3 4 5 6 7 8(DIP-SW1 is always 0 on Type-5)
 
-Type-5 keyboard at least starts sending key events without Reset command.
+- Type-5 keyboard at least starts sending key events without Reset command.
+- SHORT TYPE KEYBOARD has no DIP switch and replies fixed value 0x22 as layout.
 
 ### Commands From Keyboard To System
     0xFF sent after power up
