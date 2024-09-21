@@ -67,13 +67,15 @@ It can be still built with 'make HARDWARE_SERIAL=y' to enable hardware serial if
             followed by LED status byte:
             bit: 3       2       1       0
             LED: CapsLk  ScrLk   Compose NumLk
-    0x0F Layout
-            Keyboard responds with 'Layout Response' 0xFE 0xXX
+    0x0F Layout(DIP switch)
+            Keyboard responds with 0xFE 0xXX
+            bit: 7 6 5 4 3 2 1 0
+            DIP: x 2 3 4 5 6 7 8(DIP-SW1 is always 0 on Type-5)
 
 ### Commands From Keyboard To System
     0xFF sent after power up
     0x7F Idle(no keys are pressed)
-    0xFE Layout and dip switch Response
+    0xFE Layout(DIP switch) Response
     0xFF 0x04 Reset Response(success)
     0x7E 0x01 Reset Response(failure)
 
