@@ -71,10 +71,11 @@ It can be still built with 'make HARDWARE_SERIAL=y' to enable hardware serial if
             Keyboard responds with 'Layout Response' 0xFE 0xXX
 
 ### Commands From Keyboard To System
-    0x7F Idle
-            means no keys pressed.
+    0xFF sent after power up
+    0x7F Idle(no keys are pressed)
     0xFE Layout Response
-    0xFF Reset Response(followed by 0x04)
+    0xFF 0x04 Reset Response(success)
+    0x7E 0x01 Reset Response(failure)
 
 
 
