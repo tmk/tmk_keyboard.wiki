@@ -180,5 +180,6 @@ https://codeberg.org/xelalexv/suniversal
 ## mouse converter
 http://www.rosenau-ka.de/ps2sun/
 
-##
+## SUN Type5 keyboard USB converter
+with Japanese layout support
 http://shikasan.net/sunkey/sunkey_e.html
