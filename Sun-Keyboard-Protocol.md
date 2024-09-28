@@ -156,8 +156,9 @@ Scan codes
     | 5F| 61|  | 77 | 13| 78 |*73 |       79         |*74 |*75| 7A | 43| 0D|  | 18| 1B| 1C| |   5E  | 32|   |          
     `-------'  `-----------------------------------------------------------'  `-----------' `---------------'
 
-* Japanese specific keys*: http://shikasan.net/sunkey/sunkey_e.html
-* ISO key+: https://vtda.org/docs/computing/Sun/hardware/800-6802-12_Type5KeyboardandMouseProductNotes_RevA_Oct93.pdf
+* Japanese specific keys*, ISO key+: https://vtda.org/docs/computing/Sun/hardware/800-6802-12_Type5KeyboardandMouseProductNotes_RevA_Oct93.pdf
+
+
 
 Resources
 =========
@@ -178,3 +179,6 @@ https://codeberg.org/xelalexv/suniversal
 
 ## mouse converter
 http://www.rosenau-ka.de/ps2sun/
+
+##
+http://shikasan.net/sunkey/sunkey_e.html
