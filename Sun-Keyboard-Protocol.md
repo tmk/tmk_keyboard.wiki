@@ -156,8 +156,8 @@ Scan codes
     | 5F| 61|  | 77 | 13| 78 |*73 |       79         |*74 |*75| 7A | 43| 0D|  | 18| 1B| 1C| |   5E  | 32|   |          
     `-------'  `-----------------------------------------------------------'  `-----------' `---------------'
 
-* Japanese specific keys*:  http://shikasan.net/sunkey/sunkey_e.html
-* ISO key+:  https://bit.ly/3eennkS https://codeberg.org/xelalexv/suniversal/src/branch/master/suniversal/sun_to_usb.h#L185
+* Japanese specific keys*: http://shikasan.net/sunkey/sunkey_e.html
+* ISO key+: https://codeberg.org/xelalexv/suniversal/src/branch/master/suniversal/sun_to_usb.h#L185
 
 
 Resources
