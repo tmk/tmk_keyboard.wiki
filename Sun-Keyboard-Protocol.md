@@ -164,7 +164,7 @@ Scan codes
 Resources
 =========
 ## SPARC Keyboard Specification
-https://archive.org/details/bitsavers_sunsparcSPationVer11999_166667/page/n17/mode/2up
+https://archive.org/details/bitsavers_sunsparcSPationVer11999_166667/
 
 ## Sun keyboard to USB Converter
 http://kentie.net/article/sunkbd/page2.htm
