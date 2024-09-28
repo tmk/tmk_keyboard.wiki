@@ -149,7 +149,7 @@ http://kentie.net/article/sunkbd/KBD.pdf
 http://kentie.net/article/sunkbd/page2.htm
 
 ## Type 3
-http://blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
+https://web.archive.org/web/20190815152626/blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
 
 ## CTCSP SHORT TYPE KEYBOARD(Type 5)
 http://imgur.com/a/QIv6p
