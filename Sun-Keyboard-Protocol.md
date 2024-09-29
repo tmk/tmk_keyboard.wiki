@@ -140,6 +140,12 @@ TMK converter won't support this format.
 - http://cvsweb.netbsd.org/bsdweb.cgi/src/sys/dev/sun/ms.c?rev=1.40&content-type=text/x-cvsweb-markup&only_with_tag=MAIN
 
 
+### Mouse support in TMK Sun Converter
+The converter revision 2.8 or later has mouse suport.
+
+For revision 2.7 or sooner you have to conect two pads with small wire like [this pic](https://i.imgur.com/1eDkUtf.jpg).
+
+
 
 Scan codes
 ==========
@@ -188,8 +194,3 @@ with Japanese layout support
 http://shikasan.net/sunkey/sunkey_e.html
 
 
-Mouse support
-=============
-TMK converter revision 2.8 or later has mouse suport.
-
-For revision 2.7 or sooner you have to conect two pads with small wire like [this pic](https://i.imgur.com/1eDkUtf.jpg).
