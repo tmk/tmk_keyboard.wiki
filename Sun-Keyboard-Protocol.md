@@ -1,5 +1,7 @@
 TMK SUN-USB Converter
 =====================
+[<img src="https://i.imgur.com/EYFbz1bl.jpg" width="160">](https://i.imgur.com/EYFbz1bl.jp)
+
 Prebuilt converter is available here: https://geekhack.org/index.php?topic=72052.0
 
 ## Source code
