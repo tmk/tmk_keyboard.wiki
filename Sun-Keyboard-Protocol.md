@@ -184,3 +184,10 @@ http://www.rosenau-ka.de/ps2sun/
 ## SUN Type5 keyboard USB converter
 with Japanese layout support
 http://shikasan.net/sunkey/sunkey_e.html
+
+
+Mouse support
+=============
+TMK converter revision 2.8 or later has mouse suport.
+
+For revision 2.7 or sooner you have to conect two pads with small wire like [this pic](https://i.imgur.com/1eDkUtf.jpg).
