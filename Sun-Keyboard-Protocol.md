@@ -1,6 +1,6 @@
 TMK SUN-USB Converter
 =====================
-[<img src="https://i.imgur.com/EYFbz1bl.jpg" width="160">](https://i.imgur.com/EYFbz1b.jpg)
+[<img src="https://i.imgur.com/EYFbz1bl.jpeg" width="160">](https://i.imgur.com/EYFbz1b.jpeg)
 
 Prebuilt converter is available here: https://geekhack.org/index.php?topic=72052.0
 
