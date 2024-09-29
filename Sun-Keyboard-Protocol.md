@@ -39,7 +39,7 @@ Modern Type 4 and 5 keyboards uses 8Pin mini DIN.
     7   GND             GND
     8   5V              VCC
 
-For ATmega32U4 use other pin than PD4 for Mouse pin.
+For ATmega32U4 you will have to use other pin than PD4 for Mouse pin.
 
 
 
