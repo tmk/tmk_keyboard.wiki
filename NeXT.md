@@ -53,7 +53,7 @@ Connections to ATmega32U2/U4
     TO:   computer to keyboard
     PSW:  Power key
 
-Power key line is normally high and is pulled to ground when pressed.
+Power key line is normally high and is pulled to ground when pressed. PSW pin is needed to detect Power key unlike ADB.
 
 ![](https://archive.ph/yqzKJ/6a0c2cefbeb6913d0adea9c1692bbacc36b9d022.png)
 
