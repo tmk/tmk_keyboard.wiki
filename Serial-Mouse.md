@@ -1,4 +1,4 @@
-Serial mouses won't work with 5V power and TTL and you will have to use RS-232 driver like MAX232.
+Serial mouses won't work with 5V power and TTL and you will have to use RS-232 driver like [MAX232](https://www.analog.com/en/products/max232.html).
 
 # TMK converter
 - https://github.com/tmk/tmk_keyboard/tree/master/converter/serial_mouse
