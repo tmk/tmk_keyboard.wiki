@@ -1,19 +1,18 @@
-# Resources
-## PS/2 Mouse Protocol
+# PS/2 Mouse Protocol
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-13.html
 
-## PS/2 Mouse Driver
+### PS/2 Mouse Driver
 https://github.com/freebsd/freebsd-src/blob/598f0580f6822e2492231d055f49465a5b55d270/sys/dev/atkbdc/psm.c
 
 https://github.com/torvalds/linux/blob/5bfc75d92efd494db37f5c4c173d3639d4772966/drivers/input/serio/libps2.c
 
-## TrackPoint
+### TrackPoint
 https://web.archive.org/web/20100613123840/http://wwwcssrv.almaden.ibm.com/trackpoint/files/ykt3eext.pdf
 
 https://github.com/torvalds/linux/blob/996d585b079ad494a30cac10e08585bcd5345125/drivers/input/mouse/trackpoint.c
 
 https://github.com/torvalds/linux/blob/996d585b079ad494a30cac10e08585bcd5345125/drivers/input/mouse/trackpoint.h
-### E1 - READ SECONDARY ID
+#### E1 - READ SECONDARY ID
 This command will read the secondary device ID of the pointing device (2 bytes).
 First byte is variant ID(IBM=01) and second one indicates revision of specification.
 
