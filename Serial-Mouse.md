@@ -1,6 +1,9 @@
 Serial mouses won't work with 5V power and TTL and you will have to use RS-232 driver like MAX232.
+
 # TMK converter
-https://github.com/tmk/tmk_keyboard/tree/master/converter/serial_mouse
+- https://github.com/tmk/tmk_keyboard/tree/master/converter/serial_mouse
+
+tested with [Microsoft Green-eyed Mouse(DB-25)](https://en.wikipedia.org/wiki/Microsoft_Mouse) and Dell serial mouse(DE-9).
 
 # Serial mouse protocol
 - https://web.archive.org/web/20130307230349/www.kryslix.com/nsfaq/Q.12.html
