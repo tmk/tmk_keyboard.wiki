@@ -87,7 +87,7 @@ Power key line is normally high and is pulled to ground when pressed. PSW pin is
 - https://learn.adafruit.com/usb-next-keyboard-with-arduino-micro/research
 
 ## Signal timing
-57.25us per unit 
+52.75us per unit 
 - https://github.com/tmk/tmk_keyboard/issues/704
 - https://journal.spencerwnelson.com/entries/nextkb.html
 
