@@ -1,3 +1,6 @@
+See [this](https://github.com/tmk/tmk_keyboard/wiki/Serial-Mouse) for serial mouse.
+
+
 # PS/2 Mouse Protocol
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-13.html
 
