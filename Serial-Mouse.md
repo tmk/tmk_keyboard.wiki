@@ -52,7 +52,7 @@ Both mouses worked well with ADM232A. The Microsoft mouse seems to need high vol
 On Microsoft green-eyed mouse(DB-25):
 
     DB-25 2  is connected to common(GND).
-    DB-25 20 is used as power source. Using Zener diode to lower its voltage.
+    DB-25 20 is used as power source using zener diode to lower its voltage.
     DB-25 4  is used to pull-up data line 3.
     DB-25 3  sends mouse packet data.
 
