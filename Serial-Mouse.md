@@ -8,8 +8,7 @@ tested with [Microsoft Green-eyed Mouse(DB-25)](https://en.wikipedia.org/wiki/Mi
 
 Microsoft green-eyed mouse and Dell serial mouse need RS-232 line driver like MAX232. The mouses didn't work without line driver using 5V power/TTL.
 
-Both mouses work well with ADM232A while not with SP323E. SP3232E outputs only +-6V at charge pump output and didn't work with them.
-
+Both mouses worked well with ADM232A. The Microsoft mouse seems to need high voltage and didn't work with SP3232E which outputs only +-6V at charge pump output.
 
 
 # Serial mouse pinouts
