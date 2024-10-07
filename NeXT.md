@@ -87,9 +87,15 @@ Power key line is normally high and is pulled to ground when pressed. PSW pin is
 - https://learn.adafruit.com/usb-next-keyboard-with-arduino-micro/research
 
 ## Signal timing
-52.75us per unit 
+52.75us per bit 
+
 - https://github.com/tmk/tmk_keyboard/issues/704
 - https://journal.spencerwnelson.com/entries/nextkb.html
+
+Then, it is just a uart signal.
+
+    1-start bit, data(lsb-first), none-parity, 1-stop-bit
+
 
 ## Keyboard to Host
 ### IDLE
@@ -97,7 +103,10 @@ Power key line is normally high and is pulled to ground when pressed. PSW pin is
          0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
     ____                   ___                   ______
         \_________________/   \_________________/
-                  9         2          9
+         S 0 1 2 3 4 5 6 7 T   S 0 1 2 3 4 5 6 7 T
+
+22bit: 0x300600
+uart: 0x00, 0x00
 
 ### KEY
 
@@ -105,7 +114,7 @@ Power key line is normally high and is pulled to ground when pressed. PSW pin is
           0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
      ____   _______________   _   _______________   ____
          \_/_____________X_\_/ \_/_____________/ \_/
-            0 1 2 3 4 5 6 F       a b c d e f g
+          S 0 1 2 3 4 5 6 F T   S a b c d e f g - T
 
     code: bit0-6 / F: 0(pressed), 1(released)
 
@@ -114,7 +123,7 @@ Power key line is normally high and is pulled to ground when pressed. PSW pin is
           0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
      ____                 _   _   _______________   ____
          \_______________/ \_/ \_/_____________/ \_/
-                          F       a b c d e f g
+                          F T     a b c d e f g
 
 
     Modifier state: 0(off), 1(on)
