@@ -223,20 +223,21 @@ Mouse is connected to keyboard and host queries to keyboard for mouse data.
 ## Host to Keyboard
 ### QUERY
 
-         0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
+           0 1 2 3 4 5 6 7
     ____   _       _       ____
         \_/ \_____/ \_____/
-           1   3   1   3
+         S                 1 T
 
 Not confirmed.
 
 ## Keyboard to Host
 ### MOUSE
     Mouse event:
-          0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
+            0 1 2 3 4 5 6 7       0 1 2 3 4 5 6 7
      ____   _______________   _   _______________   ____
          \_/_X_____________\_/ \_/_X_____________\_/
-            B 0 1 2 3 4 5 6       B 0 1 2 3 4 5 6
+            B 0 1 2 3 4 5 6 0 T S B 0 1 2 3 4 5 6 0 T
+
      B: Button (0: pressed)
      X: X-movement
      B: Button (0: pressed)
