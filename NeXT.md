@@ -118,20 +118,21 @@ uart: 0x00, 0x00
 
 ### KEY
 
-Keycode event:
+Keycode event: 0xkk, 0xMM
 
      ____   _______________   _   _______________   ____
          \_/_____________X_\_/ \_/_____________/ \_/
-          S 0 1 2 3 4 5 6 F x T S a b c d e f g   x T
+          S 0 1 2 3 4 5 6 F x T S a b c d e f g 7 x T
 
-    code: bit0-6 / F: 0(pressed), 1(released)
+     0-6: keycode / F: 0(pressed), 1(released)
+     a-g: modifiers
 
 
-Modifier event:
+Modifier event: 0x80, 0xMM
 
     ____                 _   _   _____________     ____
         \_______________/ \_/ \_/_____________\___/
-         S 0 1 2 3 4 5 6 7 x T S a b c d e f g   x T
+         S 0 1 2 3 4 5 6 7 x T S a b c d e f g 7 x T
 
     Modifier state: 0(off), 1(on)
         a: Control
@@ -142,34 +143,34 @@ Modifier event:
         f: L-Alt
         g: R-Alt
 
-22-bit: 0x200500
-0x80, 0xMM
 
 
 ## Host to Keyboard
 ### QUERY
+0x10
 
     ____           _       ____
         \_________/ \_____/
          S 0 1 2 3 4 5 6 7 X T
 
-22-bit: 0x620
-0x10
+
 
 
 
 ### SET_LED
+0x00, 0x0?
 
     ____                   _____   ___               __
         \_________________/     \_/___\_____________/
          S 0 1 2 3 4 5 6 7 X T   S L R 2 3 4 5 6 7 x T
 
-    LED state: 0(off), 1(on)
     L: Left LED
     R: Right LED
+    LED state: 0(off), 1(on)
 
 
 ### RESET
+0xEF, 0x00
 
     ____   _______   ___________                     __
         \_/       \_/           \___________________/
