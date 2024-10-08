@@ -107,13 +107,12 @@ Stop bit can be prolonged in Host to Keyboard command at least.
 
 ## Keyboard to Host
 ### IDLE
+0x00, 0x00
 
     ____                   ___                   ______       
         \_________________/   \_________________/        
          S 0 1 2 3 4 5 6 7 X T S 0 1 2 3 4 5 6 7 X T
 
-22-bit: 0x300600
-uart: 0x00, 0x00
 
 
 ### KEY
