@@ -118,20 +118,20 @@ uart: 0x00, 0x00
 
 ### KEY
 
-    Keycode event:
-            0 1 2 3 4 5 6 7       0 1 2 3 4 5 6 7
+Keycode event:
+
      ____   _______________   _   _______________   ____
          \_/_____________X_\_/ \_/_____________/ \_/
-          S               F 0 T S a b c d e f g 1 0 T
+          S 0 1 2 3 4 5 6 F x T S a b c d e f g   x T
 
     code: bit0-6 / F: 0(pressed), 1(released)
 
 
-    Modifier event:
-            0 1 2 3 4 5 6 7       0 1 2 3 4 5 6 7
-     ____                 _   _   _____________     ____
-         \_______________/ \_/ \_/_____________\___/
-          S               1 0 T S a b c d e f g 0 0 T
+Modifier event:
+
+    ____                 _   _   _____________     ____
+        \_______________/ \_/ \_/_____________\___/
+         S 0 1 2 3 4 5 6 7 x T S a b c d e f g   x T
 
     Modifier state: 0(off), 1(on)
         a: Control
@@ -149,10 +149,9 @@ uart: 0x00, 0x00
 ## Host to Keyboard
 ### QUERY
 
-           0 1 2 3 4 5 6 7 
     ____           _       ____
         \_________/ \_____/
-         S         1       1 T
+         S 0 1 2 3 4 5 6 7 X T
 
 22-bit: 0x620
 0x10
@@ -161,10 +160,9 @@ uart: 0x00, 0x00
 
 ### SET_LED
 
-           0 1 2 3 4 5 6 7         0 1 2 3 4 5 6 7
     ____                   _____   ___               __
         \_________________/     \_/___\_____________/
-         S                 1 T   S L R             0 T
+         S 0 1 2 3 4 5 6 7 X T   S L R 2 3 4 5 6 7 x T
 
     LED state: 0(off), 1(on)
     L: Left LED
@@ -172,10 +170,10 @@ uart: 0x00, 0x00
 
 
 ### RESET
-           0 1 2 3 4 5 6 7         0 1 2 3 4 5 6 7
+
     ____   _______   ___________                     __
         \_/       \_/           \___________________/
-         S         0       1 T   S                 0 T 
+         S 0 1 2 3 4 5 6 7 X T   S 0 1 2 3 4 5 6 7 x T
 
 
 
@@ -226,25 +224,22 @@ Mouse is connected to keyboard and host queries to keyboard for mouse data.
 ## Host to Keyboard
 ### QUERY
 
-           0 1 2 3 4 5 6 7
     ____   _       _       ____
         \_/ \_____/ \_____/
-         S                 1 T
+         S 0 1 2 3 4 5 6 7 X T
 
 Not confirmed.
 
 ## Keyboard to Host
 ### MOUSE
-    Mouse event:
-            0 1 2 3 4 5 6 7       0 1 2 3 4 5 6 7
+Mouse event:
+
      ____   _______________   _   _______________   ____
          \_/_X_____________\_/ \_/_X_____________\_/
-            B 0 1 2 3 4 5 6 0 T S B 0 1 2 3 4 5 6 0 T
+            B 0 1 2 3 4 5 6 x T S B 0 1 2 3 4 5 6 x T
 
-     B: Button (0: pressed)
-     X: X-movement
-     B: Button (0: pressed)
-     Y: Y-movement
+        B: Button (0: pressed)     B: Button (0: pressed)
+        0-6: X-movement            0-6: Y-movement
 
 
 # Resources
