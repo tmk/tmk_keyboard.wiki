@@ -94,8 +94,12 @@ Power key line is normally high and is pulled to ground when pressed. PSW pin is
 
 Then, it is just a uart signal with 10-bit frame, perhaps.
 
-    1-start bit(0), 8-data bit(lsb-first), 0, 1-stop bit(1)
-    1-start bit(0), 8-data bit(lsb-first), 1, 1-stop bit(1)
+    1-start bit(0), 8-data bit(lsb-first), X(0), 1-stop bit(1)
+    1-start bit(0), 8-data bit(lsb-first), X(1), 1-stop bit(1)
+
+X is not parity bit, or
+
+    1-start bit(0), 9-data bit(lsb-first), 1-stop bit(1)
 
 Stop bit can be prolonged in Host to Keyboard command at least.
 
