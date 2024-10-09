@@ -245,10 +245,13 @@ Mouse event:
 
      ____   _______________   _   _______________   ____
          \_/_X_____________\_/ \_/_X_____________\_/
-          S B 0 1 2 3 4 5 6 x T S B 0 1 2 3 4 5 6 x T
+          S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
 
-        B: Button (0: pressed)     B: Button (0: pressed)
-        0-6: X-movement            0-6: Y-movement
+          L: Left Button        R: Right Button
+          0-6: X-movement       0-6: Y-movement
+
+
+0x00, 0x00: no event
 
 
 # Resources
