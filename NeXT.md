@@ -105,41 +105,15 @@ On 'SET_LED' command interval between first and second data can be varied.
 
 
 ## Keyboard to Host
-### IDLE
-0x00, 0x00
+### KEY events
+Response to QUERY command
 
-    ____                   ___                   ______       
-        \_________________/   \_________________/        
-         S 0 1 2 3 4 5 6 7 X T S 0 1 2 3 4 5 6 7 X T
+     ____   _______________   _   _______________   ____
+         \_/_______________\_/ \_/_______________\_/
+          S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
 
-
-
-### KEY
-
-#### Keycode event
-0xKK, 0x80(no modifiers)
-
-     ____   _______________   _                 _   ____
-         \_/_____________X_\_/ \_______________/ \_/
-          S 0 1 2 3 4 5 6 F x T S a b c d e f g 7 x T
-
-0xkk, 0xMM
-
-     ____   _______________   _   _____________     ____
-         \_/_____________X_\_/ \_/_____________\___/
-          S 0 1 2 3 4 5 6 F x T S a b c d e f g 7 x T
-
-
-     0-6: keycode / F: 0(pressed), 1(released)
-     a-g: modifiers
-
-
-#### Modifier event
-0x80, 0xMM
-
-    ____                 _   _   _____________     ____
-        \_______________/ \_/ \_/_____________\___/
-         S 0 1 2 3 4 5 6 7 x T S a b c d e f g 7 x T
+    0-6: keycode   / F: 0 when key is pressed, 1 when released
+    a-g: modifiers / h: 0 when modifier state is changed, 1 when not changed
 
     Modifier state: 0(off), 1(on)
         a: Control
@@ -149,6 +123,55 @@ On 'SET_LED' command interval between first and second data can be varied.
         e: R-Command
         f: L-Alt
         g: R-Alt
+
+
+#### No event: 0x00, 0x00
+
+    ____                   ___                   ______       
+        \_________________/   \_________________/        
+         S 0 1 2 3 4 5 6 F X T S a b c d e f g h X T
+
+
+#### Key only event: 0xKK, 0x80
+Key with no modifiers
+
+     ____   _______________   _                 _   ____
+         \_/_______________\_/ \_______________/ \_/
+          S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
+
+#### Key event with modifiers: 0xKK, 0xMM
+Note that modifiers state is not changed(h=1)
+
+     ____   _______________   _   _______________   ____
+         \_/_______________\_/ \_/_______________\_/
+          S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
+
+
+#### Modifiers only event: 0x80, 0xMM
+No other key is pressed
+
+    ____                 _   _   _____________     ____
+        \_______________/ \_/ \_/_____________\___/
+         S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
+
+
+
+#### Modifiers with key pressed: 0xKK, 0xMM
+when modifiers is changed with a key already pressed
+
+     ____   _____________     _   _____________     ____
+         \_/_____________\___/ \_/_____________\___/
+          S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
+
+
+#### Modifiers with keycode released: 0xKK, 0xMM
+when modifiers is changed with a key released. This cannot seem to be happened.
+
+     ____   _______________   _    ____________     ____
+         \_/_______________\_/ \__/____________\___/
+          S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
+
+
 
 
 
