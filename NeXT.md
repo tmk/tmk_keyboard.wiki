@@ -86,31 +86,31 @@ Power key line is normally high and is pulled to ground when pressed. PSW pin is
 
 - https://learn.adafruit.com/usb-next-keyboard-with-arduino-micro/research
 
-## Signal timing
-18958.3333baud(= 455kHz / 24), 52.7472us per bit 
+## Signal
+It seems to be UART with 18958.3333baud(= 455kHz / 24) and its pulse width is 52.7472us.
 
 - https://github.com/tmk/tmk_keyboard/issues/704
 - https://journal.spencerwnelson.com/entries/nextkb.html
 
-
-It is a kind of UART signal with 11-bit frame probably. 'X' part bit is unclear about its usage, not parity.
-
+It is a kind of UART signal with 11-bit frame probably.
     1-start bit(0), 8-data bit(lsb-first), X(0/1), 1-stop bit(1)
 
 or
 
     1-start bit(0), 9-data bit(lsb-first), 1-stop bit(1)
 
-On 'SET_LED' command interval between first and second data can be varied.
+'X' part bit or 9th data-bit is unclear about its usage, not parity.
+
+Confirmed that on 'SET_LED' command interval between first and second data can be varied. This means the command is consisted of two 8/9-bit data, not one 22-bit data.
 
 
 ## Keyboard to Host
-### KEY events
-Response to QUERY command
+### KEYBOARD events
+Response to QUERY_KEYBOARD command
 
-     ____   _______________   _   _______________   ____
-         \_/_______________\_/ \_/_______________\_/
-          S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
+     ____   ___________________   ______________________
+         \_/_________________/ \_/_________________/
+          S 0 1 2 3 4 5 6 F X T S a b c d e f g h X T
 
     0-6: keycode   / F: 0 when key is pressed, 1 when released
     a-g: modifiers / h: 0 when modifier state is changed, 1 when not changed
@@ -173,18 +173,43 @@ when modifiers is changed with a key released. This cannot seem to be happened.
 
 
 
+### MOUSE events
+Response to QUERY_KEYBOARD command
+
+    ____   ___________________   ______________________
+        \_/_________________/ \_/_________________/
+         S L 0 1 2 3 4 5 6 X T S R 0 1 2 3 4 5 6 X T
+
+          L: Left Button        R: Right Button
+          0-6: X-movement       0-6: Y-movement
+
+#### No event: 0x00, 0x00
+
+    ____                   ___                   ______       
+        \_________________/   \_________________/        
+         S L 0 1 2 3 4 5 6 X T S R 0 1 2 3 4 5 6 X T
+
+#### MOUSE button event
+
+    ____   _                 _   _                 ____
+        \_/_\_______________/ \_/_\_______________/      
+         S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
+
+#### MOUSE move event
+
+    ____   _______________   _   _______________   ____
+        \_/_______________\_/ \_/_______________\_/
+         S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
+
 
 
 ## Host to Keyboard
-### QUERY
+### QUERY_KEYBOARD
 0x10
 
     ____           _       ____
         \_________/ \_____/
          S 0 1 2 3 4 5 6 7 X T
-
-
-
 
 
 ### SET_LED
@@ -205,6 +230,15 @@ when modifiers is changed with a key released. This cannot seem to be happened.
     ____   _______   ___________                     __
         \_/       \_/           \___________________/
          S 0 1 2 3 4 5 6 7 X T   S 0 1 2 3 4 5 6 7 x T
+
+
+### QUERY_MOUSE
+0x11
+
+    ____   _       _       ____
+        \_/ \_____/ \_____/
+         S 0 1 2 3 4 5 6 7 X T
+
 
 
 
@@ -249,31 +283,6 @@ https://www.nextcomputers.org/forums/index.php?topic=4918.msg29168#msg29168
 
 Mouse is connected to keyboard and host queries to keyboard for mouse data.
 
-# NeXT Keyboard Protocol for Mouse
-- https://www.drak.org/proj/next-keyboard-protocol/
-
-## Host to Keyboard
-### QUERY
-
-    ____   _       _       ____
-        \_/ \_____/ \_____/
-         S 0 1 2 3 4 5 6 7 X T
-
-Not confirmed.
-
-## Keyboard to Host
-### MOUSE
-Mouse event:
-
-     ____   _______________   _   _______________   ____
-         \_/_X_____________\_/ \_/_X_____________\_/
-          S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
-
-          L: Left Button        R: Right Button
-          0-6: X-movement       0-6: Y-movement
-
-
-0x00, 0x00: no event
 
 
 # Resources
