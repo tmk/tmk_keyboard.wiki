@@ -188,6 +188,8 @@ when modifiers is changed with a key released. This cannot seem to be happened.
 ### MOUSE events
 Response to QUERY_MOUSE command
 
+Keyboard does not seem to recognize two buttons are pressed down at same time. Note that only one button can be pressed at a certain point. 
+
     ____   ___________________   ______________________
         \_/_________________/ \_/_________________/
          S L 0 1 2 3 4 5 6 X T S R 0 1 2 3 4 5 6 X T
