@@ -87,22 +87,21 @@ Power key line is normally high and is pulled to ground when pressed. PSW pin is
 - https://learn.adafruit.com/usb-next-keyboard-with-arduino-micro/research
 
 ## Signal timing
-18958.3333baud(455kHz / 24), 52.7472us per bit 
+18958.3333baud(= 455kHz / 24), 52.7472us per bit 
 
 - https://github.com/tmk/tmk_keyboard/issues/704
 - https://journal.spencerwnelson.com/entries/nextkb.html
 
-Then, it is just a uart signal with 10-bit frame, perhaps.
 
-    1-start bit(0), 8-data bit(lsb-first), X(0), 1-stop bit(1)
-    1-start bit(0), 8-data bit(lsb-first), X(1), 1-stop bit(1)
+It is a kind of UART signal with 11-bit frame probably. 'X' part bit is unclear about its usage, not parity.
 
-X is not parity bit, or
+    1-start bit(0), 8-data bit(lsb-first), X(0/1), 1-stop bit(1)
+
+or
 
     1-start bit(0), 9-data bit(lsb-first), 1-stop bit(1)
 
-Stop bit can be prolonged in Host to Keyboard command at least.
-
+On 'SET_LED' command interval between first and second data can be varied.
 
 
 ## Keyboard to Host
