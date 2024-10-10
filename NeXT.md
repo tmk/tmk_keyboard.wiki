@@ -99,7 +99,8 @@ or
 
     1-start bit(0), 9-data bit(lsb-first), 1-stop bit(1)
 
-'X' part bit or 9th data-bit is unclear about its usage, not parity.
+It is not quite certain about 'X'-bit or 9th data-bit, but it seems to indicate whether valid event in reponse from the keyboard.
+The keyboard indicates that it has no event to be reported by asserting 'X'-bit as '1' with no data. See 'No event' signaling below.
 
 Confirmed that on 'SET_LED' command interval between first and second data can be varied. This means the command is consisted of two 8/9-bit data, not one 22-bit data.
 
@@ -109,9 +110,9 @@ Keyboard to Host
 ### KEYBOARD events
 Response to QUERY_KEYBOARD command
 
-     ____   ___________________   ______________________
-         \_/_________________/ \_/_________________/
-          S 0 1 2 3 4 5 6 F X T S a b c d e f g h X T
+     ____   _______________   _   _______________   ____
+         \_/_______________\_/ \_/_______________\_/
+          S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
 
     0-6: keycode   / F: 0 when key is pressed, 1 when released
     a-g: modifiers / h: 0 when modifier state is changed, 1 when not changed
@@ -188,9 +189,9 @@ when modifiers is changed with a key released. This cannot seem to be happened.
 ### MOUSE events
 Response to QUERY_MOUSE command 
 
-    ____   ___________________   ______________________
-        \_/_________________/ \_/_________________/
-         S L 0 1 2 3 4 5 6 X T S R 0 1 2 3 4 5 6 X T
+    ____   _______________   _   _______________   ____
+        \_/_______________\_/ \_/_______________\_/
+         S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
 
           L: Left Button        R: Right Button
           0-6: X-movement       0-6: Y-movement
