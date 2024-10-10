@@ -214,6 +214,12 @@ Response to QUERY_MOUSE command
         \_/_______________\_/ \_/_______________\_/
          S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
 
+#### MOUSE two buttons depressed with no movement
+Note that this is just difrent from no event at 'x' bit.
+
+    ____                     _                     ____
+        \___________________/ \___________________/
+         S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
 
 
 ## Commands
