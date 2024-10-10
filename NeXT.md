@@ -126,21 +126,26 @@ Response to QUERY_KEYBOARD command
         g: R-Alt
 
 
-#### No event: 0x00, 0x00
+#### No event
+0x00, 0x00
 
     ____                   ___                   ______       
         \_________________/   \_________________/        
          S 0 1 2 3 4 5 6 F X T S a b c d e f g h X T
 
 
-#### Key only event: 0xKK, 0x80
+#### Key only event
+0xKK, 0x80
+
 Key with no modifiers
 
      ____   _______________   _                 _   ____
          \_/_______________\_/ \_______________/ \_/
           S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
 
-#### Key event with modifiers: 0xKK, 0xMM
+#### Key event with modifiers
+0xKK, 0xMM
+
 Note that modifiers state is not changed(h=1)
 
      ____   _______________   _   _______________   ____
@@ -148,7 +153,9 @@ Note that modifiers state is not changed(h=1)
           S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
 
 
-#### Modifiers only event: 0x80, 0xMM
+#### Modifiers only event
+0x80, 0xMM
+
 No other key is pressed
 
     ____                 _   _   _____________     ____
@@ -157,7 +164,9 @@ No other key is pressed
 
 
 
-#### Modifiers with key pressed: 0xKK, 0xMM
+#### Modifiers with key pressed
+0xKK, 0xMM
+
 when modifiers is changed with a key already pressed
 
      ____   _____________     _   _____________     ____
@@ -165,7 +174,9 @@ when modifiers is changed with a key already pressed
           S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
 
 
-#### Modifiers with keycode released: 0xKK, 0xMM
+#### Modifiers with keycode released
+0xKK, 0xMM
+
 when modifiers is changed with a key released. This cannot seem to be happened.
 
      ____   _______________   _    ____________     ____
@@ -184,7 +195,8 @@ Response to QUERY_MOUSE command
           L: Left Button        R: Right Button
           0-6: X-movement       0-6: Y-movement
 
-#### No event: 0x00, 0x00
+#### No event
+0x00, 0x00
 
     ____                   ___                   ______       
         \_________________/   \_________________/        
