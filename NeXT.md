@@ -104,7 +104,8 @@ or
 Confirmed that on 'SET_LED' command interval between first and second data can be varied. This means the command is consisted of two 8/9-bit data, not one 22-bit data.
 
 
-## Keyboard to Host
+## Responses
+Keyboard to Host
 ### KEYBOARD events
 Response to QUERY_KEYBOARD command
 
@@ -174,7 +175,7 @@ when modifiers is changed with a key released. This cannot seem to be happened.
 
 
 ### MOUSE events
-Response to QUERY_KEYBOARD command
+Response to QUERY_MOUSE command
 
     ____   ___________________   ______________________
         \_/_________________/ \_/_________________/
@@ -203,7 +204,8 @@ Response to QUERY_KEYBOARD command
 
 
 
-## Host to Keyboard
+## Commands
+Host to Keyboard
 ### QUERY_KEYBOARD
 0x10
 
