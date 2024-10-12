@@ -128,7 +128,7 @@ Response to QUERY_KEYBOARD command
 
 
 #### No event
-0x00, 0x00
+0x100, 0x100
 
     ____                   ___                   ______       
         \_________________/   \_________________/        
@@ -136,7 +136,7 @@ Response to QUERY_KEYBOARD command
 
 
 #### Key only event
-0xKK, 0x80
+0x0KK, 0x080
 
 Key with no modifiers
 
@@ -145,7 +145,7 @@ Key with no modifiers
           S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
 
 #### Key event with modifiers
-0xKK, 0xMM
+0x0KK, 0x0MM
 
 Note that modifiers state is not changed(h=1)
 
@@ -155,7 +155,7 @@ Note that modifiers state is not changed(h=1)
 
 
 #### Modifiers only event
-0x80, 0xMM
+0x080, 0x0MM
 
 No other key is pressed
 
@@ -166,7 +166,7 @@ No other key is pressed
 
 
 #### Modifiers with key pressed
-0xKK, 0xMM
+0x0KK, 0x0MM
 
 when modifiers is changed with a key already pressed
 
@@ -176,7 +176,7 @@ when modifiers is changed with a key already pressed
 
 
 #### Modifiers with keycode released
-0xKK, 0xMM
+0x0KK, 0x0MM
 
 when modifiers is changed with a key released. This cannot seem to be happened.
 
@@ -197,25 +197,33 @@ Response to QUERY_MOUSE command
           0-6: X-movement       0-6: Y-movement
 
 #### No event
-0x00, 0x00
+0x100, 0x100
 
     ____                   ___                   ______       
         \_________________/   \_________________/        
          S L 0 1 2 3 4 5 6 X T S R 0 1 2 3 4 5 6 X T
 
 #### MOUSE button event
+0x10l, 0x00r
+
+without no movement
 
     ____   _                 _   _                 ____
         \_/_\_______________/ \_/_\_______________/      
          S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
 
 #### MOUSE move event
+0x1xx, 0x0yy
+
+with button state being retained
 
     ____   _______________   _   _______________   ____
         \_/_______________\_/ \_/_______________\_/
          S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
 
 #### MOUSE two buttons depressed with no movement
+0x000, 0x000
+
 Note that this is just difrent from no event at 'x' bit.
 
     ____                     _                     ____
@@ -226,7 +234,7 @@ Note that this is just difrent from no event at 'x' bit.
 ## Commands
 Host to Keyboard
 ### QUERY_KEYBOARD
-0x10
+0x110
 
     ____           _       ____
         \_________/ \_____/
@@ -234,7 +242,7 @@ Host to Keyboard
 
 
 ### SET_LED
-0x00, 0x0?
+0x100, 0x00?
 
     ____                   _____   ___               __
         \_________________/     \_/___\_____________/
@@ -246,7 +254,7 @@ Host to Keyboard
 
 
 ### RESET
-0xEF, 0x00
+0x1EF, 0x000
 
     ____   _______   ___________                     __
         \_/       \_/           \___________________/
@@ -254,7 +262,7 @@ Host to Keyboard
 
 
 ### QUERY_MOUSE
-0x11
+0x111
 
     ____   _       _       ____
         \_/ \_____/ \_____/
