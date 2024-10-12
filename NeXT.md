@@ -1,24 +1,19 @@
 # NeXT Keyboard Converter
-With this converter you can use NeXT keyboard(non-ADB) on modern computer.
+With this converter you can use [NeXT Keyboard non-ADB](https://deskthority.net/wiki/NeXT_non-ADB) on modern computer.
 
+For [NeXT Keyboard ADB](https://deskthority.net/wiki/NeXT_ADB) see [TMK ADB Converter](https://github.com/tmk/tmk_keyboard/wiki/Apple-Desktop-Bus), instead.
+
+
+## TMK Prebuilt Converter 
 You can support this project by buying prebuilt TMK NeXT Keyboard Converter.
-- Prebuilt converter: https://geekhack.org/index.php?topic=72052.0
 
-TMK NeXT Keyboard Converter does not support mouse at this point.(2023-02)
+https://geekhack.org/index.php?topic=72052.0
+
+TMK NeXT Keyboard Converter supports NeXT mouse now.(2024-10)
 
 
 ## Souce Code
 https://github.com/tmk/tmk_keyboard/tree/master/converter/next_usb
-
-## Firmware Build
-
-    make -f Makefile.unimap clean
-    make -f Makefile.unimap
-    make -f Makefile.unimap dfu
-
-Edit `MCU` in Makefile for your own DIY converter.
-
-For prebuilt TMK NeXT Keyboard Converter you can use Keymap Editor.
 
 
 ## Keymap Editor
@@ -27,82 +22,33 @@ You can remap keys with Keymap Editor for prebuilt TMK NeXT Keyboard Converter.
 http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?next_usb
 
 
-## Wiring
-Connections to ATmega32U2/U4
-
-    FROM(Pin3): PD0
-    TO(Pin2):   PD1
-    PSW(Pin4):  PD4
-    GND(Pin5):  GND
-    VCC(Pin1):  VCC
-
-
-
-# NeXT Keyboard non-ADB
- https://deskthority.net/wiki/NeXT
-
-
-## Pinouts
-### Socket
-            _____
-     GND  / 5   4 \  PSW 
-    FROM | 3     2 | TO
-          |     1 |  VCC 
-           `-----'
-    FROM: keyboard to computer
-    TO:   computer to keyboard
-    PSW:  Power key
-
-Power key line is normally high and is pulled to ground when pressed. PSW pin is needed to detect Power key unlike ADB.
-
-![](https://archive.ph/yqzKJ/6a0c2cefbeb6913d0adea9c1692bbacc36b9d022.png)
-
-
-
-
-### Cable inside keyboard
-
-    +-----+
-    |Black|\
-    |Green|-\
-    |Yello|--\--------  to computer via Mini-Din 5 plug
-    |Orang|--/--------
-    |Red  |-/
-    |Brown|/
-    +-----+
-    Black:  FG
-    Green:  GND
-    Yellow: PSW(Power key)
-    Orange: FROM Keyboard
-    Red:    TO Keyboard
-    Brown:  VCC
-
-
 
 # NeXT Keyboard Protocol
-- https://www.drak.org/proj/next-keyboard-protocol/
-- https://web.archive.org/web/20040210004233/68k.org/~degs/nextkeyboard.html
-- http://m0115.web.fc2.com/Library/img/next.jpg
 
-- https://learn.adafruit.com/usb-next-keyboard-with-arduino-micro/research
 
 ## Signal
-It seems to be UART with 18958.3333baud(= 455kHz / 24) and its pulse width is 52.7472us.
-
+It is UART with 18958.3333baud(= 455kHz / 24) and its pulse width is 52.7472us.
 - https://github.com/tmk/tmk_keyboard/issues/704
 - https://journal.spencerwnelson.com/entries/nextkb.html
 
-It is a kind of UART signal with 11-bit frame probably.
-    1-start bit(0), 8-data bit(lsb-first), X(0/1), 1-stop bit(1)
+## Frame
+UART 11-bit frame: 1-start bit(0), 9-data bit(lsb-first), 1-stop bit(1)
 
-or
 
-    1-start bit(0), 9-data bit(lsb-first), 1-stop bit(1)
+    ____   ______________________
+        \_/_________________/
+         S 0 1 2 3 4 5 6 7 X T
+    S: start bit
+    T: stop bit
+    X: 9th data bit
 
-It is not quite certain about 'X'-bit or 9th data-bit, but it seems to indicate whether valid event in reponse from the keyboard.
-The keyboard indicates that it has no event to be reported by asserting 'X'-bit as '1' with no data. See 'No event' signaling below.
 
-Confirmed that on 'SET_LED' command interval between first and second data can be varied. This means the command is consisted of two 8/9-bit data, not one 22-bit data.
+'X'-bit or 9th data bit is typically used as address/control flag to differentiate between data and address/control byte in 'multidrop' or master-slave application. NeXT keyboard protocol is also defined in accordance with this convention apparently.
+
+- https://github.com/RishiGupta12/SerialPundit/blob/master/applications/9-bit-data.md
+- https://assets.maxlinear.com/web/documents/dan200_040709.pdf
+
+Confirmed that on 'SET_LED' command interval between first and second byte can be prolonged. This also indicates the command is consisted of two 9-bit data, not one long bit sequence.
 
 
 ## Responses
@@ -268,10 +214,16 @@ Host to Keyboard
         \_/ \_____/ \_____/
          S 0 1 2 3 4 5 6 7 X T
 
+## Links
+- https://www.drak.org/proj/next-keyboard-protocol/
+- https://web.archive.org/web/20040210004233/68k.org/~degs/nextkeyboard.html
+- https://learn.adafruit.com/usb-next-keyboard-with-arduino-micro/research
 
 
 
 # Keyboard Scan code
+Scan codes below are used in keyboard event response.
+
 ```
 ,---------------------------------------------------------. ,-----------. ,---------------.
 |Esc|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|  BS | |VUp|Pwr|BrU| |`  |  =|  /|  *|
@@ -301,16 +253,64 @@ Host to Keyboard
 
 There are two variants for keyboard layout. Note that `Return` and `\` key are different.
 
-https://www.nextcomputers.org/forums/index.php?topic=4918.msg29168#msg29168
+- https://www.nextcomputers.org/forums/index.php?topic=4918.msg29168#msg29168
+- http://m0115.web.fc2.com/Library/img/next.jpg
 
 
-# NeXT Mouse non-ADB
-## Pinouts
-- http://www.nextcomputers.org/NeXTfiles/Docs/Hardware/replacement_non-adb__mouse.pdf
+# NeXT Keyboard non-ADB
+## Keyboard Pinouts
+Socket on host
+
+            _____
+     GND  / 5   4 \  PSW 
+    FROM | 3     2 | TO
+          |     1 |  VCC 
+           `-----'
+    FROM: keyboard to computer
+    TO:   computer to keyboard
+    PSW:  Power key
+
+Power key line is normally high and is pulled to ground when pressed. PSW pin is needed to detect Power key unlike ADB.
+
+- https://archive.ph/yqzKJ/6a0c2cefbeb6913d0adea9c1692bbacc36b9d022.png
+
+
+### Wiring
+Connections to ATmega32U2 for TMK NeXT Converter.
+
+    FROM(Pin3): PD0
+    TO(Pin2):   PD1
+    PSW(Pin4):  PD4
+    GND(Pin5):  GND
+    VCC(Pin1):  VCC
+
+
+## Mouse Pinouts
+NeXT keyboard has socket for mouse on its back. NeXT mouse is a kind of bus mouse.
 
 ![](https://i.imgur.com/31IXT1b.png?1)
 
-Mouse is connected to keyboard and host queries to keyboard for mouse data.
+- http://www.nextcomputers.org/NeXTfiles/Docs/Hardware/replacement_non-adb__mouse.pdf
+
+Mouse is plugged into keyboard and host queries to keyboard for mouse data.
+
+
+## Cable inside keyboard
+
+    +-----+
+    |Black|\
+    |Green|-\
+    |Yello|--\--------  to computer via Mini-Din 5 plug
+    |Orang|--/--------
+    |Red  |-/
+    |Brown|/
+    +-----+
+    Black:  FG
+    Green:  GND
+    Yellow: PSW(Power key)
+    Orange: FROM Keyboard
+    Red:    TO Keyboard
+    Brown:  VCC
 
 
 
@@ -332,3 +332,4 @@ Mouse is connected to keyboard and host queries to keyboard for mouse data.
 - N4000A 17-inch monochrome
 - N4001 17-inch color
 - N4005 21-inch color
+
