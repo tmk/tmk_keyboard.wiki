@@ -9,7 +9,7 @@ You can support this project by buying prebuilt TMK NeXT Keyboard Converter.
 
 https://geekhack.org/index.php?topic=72052.0
 
-TMK NeXT Keyboard Converter supports NeXT mouse preliminarily. I don't have NeXT mouse and mouse movement direction is still unclear to me. Let me know your result if you have one.(2024-10)
+TMK NeXT Keyboard Converter supports NeXT mouse preliminarily. It should work somewhat. But I don't have NeXT mouse to test and mouse movement direction is still unclear to me especially. Let me know your result if you have one.(2024-10)
 
 
 ## Souce Code
