@@ -13,7 +13,7 @@ TMK NeXT Keyboard Converter supports NeXT mouse now.(2024-10)
 
 
 ## Souce Code
-https://github.com/tmk/tmk_keyboard/tree/master/converter/next_usb
+https://github.com/tmk/tmk_keyboard/tree/master/converter/next_usb_ng
 
 
 ## Keymap Editor
