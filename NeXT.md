@@ -19,8 +19,11 @@ https://github.com/tmk/tmk_keyboard/tree/master/converter/next_usb
 ## Keymap Editor
 You can remap keys with Keymap Editor for prebuilt TMK NeXT Keyboard Converter.
 
-http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?next_usb
+http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?next_usb_ng
 
+See this page for other variants and information.
+
+https://www.tmk-kbd.com/tmk_keyboard/editor/
 
 
 # NeXT Keyboard Protocol
