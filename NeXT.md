@@ -25,7 +25,6 @@ http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?next_usb
 
 # NeXT Keyboard Protocol
 
-
 ## Signal
 It is UART with 18958.3333baud(= 455kHz / 24) and its pulse width is 52.7472us.
 - https://github.com/tmk/tmk_keyboard/issues/704
@@ -55,6 +54,20 @@ Confirmed that on 'SET_LED' command interval between first and second byte can b
 
 ## Responses
 Keyboard to Host
+
+### No event
+0x100, 0x100
+
+Keyboard replies with this to keyboard/mouse queries when it has no data to be sent.
+
+    ____                   ___                   ______       
+        \_________________/   \_________________/        
+         S 0 1 2 3 4 5 6 7 X T S 0 1 2 3 4 5 6 7 X T
+
+This can be interpreted as two 'address 0' from the viewpoint of UART multidrop convention.
+
+
+
 ### KEYBOARD events
 Response to QUERY_KEYBOARD command
 
@@ -74,17 +87,6 @@ Response to QUERY_KEYBOARD command
         f: L-Alt
         g: R-Alt
 
-
-#### No event
-0x100, 0x100
-
-this can be interpreted as two 'address 0'.
-
-    ____                   ___                   ______       
-        \_________________/   \_________________/        
-         S 0 1 2 3 4 5 6 F X T S a b c d e f g h X T
-
-
 #### Key only event
 0x0KK, 0x080
 
@@ -103,7 +105,6 @@ Note that modifiers state is not changed(h=1)
          \_/_______________\_/ \_/_______________\_/
           S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
 
-
 #### Modifiers only event
 0x080, 0x0MM
 
@@ -113,8 +114,6 @@ No other key is pressed
         \_______________/ \_/ \_/_____________\___/
          S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
 
-
-
 #### Modifiers with key pressed
 0x0KK, 0x0MM
 
@@ -123,7 +122,6 @@ when modifiers is changed with a key already pressed
      ____   _____________     _   _____________     ____
          \_/_____________\___/ \_/_____________\___/
           S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
-
 
 #### Modifiers with keycode released
 0x0KK, 0x0MM
@@ -145,13 +143,6 @@ Response to QUERY_MOUSE command
 
           L: Left Button        R: Right Button
           0-6: X-movement       0-6: Y-movement
-
-#### No event
-0x100, 0x100
-
-    ____                   ___                   ______       
-        \_________________/   \_________________/        
-         S L 0 1 2 3 4 5 6 X T S R 0 1 2 3 4 5 6 X T
 
 #### MOUSE button event
 0x10l, 0x00r
@@ -179,6 +170,7 @@ Note that this is just difrent from no event at 'x' bit.
     ____                     _                     ____
         \___________________/ \___________________/
          S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
+
 
 
 ## Commands
@@ -218,7 +210,7 @@ Host to Keyboard
         \_/ \_____/ \_____/
          S 0 1 2 3 4 5 6 7 X T
 
-## Links
+## References
 - https://www.drak.org/proj/next-keyboard-protocol/
 - https://web.archive.org/web/20040210004233/68k.org/~degs/nextkeyboard.html
 - https://learn.adafruit.com/usb-next-keyboard-with-arduino-micro/research
