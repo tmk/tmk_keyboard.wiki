@@ -45,10 +45,12 @@ UART 11-bit frame: 1-start bit(0), 9-data bit(lsb-first), 1-stop bit(1)
 
 'X'-bit or 9th data bit is typically used as address/control flag to differentiate between data and address/control byte in 'multidrop' or master-slave application. NeXT keyboard protocol is also defined in accordance with this convention apparently.
 
-- https://github.com/RishiGupta12/SerialPundit/blob/master/applications/9-bit-data.md
-- https://assets.maxlinear.com/web/documents/dan200_040709.pdf
+Some UART engines and libraries have 9-bit data and/or address bit support. You will be able to use them to implement the protocol.
 
 Confirmed that on 'SET_LED' command interval between first and second byte can be prolonged. This also indicates the command is consisted of two 9-bit data, not one long bit sequence.
+
+- https://github.com/RishiGupta12/SerialPundit/blob/master/applications/9-bit-data.md
+- https://assets.maxlinear.com/web/documents/dan200_040709.pdf
 
 
 ## Responses
