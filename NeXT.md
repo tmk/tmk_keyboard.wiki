@@ -147,6 +147,12 @@ Response to QUERY_MOUSE command
           L: Left Button        R: Right Button
           0-6: X-movement       0-6: Y-movement
 
+This code indicates that NeXT mouse movement direction is inverted in both X and Y axis comparing to HID mouse.
+
+https://github.com/jepler/Adafruit_Learning_System_Guides/commit/b5807737bd60602d3198fcb0036e7e565c785a4b#diff-f9ee1b496e8a8f431e21f57ce1608cc633102c0ad296750d57ec6d3982d0acbdR175-R178
+
+
+
 #### MOUSE button event
 0x10l, 0x00r
 
