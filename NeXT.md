@@ -45,7 +45,7 @@ UART 11-bit frame: 1-start bit(0), 9-data bit(lsb-first), 1-stop bit(1)
     X: 9th data bit
 
 
-'X'-bit or 9th data bit is typically used as address/control flag to differentiate between data and address/control byte in 'multidrop' or master-slave application. NeXT keyboard protocol is also defined in accordance with this convention apparently.
+'X'-bit or 9th data bit is typically used as address/control flag to differentiate between data and address/control byte in 'multidrop' bus application(master and multiple slaves). NeXT keyboard protocol is also defined in accordance with this convention apparently.
 
 Some UART engines and libraries have 9-bit data and/or address bit support. You will be able to use them to implement the protocol, in that case address should be 0 in converter.
 
