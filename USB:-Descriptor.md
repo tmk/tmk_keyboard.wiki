@@ -776,7 +776,7 @@ https://geekhack.org/index.php?topic=69169.msg3181557#msg3181557
 
 
 ## 2.4G Dongle Chilkey ND75
-It seems interface 0/1 is boot keyboard/mouse compatible but it does not assert BOOT in bInterfaceSubClass.
+It seems interface 0/1 is boot keyboard/mouse compatible but it does not assert 'Boot Interface' in bInterfaceSubClass.
 
 https://gist.github.com/tmk/c3bfa6df5c19de2e01447489e80a600d
 
