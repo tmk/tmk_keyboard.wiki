@@ -772,3 +772,12 @@ Cypress controller v7.53
 https://sharktastica.co.uk/wiki?id=unicompminim#Controller
 
 https://geekhack.org/index.php?topic=69169.msg3181557#msg3181557
+
+
+
+## 2.4G Dongle Chilkey ND75
+It seems interface 0/1 is boot keyboard/mouse compatible but it does not assert BOOT in bInterfaceSubClass.
+
+https://gist.github.com/tmk/c3bfa6df5c19de2e01447489e80a600d
+
+https://geekhack.org/index.php?topic=69169.msg3194615#msg3194615
