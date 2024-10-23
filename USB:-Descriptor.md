@@ -782,6 +782,8 @@ https://gist.github.com/tmk/c3bfa6df5c19de2e01447489e80a600d
 
 https://geekhack.org/index.php?topic=69169.msg3194615#msg3194615
 
+https://github.com/tmk/tmk_keyboard/issues/778
+
 
 ## Rapoo 9300M 24AE:2013
 wireless dongle?
