@@ -104,6 +104,14 @@ uint8_t  bMaxPower;             // Maximum power consumed by this configuration.
 ```
 USB 2.0 Spec 9.6.3
 
+## bmAttributes
+```
+bit7:    always 1
+bit6:    Self powered
+bit5:    Remote wakeup
+bit4..0: reserved. 0
+```
+
 
 # Interface Descriptor
 An interface descriptor is always returned as part of a configuration descriptor. Interface descriptors cannot
