@@ -639,10 +639,10 @@ Scan codes
 - https://opensource.apple.com//source/IOHIDFamily/IOHIDFamily-701.20.10/IOHIDFamily/Cosmo_USB2ADB.c
 
 ## Unimap Default Mapping
-TMK ADB-USB Converter default mapping
+TMK ADB-USB Converter default mapping on [Keymap Editor](http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?adb_usb)
 ```
 ,---.   .---------------. ,---------------. ,---------------. ,-----------.             ,---.
-|Esc|   |F1 |F2 |F3 |F4 | |F5 |F6 |F7 |F8 | |F9 |F10|F11|F12| |PrS|ScL|Pau|             |F24|
+|Esc|   |F1 |F2 |F3 |F4 | |F5 |F6 |F7 |F8 | |F9 |F10|F11|F12| |PrS|ScL|Pau|             |Pow|
 `---'   `---------------' `---------------' `---------------' `-----------'             `---'
 ,-----------------------------------------------------------. ,-----------. ,---------------. ,---.
 |  `|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|JPY| BS| |Ins|Hom|PgU| |NmL|  =|  /|  *| |VUp|
@@ -653,7 +653,7 @@ TMK ADB-USB Converter default mapping
 |-----------------------------------------------------------|     ,---.     |---------------| `---'
 |Shif|  <|  Z|  X|  C|  V|  B|  N|  M|  ,|  ,|  /| RO| Shift|     |Up |     |  1|  2|  3|   |
 |-----------------------------------------------------------| ,-----------. |-----------|Ent| ,---.
-|Ctrl |Opt |Cmd  |Eng|    Space    |Jpn|Ent|Cmd* |Opt |Ctrl | |Lef|Dow|Rig| |  0|  ,|  .|   | |F13|
+|Ctrl |Opt |Cmd  |Eng|    Space    |Jpn|Ent|Cmd* |Opt |Ctrl | |Lef|Dow|Rig| |  0|  ,|  .|   | |Ply|
 `-----------------------------------------------------------' `-----------' `---------------' `---'
 Eng:英数, Jpn:かな
 
@@ -677,7 +677,7 @@ Apple Extended Keyboard can discriminate the modifiers except for Command(GUI) k
 For ISO keyboard scan code 0A and 32 are swapped and scan code 2A is translated to 70.
 For JIS Keyboard scan code 2A is translated to 70.
 ```
-[Keymap Editor](http://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?adb_usb)
+
 
 ## Apple Extended Keyboard M0115:
 <details><summary>Click</summary>
