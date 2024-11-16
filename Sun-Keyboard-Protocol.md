@@ -184,9 +184,11 @@ Scan codes
 `-------'  |-----------------------------------------------------------|  `-----------'
            | 77 | 78  |               79                  | 7A  |   13 |
            `-----------------------------------------------------------'
-http://blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
-https://github.com/dastels/tmk_keyboard/blob/master/converter/sun3_usb/keymap.c
 ```
+- http://blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
+- https://github.com/dastels/tmk_keyboard/blob/master/converter/sun3_usb/keymap.c
+
+
 ### CTCSP SHORT TYPE KEYBOARD
 ```
 ,---,  ,-----------------.,-----------. ,---.   ,-----------.
@@ -204,8 +206,8 @@ https://github.com/dastels/tmk_keyboard/blob/master/converter/sun3_usb/keymap.c
 |-----------------------------------------------------------|
 |Caps  |Alt   |Met|      Space      |Met|Cmp|Num|Lft||Dn|Rig|
 `-----------------------------------------------------------'
-https://deskthority.net/wiki/Topre_short-throw_keyboards#SUN_connector
 ```
+- https://deskthority.net/wiki/Topre_short-throw_keyboards#SUN_connector
 
 ### Integrix
 Not compatible to Sun computers.
@@ -240,7 +242,7 @@ Not compatible to Sun computers.
 |Fnd|Cut|  |Caps|Alt|Meta|    |      Space       |    |   |Meta|Cmp|Alt|  |Lef|Dow|Rig| |      0|  .|   |  
 `-------'  `-----------------------------------------------------------'  `-----------' `---------------'
 ```
-https://github.com/tmk/tmk_keyboard/issues/663
+- https://github.com/tmk/tmk_keyboard/issues/663
 
 
 Resources
