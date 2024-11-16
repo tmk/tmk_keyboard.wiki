@@ -151,7 +151,7 @@ For revision 2.7 or sooner you have to conect two pads with small wire like [thi
 
 Scan codes
 ==========
-
+### Type-5
     ,-------.  ,---,  ,---------------. ,---------------. ,---------------.   ,-----------. ,---------------.
     |  76   |  | 0F|  | 05| 06| 08| 0A| | 0C| 0E| 10| 11| | 12| 07| 09| 0B|   | 16| 17| 15| | 2D| 02| 04| 30|          
     `-------'  `---'  `---------------' `---------------' `---------------'   `-----------' `---------------'          
@@ -169,6 +169,9 @@ Scan codes
 
 * Japanese specific keys*, ISO key+: https://vtda.org/docs/computing/Sun/hardware/800-6802-12_Type5KeyboardandMouseProductNotes_RevA_Oct93.pdf
 
+
+### Integrix
+https://github.com/tmk/tmk_keyboard/issues/663
 
 
 Resources
