@@ -1,3 +1,6 @@
+### TMK signal capture firmware
+https://github.com/tmk/tmk_keyboard/wiki/Signal-Capture-for-debug
+
 
 ### Arduino sketch and Processing client
 https://create.arduino.cc/projecthub/vincenzo-g/diy-logic-analyzer-f61ee5
