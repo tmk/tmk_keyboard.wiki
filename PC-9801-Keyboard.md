@@ -40,7 +40,7 @@ PC-9801V requires for host to send any command before starting to send scan code
 ## Key repeating
 Key repeating is controlled by PC98 keyboard basically. This means changing repeating rate on host won't work well.
 
-Some of newer PC98 keyboards have 'inhibit key repeating' feature.
+Some of newer PC98 keyboards have 'inhibit key repeating' feature and don't suffer from this problem.
 
 
 # PC98 Keyboard Protocol
