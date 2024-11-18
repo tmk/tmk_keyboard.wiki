@@ -296,3 +296,11 @@ A USB device that has multiple USB
 interfaces that are controlled independently of each
 other.
 
+
+# Linux USB 
+## Restart host driver
+```
+echo -n "0000:00:14.0" | sudo tee /sys/bus/pci/drivers/xhci_hcd/unbind
+sleep 5
+echo -n "0000:00:14.0" | sudo tee /sys/bus/pci/drivers/xhci_hcd/bind
+```
