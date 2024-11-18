@@ -38,9 +38,9 @@ You will have to connect keyboard with converter first, and then plug them into 
 PC-9801V requires for host to send any command before starting to send scan code.
 
 ## Key repeating
-Key repeating is controlled by PC98 keyboard basically. This means changing repeating rate on host won't work well.
+For older PC98 keyboards key repeating is controlled by keyboard, not computer. This means changing repeating rate on computer won't work well and repeating can stutter.
 
-Some of newer PC98 keyboards have 'inhibit key repeating' feature and don't suffer from this problem.
+Newer PC98 keyboards have 'inhibit key repeating' feature and won't suffer from this problem.
 
 
 # PC98 Keyboard Protocol
