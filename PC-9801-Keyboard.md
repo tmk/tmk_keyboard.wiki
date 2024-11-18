@@ -42,6 +42,8 @@ For older PC98 keyboards key repeating is controlled by keyboard, not computer. 
 
 Newer PC98 keyboards have 'inhibit key repeating' feature and won't suffer from this problem.
 
+Issues: [#666](https://github.com/tmk/tmk_keyboard/issues/666), [#715](https://github.com/tmk/tmk_keyboard/issues/715)
+
 
 # PC98 Keyboard Protocol
 
