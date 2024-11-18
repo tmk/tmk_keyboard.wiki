@@ -266,6 +266,7 @@ Not confirmed.
 - [NEC PC-9801-98-S02 楽々キーボード - raku raku keyboard](https://deskthority.net/photos-f62/nec-pc-9801-98-s02-t5212.html)
 - [NEC FC-9801-KB6](https://github.com/tmk/tmk_keyboard/issues/666)
 - PC-9801N-23 TEN KEYBOARD
+- [ELSA Notekey 106](https://github.com/tmk/tmk_keyboard/issues/715#issuecomment-1015877835)
 
 ## Digital Wave Dboard sono1
 - [Digital Wave Dboard sono1](https://i.imgur.com/bmZ7V8Z.jpg)
