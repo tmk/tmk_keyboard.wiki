@@ -94,8 +94,9 @@ Capture record format:
 Just place decoder holder in `~/.local/share/libsigrokdecode/decoders` on Linux and macOS, or 
 `%ProgramData%\libsigrokdecode\decoders` on Windows.
 
-### IBMPC AT
-- https://github.com/tmk/decoder-ibmpc_at
+### IBMPC AT/XT
+- https://github.com/tmk/decoder-ibmpc_atxt
+- https://github.com/tmk/decoder-ibmpc_kbd
 
 ![](https://user-images.githubusercontent.com/424590/169610559-9e1c3042-5500-4f4f-b546-53718c959a38.png)
 
