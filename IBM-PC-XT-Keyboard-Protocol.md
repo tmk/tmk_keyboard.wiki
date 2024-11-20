@@ -293,6 +293,10 @@ This shows released "Z"(0xAC).
 
 - https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html#p354189
 
+### DCA IRMAkey/3270
+![irma](https://github.com/user-attachments/assets/40c7b4ce-a9b8-4ef0-8107-f542dba98dcd)
+
+- https://github.com/tmk/tmk_keyboard/issues/781#issuecomment-2489334392
 
 ### Microtech made in Brazil
 ![](https://i.imgur.com/7t2zfnI.png)
