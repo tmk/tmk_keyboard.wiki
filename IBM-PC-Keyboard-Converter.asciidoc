@@ -225,17 +225,18 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#scan-codes
 ^: AX specific
 *: E0-prefixed
 ```
+|===
+|AX     |Scan Code |TMK converter
 
-|AX     |Scan Code |TMK converter|
-|-      |-         |-            |
-|AX     |27        |App          |
-|無変換 |17        |LGui         |
-|変換   |1F        |RGui         |
-|漢字   |E0 11     |RAlt         |
-|カナ   |E0 14     |RCtl         |
-|ロ     |61        |NUBS         |
-|JPY    |5D        |Backslash    |
-|`~ ム  |0E        |Grave        |
+|AX     |27        |App
+|無変換 |17        |LGui         
+|変換   |1F        |RGui
+|漢字   |E0 11     |RAlt         
+|カナ   |E0 14     |RCtl
+|ロ     |61        |NUBS         
+|JPY    |5D        |Backslash    
+|`~ ム  |0E        |Grave
+|===
 ====
 
 
