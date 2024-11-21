@@ -8,6 +8,8 @@ You can get firmware and info from links below.
 - https://geekhack.org/index.php?topic=103648.0
 
 ## TMK XT Converter
+This is deprecated now and only for reference purpose only. Use TMK IBMPC Converter instead.
+
 - https://github.com/tmk/tmk_keyboard/tree/master/converter/xt_usb
 - https://geekhack.org/index.php?topic=94649.0
 
