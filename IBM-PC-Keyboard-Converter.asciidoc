@@ -112,11 +112,10 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#scan-codes
     *: E0-prefixed codes. See cs1_e0code() for remapping to unimap array.
     PrintScreen: E0 37 or 54(with Alt) -> 54
     Pause: E1 1D 45 or E0 46(with Ctrl) -> 55
-    ^a: ISO backslash and US backslash use identical code 2B. [3], [a]
-    Unsupported codes or error -> 00. UNIMAP_NUBS is unused. 
+    ^a: 56 for Enhanced 102-key while 2B on IBM XT 83-key
 
 - https://www.seasip.info/VintagePC/ibm_1391406.html
-- http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
+- https://web.archive.org/web/20240327001257/download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf[Microsoft USB HID to PS/2 Scan Code Translation Table]
 
 
 
