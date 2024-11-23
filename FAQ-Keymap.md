@@ -302,20 +302,28 @@ else {
 ```
 
 ## ISO or international keys
-Use `KC_NUHS`(`KC_NONUS_HASH`) for key around Enter and `KC_NUBS`(`KC_NONUS_BSLASH`) for one next to Left Shift.
-https://github.com/tmk/tmk_keyboard/blob/be80ed2ef3ca669cc8dcc3555c09da0a7defae8c/tmk_core/common/keycode.h#L90-L91
+You can use "ISO #"(`KC_NUHS`) for key near Enter and "ISO \\"(`KC_NUBS`) for one near Left Shift.
 
-It seems that many of ISO keyobards in the market uses `KC_BSLS`(`KC_BSLASH`) instead of `KC_NUHS`.
+It seems that many of USB ISO keyobards in the market use Normal "US \\"(`KC_BSLS`) instead of "ISO #"(`KC_NUHS`), though.
 
-Also refer to footnotes 2 and 3 on p59 of 'USB HID Usage Tables' spec.
-http://www.usb.org/developers/hidpage/Hut1_12v2.pdf
+Also refer to footnote of 'USB HID Usage Tables' specification.
+- https://usb.org/sites/default/files/hut1_5.pdf
+- https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Usage-Table
 
+For key located near Enter:
 ```
-2 Typical language mappings: US: \| Belg: μ`£ FrCa: <}> Dan:’* Dutch: <> Fren:*μ Ger: #’ Ital: ù§ LatAm: }`] Nor:,*
+Typical language mappings: US: \| Belg: μ`£ FrCa: <}> Dan:’* Dutch: <> Fren:*μ Ger: #’ Ital: ù§ LatAm: }`] Nor:,*
 Span: }Ç Swed: ,* Swiss: $£ UK: #~.
-3 Typical language mappings: Belg:<\> FrCa:«°» Dan:<\> Dutch:]|[ Fren:<> Ger:<|> Ital:<> LatAm:<> Nor:<> Span:<>
+```
+
+For key located near Left Shift:
+```
+Typical language mappings: Belg:<\> FrCa:«°» Dan:<\> Dutch:]|[ Fren:<> Ger:<|> Ital:<> LatAm:<> Nor:<> Span:<>
 Swed:<|> Swiss:<\> UK:\| Brazil: \|.
 ```
+
+In TMK Keymap Editor the code is referred as "ISO \\" and "ISO #" and you can find in "Main" tab of "Action codes"
+
 
 ### Non US-QWERTY layout
 Assume that you are using non-US-QWERTY layout on your OS here.
