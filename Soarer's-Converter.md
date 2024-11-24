@@ -196,21 +196,27 @@ https://www.reddit.com/r/MechanicalKeyboards/comments/4w2j71/help_getting_focus_
 
 
 # Soarer's converter with XT protocol
-Description below is **my wild guess and sepeculation**.
-
-Soarer's converter reads data line at rising edge of clock.
-
-The converter will have to use ISR at falling edge of clock line to support both AT and XT protocol. For AT signal it reads data line just after the interrupt, while it may wait for rising edge of clock and then read for XT signal.
-
 > Since my software attempts to track both the rising and falling edges of the clock signal,
 
 https://geekhack.org/index.php?topic=17458.msg362823#msg362823
 
-Note: In XT protocol data line should be read at falling edge of clock for legitimate implementation.
 
+Description below is **my wild guess and sepeculation**.
+Soarer's converter reads data line at rising edge of clock.
+~~The converter will have to use ISR at falling edge of clock line to support both AT and XT protocol. For AT signal it reads data line just after the interrupt, while it may wait for rising edge of clock and then read for XT signal.~~
+
+
+On Geekhack forum arakula reverse-engineered Soarer's firmware and confirmed that it reads on rising edge to handle XT protocol.
+(While it reads on falling edge for AT protocol probably.)
+
+https://geekhack.org/index.php?topic=17458.msg3189302#msg3189302
+
+Note: In XT protocol data line should be read at falling edge of clock for legitimate implementation, as same as AT protocol.
+
+## Reset
 - Since version 1.10 of his firmware Soarer has supported the 'reset pin', which is mapped to PB7. Sorarer's converter outputs 500ms low pulse on PB7 on AVR for hard reset.
 
-- On startup as soft reset pulse the converter(1.12) ouputs low for 200us on clock line and immediately 20ms low on data line. https://imgur.com/DPI423Eh.jpg
+- On startup as soft reset pulse the converter(1.12) ouputs low for 200us on clock line and immediately 20ms low on data line. https://web.archive.org/web/20240630222329/https://i.imgur.com/DPI423Eh.jpg
 
 
 ## IBM XT(Two start bits)
