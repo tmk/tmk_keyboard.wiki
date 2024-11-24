@@ -741,7 +741,7 @@ Note: After the mode is set, it can be changed only by another 'power-on-reset.'
 
 P.4-4 IBM 7531/7532 Technical Reference
 
-http://bitsavers.trailing-edge.com/pdf/ibm/pc/industrial_computer/6522361_IBM_7531_7532_Industrial_Computer_Technical_Reference_System_Unit_Jul85.pdf
+https://bitsavers.org/pdf/ibm/pc/industrial_computer/6522361_IBM_7531_7532_Industrial_Computer_Technical_Reference_System_Unit_Jul85.pdf
 
 where Mode 1 indicates XT protocol and Mode 2 does AT.
 
