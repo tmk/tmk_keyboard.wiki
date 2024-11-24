@@ -150,7 +150,7 @@ http://bitsavers.org/pdf/ibm/pc/industrial_computer/6522361_IBM_7531_7532_Indust
 ### Explanation of XT keyboard 8048 code
 Very detailed commentary for XT keybaord
 
-http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_XT_INTERN.TEXT
+https://web.archive.org/web/20210307022734/http://halicery.com/Hardware/Intel%208042%20and%208048/8048_XT_INTERN.TEXT
 
 
 ### Comments of AT2XT keyboard converter
@@ -479,7 +479,7 @@ PORT_C: Input
 `KBD_RESET` resets keyboard with **pulling clock line low for 20ms**(p5-98), keyboard is expected to return 0xAA(p5-32).
 
 And **Data line should be Hi** probably. Keyboard checks if Data line is Hi for a while. See around 0287-02BE.
-http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_XT_INTERN.TEXT
+https://web.archive.org/web/20210307022734/http://halicery.com/Hardware/Intel%208042%20and%208048/8048_XT_INTERN.TEXT
 
 ### PORT_B, KB_CTL(61h)
 Asserting PortB bit7(PB7) of 8255A clears shift register and IRQ1. PORTB bit6(PB6) of 8255A controls clock line, which is 1 normally.
