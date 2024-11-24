@@ -70,8 +70,10 @@ This may be useful in case that it is hard to read start(0) correctly.
 ### IBM XT Technical Referenc March 1986
 This is protocol description for Enhanced 101/102-key keyboard.
 
+http://www.minuszerodegrees.net/manuals/IBM_5155_5160_Technical_Reference_6280089_MAR86.pdf 4-33
+
+#### Clock and Data Signals
 ```
-Clock and Data Signals
 The keyboard and system communicate over the 'clock' and 
 'data' lines. The source of each of these lines is an 
 open-collector device on the keyboard that allows either the 
@@ -98,8 +100,10 @@ inactive level, or by holding the 'data' line at an inactive level.
 
 During the BAT, the keyboard allows the 'clock' and 'data' lines 
 to go to an active level. 
+```
 
-Data Stream
+#### Data Stream
+```
 Data transmissions from the keyboard consist of a 9-bit data
 stream sent serially over the' data' line. A logical 1 is sent at an
 active (high) level. The following table shows the functions of
@@ -114,8 +118,10 @@ Bit 	 Function
 7 Data bit 5
 8 Data bit 6
 9 Data bit 7 (most-significant) 
+```
 
-Keyboard Data Output
+#### Keyboard Data Output
+```
 When the keyboard is ready to send data, it first checks the status
 of the keyboard 'clock' line. If the line is active (high), the
 keyboard issues a request-to-send (RTS) by making the 'clock'
@@ -130,7 +136,7 @@ Each data bit is valid from 2.5 microseconds before the leading
 edge until 2.5 microseconds after the trailing edge of each
 keyboard clock cycle. 
 ```
-http://www.minuszerodegrees.net/manuals/IBM_5155_5160_Technical_Reference_6280089_MAR86.pdf 4-33
+
 
 
 ### Industrial Computer Technical Reference
