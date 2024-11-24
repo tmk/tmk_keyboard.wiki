@@ -739,4 +739,16 @@ ISR(XT_INT_VECT)
 ```
 
 
+# XT 286(5162)
+This computer came out with Enhanced keyboard which supports AT protocol, not XT.
 
+https://dfarq.homeip.net/ibm-5162-pc-xt-286-the-at-in-xt-clothing/
+
+XT 286 Technical Reference indicates keyboard trasnmission as AT protocol. Its scan codes is simmilar to Code Set 2 but not identical on navigation keys.
+
+>The keyboard sends data in a serial format using an II-bit frame.
+The first bit is a start bit, and is followed by eight data bits, an
+odd parity bit, and a stop bit. Data sent is synchronized by a
+clock supplied by the keyboard. 
+
+http://www.bitsavers.org/pdf/ibm/pc/xt/68X2537_XT286_Technical_Reference_Aug86.pdf
