@@ -1,7 +1,7 @@
 # TMK signal capture firmware
 https://github.com/tmk/tmk_keyboard/wiki/Signal-Capture-for-debug
 
-# Soarer's Logic Analyer for Teensy
+# Soarer's Logic Analyer
 https://deskthority.net/viewtopic.php?f=7&t=4567
 
 This is a script that converters its outputs into VCD format. VCD file can be viewed in PulseView.
