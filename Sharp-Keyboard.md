@@ -21,21 +21,13 @@ SHARP [X68000](http://en.wikipedia.org/wiki/Sharp_X68000) is a hobby computer re
 ### connector
 Mini DIN 7pin(female connector on computer side)
 
-       7 6 5
-       o o o
-    4 o  =  o 3
-        o o
-        2 1
-
-    Mini-DIN
-    -------------
-    pin1   +5V
-    pin2   MOUSE
-    pin3   RXD
-    pin4   TXD
-    pin5   READY
-    pin6   REMOTE
-    pin7   GND
+       7 6 5            pin1   +5V
+       o o o            pin2   MOUSE                                                                                   
+    4 o  =  o 3         pin3   RXD                                                                                     
+        o o             pin4   TXD                                                                                     
+        2 1             pin5   READY                                                                                   
+                        pin6   REMOTE                                                                                  
+                        pin7   GND
 
 
 
