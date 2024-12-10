@@ -579,8 +579,7 @@ Layer switching with tap key:
 
     ACTION_LAYER_TAP_KEY(2, KC_SCLN)
 
-[dual_role]: https://github.com/tmk/tmk_keyboard/wiki/Dual%E2%80%90role-key
-
+[dual_role]: https://github.com/tmk/tmk_keyboard/wiki/Keymap#dual-role-key
 
 ### 4.2 Tap Toggle
 This is a feature to assign both toggle layer and momentary switch layer action to just same one physical key. It works as momentary layer switch when holding a key but toggle switch with several taps.
