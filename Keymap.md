@@ -579,7 +579,7 @@ Layer switching with tap key:
 
     ACTION_LAYER_TAP_KEY(2, KC_SCLN)
 
-[dual_role]: http://en.wikipedia.org/wiki/Modifier_key#Dual-role_keys
+[dual_role]: https://github.com/tmk/tmk_keyboard/wiki/Dual%E2%80%90role-key
 
 
 ### 4.2 Tap Toggle
@@ -651,4 +651,4 @@ is to press and release a key quickly.
 ### Fn key
 is key which executes a special action like layer switching, mouse key, macro or etc.
 ### dual role key
-<http://en.wikipedia.org/wiki/Modifier_key#Dual-role_keys>
+<https://github.com/tmk/tmk_keyboard/wiki/Dual%E2%80%90role-key>
