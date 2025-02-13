@@ -3,10 +3,15 @@
 
 ![](http://www.kbdbabel.org/conn/kbd_connector_tandy1000.png)
 
+![](https://cdn-learn.adafruit.com/assets/assets/000/115/323/original/projects_pasted_image_0.png?1663945609)
+
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_tandy1000.png)
 
 ## Keyboard Interface
 - https://archive.org/details/tandy1000extechnicalreferencemanual/page/n37/mode/2up?view=theater
+
+## Scan Codes
+- https://web.archive.org/web/20220115033154/http://www.oldskool.org/guides/tvdog/1kfaq.html#II.E.5
 
 
 ## Converter Projects
@@ -22,3 +27,5 @@ https://github.com/tmk/kbdbabel/blob/master/kbdbabel-tandy1k-ps2/kbdbabel_tandy1
 
 ### Tandy 1000 Keyboard to USB with CircuitPython
 - https://learn.adafruit.com/tandy-1000-keyboard-to-usb-with-circuitpython/overview
+#### CODE
+- https://learn.adafruit.com/tandy-1000-keyboard-to-usb-with-circuitpython/coding-the-keyboard
