@@ -292,7 +292,8 @@ Not compatible to Sun computers.
 - https://github.com/tmk/tmk_keyboard/issues/663
 
 ### Layout ID
-https://docs.oracle.com/cd/E19683-01/806-6642/auto25/index.html
+- https://docs.oracle.com/cd/E19683-01/806-6642/auto25/index.html
+- https://shrubbery.net/~heas/sun-feh-2_1/Devices/Input_Device/INPUT_Type5_Keyboard.html
 
 DIP-SW configures Layout ID returned to Layout command(0x0F).
 
