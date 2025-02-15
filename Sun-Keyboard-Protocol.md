@@ -291,33 +291,7 @@ Not compatible to Sun computers.
 ```
 - https://github.com/tmk/tmk_keyboard/issues/663
 
-
-Resources
-=========
-## SPARC Keyboard Specification
-https://archive.org/details/bitsavers_sunsparcSPationVer11999_166667/
-
-## Sun keyboard to USB Converter
-http://kentie.net/article/sunkbd/page2.htm
-
-## Type 3
-https://web.archive.org/web/20190815152626/blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
-
-## CTCSP SHORT TYPE KEYBOARD(Type 5)
-http://imgur.com/a/QIv6p
-
-## suniversal
-https://codeberg.org/xelalexv/suniversal
-
-## mouse converter
-http://www.rosenau-ka.de/ps2sun/
-
-## SUN Type5 keyboard USB converter
-with Japanese layout support
-http://shikasan.net/sunkey/sunkey_e.html
-
-
-## Layout ID
+### Layout ID
 https://docs.oracle.com/cd/E19683-01/806-6642/auto25/index.html
 
 DIP-SW configures Layout ID returned to Layout command(0x0F).
@@ -363,3 +337,30 @@ N860-8701-T110 with DIP-SW: 00000000
 - different scan codes: -
 
 `\` is not registered with other than Layout 22h
+
+
+Resources
+=========
+## SPARC Keyboard Specification
+https://archive.org/details/bitsavers_sunsparcSPationVer11999_166667/
+
+## Sun keyboard to USB Converter
+http://kentie.net/article/sunkbd/page2.htm
+
+## Type 3
+https://web.archive.org/web/20190815152626/blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
+
+## CTCSP SHORT TYPE KEYBOARD(Type 5)
+http://imgur.com/a/QIv6p
+
+## suniversal
+https://codeberg.org/xelalexv/suniversal
+
+## mouse converter
+http://www.rosenau-ka.de/ps2sun/
+
+## SUN Type5 keyboard USB converter
+with Japanese layout support
+http://shikasan.net/sunkey/sunkey_e.html
+
+
