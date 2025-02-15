@@ -187,7 +187,7 @@ Scan codes
 * Japanese specific keys*, ISO key+: https://vtda.org/docs/computing/Sun/hardware/800-6802-12_Type5KeyboardandMouseProductNotes_RevA_Oct93.pdf
 
 ### Type-5 UNIX
-N860-8701-T110
+N860-8701-T110 with DIP-SW: 00000000
 ```
 ,-------.  ,---,  ,---------------. ,---------------. ,---------------.   ,-----------. ,---------------.
 |  76   |  |-1D|  | 05| 06| 08| 0A| | 0C| 0E| 10| 11| | 12| 07| 09| 0B|   | 16| 17| 15| | 2D| 02| 04| 30|
@@ -220,6 +220,8 @@ N860-8701-T110
 `-------'  `-----------------------------------------------------------'  `-----------' `---------------'
 ```
 - different scan codes: -
+
+`\` is not registered with other than Layout 22h
 
 
 ### Type-3
