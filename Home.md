@@ -26,7 +26,14 @@ Keymap editor is available for TMK products. You can edit keymap and download fi
 - [[TMK Keymap Editor Usage|Keymap Editor]]
 - [[TMK Keymap Editor FAQ|FAQ Keymap Editor]]
 
+### Flash on Web
+With Keymap Editor you can flash firmware direclty on web browser now(2025-03-28).
 
+This freature uses [WebUSB](https://developer.mozilla.org/en-US/docs/Web/API/USB#browser_compatibility), which is supported only on **Chrome** and **Edge**, not on Firefox and Safari unfortunately.
+
+On Linux you will need to configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission.
+
+Tested on Chrome on ubuntu, and Chrome and Edge on Windows.
 
 # Build firmware
 Use `git clone` to get codes in this repo. 'Download ZIP' link [**won't work**](https://github.com/tmk/tmk_keyboard/issues/742) because you need to `git submodule` to get libraries.
