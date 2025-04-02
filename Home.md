@@ -26,7 +26,7 @@ Keymap editor is available for TMK products. You can edit keymap and download fi
 - [[TMK Keymap Editor Usage|Keymap Editor]]
 - [[TMK Keymap Editor FAQ|FAQ Keymap Editor]]
 
-You can flash firmware direclty in web browser using [Flash on Web]() feature.
+You can flash firmware direclty in web browser using [Flash on Web](#flash-on-web) feature.
 
 
 # Build firmware
