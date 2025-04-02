@@ -126,6 +126,9 @@ You can flash AVR microcontroller direclty in web browser. [Keymap Editor](#tmk-
 
 This freature is supported only on **Chrome** and **Edge**, not on Firefox and Safari unfortunately.
 
+Note that this support only AVR with Atmel proprietary bootloader. This is not for Arduino Leonardo and Pro Micro.
+All TMK products should be supported.
+
 ### prerequisites
 On Linux you need to install [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) file to get permission.
 
