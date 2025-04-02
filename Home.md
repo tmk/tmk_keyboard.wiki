@@ -118,21 +118,23 @@ If you prefer graphical inteface you can try **QMK Toolbox** or **Atmel FLIP**.
 ## Flash on Web
 https://www.tmk-kbd.com/AVRFlashOnWeb/
 
-You can flash AVR microcontroller direclty in web browser. Keymap Editor has this feature also.
+You can flash AVR microcontroller direclty in web browser. [Keymap Editor](#tmk-keymap-editor) has this feature also.
 
 Select firmware Hex file and click 'Flash on Web' button in web browser.
 You need to turn your microcontroller into flash/programming mode by pressing button on converter/econtroller board.
 
 This freature uses [WebUSB](https://developer.mozilla.org/en-US/docs/Web/API/USB#browser_compatibility), which is supported only on **Chrome** and **Edge**, not on Firefox and Safari unfortunately.
 
+### prerequisites
 On Linux you need to install [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) file to get permission.
 
 On Windows you need to install WinUSB driver refering to [this instruction](https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver), or you can just use [Zadig](https://zadig.akeo.ie/) instead.
 
-Source code:
-- https://github.com/tmk/AVRFlashOnWeb
-
 Tested on Chrome on ubuntu, Chrome and Edge on Windows 11.
+
+### more info
+https://github.com/tmk/AVRFlashOnWeb
+
 
 
 ## dfu-programmer
