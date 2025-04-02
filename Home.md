@@ -120,9 +120,9 @@ https://www.tmk-kbd.com/AVRFlashOnWeb/
 
 You can flash AVR microcontroller direclty in web browser. [Keymap Editor](#tmk-keymap-editor) has this feature also.
 
-Just select firmware Hex file and click 'Flash on Web' button in web browser.
-
-You need to turn your microcontroller into flash/programming mode by pressing button on converter/econtroller board.
+0. Turn your microcontroller into flash/programming mode by pressing button on converter/controller device
+1. Select firmware Hex file 
+2. Click 'Flash on Web' button
 
 This freature is supported only on **Chrome** and **Edge**, not on Firefox and Safari unfortunately.
 
