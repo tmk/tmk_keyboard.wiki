@@ -26,15 +26,7 @@ Keymap editor is available for TMK products. You can edit keymap and download fi
 - [[TMK Keymap Editor Usage|Keymap Editor]]
 - [[TMK Keymap Editor FAQ|FAQ Keymap Editor]]
 
-### Flash on Web
-With Keymap Editor you can flash firmware direclty on web browser now.(2025-03-28). Tested on Chrome on ubuntu, Chrome and Edge on Windows 11.
-
-This freature uses [WebUSB](https://developer.mozilla.org/en-US/docs/Web/API/USB#browser_compatibility), which is supported only on **Chrome** and **Edge**, not on Firefox and Safari unfortunately.
-
-On Linux you need to install [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) file to get permission.
-
-On Windows you need to install WinUSB driver refering to [this instruction](https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver), or you can just use [Zadig](https://zadig.akeo.ie/) instead.
-
+You can flash firmware direclty in web browser using [Flash on Web]() feature.
 
 
 # Build firmware
@@ -122,6 +114,26 @@ If you prefer graphical inteface you can try **QMK Toolbox** or **Atmel FLIP**.
 - avrdude
 - QMK Toolbox
 - Atmel FLIP
+
+## Flash on Web
+https://www.tmk-kbd.com/AVRFlashOnWeb/
+
+You can flash AVR microcontroller direclty in web browser. Keymap Editor has this feature also.
+
+Select firmware Hex file and click 'Flash on Web' button in web browser.
+You need to turn your microcontroller into flash/programming mode by pressing button on converter/econtroller board.
+
+This freature uses [WebUSB](https://developer.mozilla.org/en-US/docs/Web/API/USB#browser_compatibility), which is supported only on **Chrome** and **Edge**, not on Firefox and Safari unfortunately.
+
+On Linux you need to install [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) file to get permission.
+
+On Windows you need to install WinUSB driver refering to [this instruction](https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver), or you can just use [Zadig](https://zadig.akeo.ie/) instead.
+
+Source code:
+- https://github.com/tmk/AVRFlashOnWeb
+
+Tested on Chrome on ubuntu, Chrome and Edge on Windows 11.
+
 
 ## dfu-programmer
 Install **dfu-programmer** with package manager like Brew, Mac Port, pacman, apt or anything. Or you can just download prebuilt binary file from [here](https://github.com/dfu-programmer/dfu-programmer/releases).
