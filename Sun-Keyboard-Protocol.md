@@ -340,8 +340,8 @@ N860-8701-T110 with DIP-SW: 00000000
 `\` is not registered with other than Layout 22h
 
 
-USB HID usages
-==============
+USB HID usages for Sun
+======================
 https://kentie.net/article/sunkbd/sun%20keys.txt
 
 |name           |sun code       |usb code       |usb name       |   
