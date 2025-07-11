@@ -340,6 +340,40 @@ N860-8701-T110 with DIP-SW: 00000000
 `\` is not registered with other than Layout 22h
 
 
+USB HID usages
+==============
+https://kentie.net/article/sunkbd/sun%20keys.txt
+
+|name           |sun code       |usb code       |usb name       |   
+|---------------|---------------|---------------|---------------|
+|help           |0x76           |0x75           |help           |       
+|stop           |0x01           |0x78           |stop           |       
+|again          |0x03           |0x79           |again          |       
+|props          |0x19           |0x76           |menu           |
+|undo           |0x1A           |0x7A           |undo           |       
+|front          |0x31           |0x77           |select         |       
+|copy           |0x33           |0x7C           |copy           |       
+|open           |0x48           |0x74           |execute        |
+|paste          |0x49           |0x7D           |paste          |       
+|find           |0x5F           |0x7E           |find           |       
+|cut            |0x61           |0x7B           |cut            |       
+|mute           |0x2D           |0x7F           |mute           |       
+|vol down       |0x02           |0x81           |volume down    |       
+|vol up         |0x04           |0x80           |volume up      |       
+|power          |0x30           |0x66           |power          |
+|compose        |0x43           |0x65           |app            |
+|left meta      |0x78           |0xE3           |left gui       |
+|right meta     |0x7A           |0xE7           |right gui      |
+|escape**       |0x1D           |0x29           |escape         |
+|tilde**        |0x2A           |0x35           |tilde          |
+|caps lock**    |0x77           |0x39           |caps lock      |
+|control**      |0x4C           |0xE0           |control        |
+|alt            |0x13           |0xE2           |left alt       |
+|alt graph      |0x0D           |0xE6           |right alt      |
+
+**Escape/Tilde and control/caps lock can be swapped because these two combinations are swapped between Unix- and PC-style SUN keyboards.
+
+
 Resources
 =========
 ## SPARC Keyboard Specification
