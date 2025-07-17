@@ -186,6 +186,13 @@ Scan codes
 
 * Japanese specific keys*, ISO key+: https://vtda.org/docs/computing/Sun/hardware/800-6802-12_Type5KeyboardandMouseProductNotes_RevA_Oct93.pdf
 
+
+### Type-4
+    KP=: 2D
+
+https://github.com/flosse/linuxconsole/blob/master/utils/scancodes.h#L451
+
+
 ### Type-3
 ```
 ,-------.  ,-----------------------------------------------------------.  ,-----------.
