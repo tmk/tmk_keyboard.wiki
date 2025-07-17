@@ -192,6 +192,8 @@ Scan codes
 
 https://github.com/flosse/linuxconsole/blob/master/utils/scancodes.h#L451
 
+https://www.flickr.com/photos/jgrove/3051883468
+
 
 ### Type-3
 ```
