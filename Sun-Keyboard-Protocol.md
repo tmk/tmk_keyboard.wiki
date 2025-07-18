@@ -221,6 +221,7 @@ Scan codes
 - https://github.com/flosse/linuxconsole/blob/master/utils/scancodes.h#L451
 - https://www.flickr.com/photos/jgrove/3051883468
 - https://tinkerdifferent.com/threads/sun-type-4-keyboard.1444/#post-9703
+- https://img.aucfree.com/v746874187.1.jpg
 
 
 ### Type-3
