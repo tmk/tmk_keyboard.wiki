@@ -225,7 +225,7 @@ https://www.flickr.com/photos/jgrove/3051883468
            |Caps| Left|             Space                 |Right|  Alt |
            `-----------------------------------------------------------'
 ```
-- http://blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
+- https://web.archive.org/web/20190815152626/blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
 - https://github.com/dastels/tmk_keyboard/blob/master/converter/sun3_usb/keymap.c
 
 
