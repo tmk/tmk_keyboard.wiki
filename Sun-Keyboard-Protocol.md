@@ -80,7 +80,7 @@ Modern Type 4 and 5 keyboards uses 8Pin mini DIN.
     1   GND             GND
     2   GND             GND
     3   5V
-    4   Mouse RX/TX     PD4
+    4   Mouse RX        PD4
     5   Keyboard RX     PD2
     6   Keyboard TX     PD3
     7   GND             GND
