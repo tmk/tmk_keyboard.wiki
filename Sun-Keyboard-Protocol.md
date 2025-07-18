@@ -11,6 +11,53 @@ https://github.com/tmk/tmk_keyboard/tree/master/converter/sun_usb
 https://geekhack.org/index.php?topic=105671.0
 
 
+## Implementation Notes
+<details><summary>Open</summary>
+
+### Interrupts usage
+COMPA is used to send data when there is data in send queue.
+
+OCR1B(keyboard)/OCR1C(mouse) is set to TCNT1 + 0.5-bit period and enabled at rising edge of start bit using INT2(keyboard)/INT5(mouse). The COMPB/COMPC interrupt should be triggered at mid of bit period to sample the bit. COMPB/COMPC is disabled at stop bit.
+
+
+     - - -|----------|----------|---------- - - - - - |----------|---------|---------|- - - - COMPA(send)
+    0      __________ __________ ________ _ _ _ _ _ _  __________ __________
+    1 ____/          \__________X________ _ _ _ _ _ _ X__________X__________\_________________ _ _ _ _
+          |  start      data0      data1                 data6      data7       stop
+          |     |----------|----------|-- - - - - -  - ----|----------|----------| COMPB/COMPC(receive)
+          \_ rising edge interrupt
+
+
+### Timer1 CTC mode
+COMPA is used for keyboard send
+COMPB is used for keyboard receive
+COMPC is used for mouse receive
+
+OCR1A is set once and not updated. OCR1A is used as TOP in CTC mode.
+OCR1B/OCR1C is configured dynamically when start bit rising edge is captured.(= TCNT1 + 0.5-bit % OCR1A)
+
+                    bit period
+            - - -|------|------|------|------|------|- - - COMPA
+      TOP        *      *      *      *      *      *   OCR1A(keyboard send)
+                /|     /|     /|     /|     /|     /|
+               / |    * |    * |    * |    * |    * |   OCR1B(keyboard receive)
+    TCNT1     /  |   /  |   /  |   /  |   /  |   /  |   OCR1C(mouse receive)
+             /   |  /   |  /   |  /   |  /   |  /   |
+            /    | /    | /    | /    | /    | /    |
+           /     |/     |/     |/     |/     |/     |/
+        0 ---------------------------------------------
+                      |------|------|------|------|- - - COMPB/COMPC
+
+### Reference
+#### Software uart implemented using timer
+https://github.com/notweerdmonk/avr-software-uart/blob/master/src/uart.c
+
+#### AVR274: Single-wire Software UART
+https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ApplicationNotes/ApplicationNotes/AVR274.pdf
+
+</details>
+
+
 
 Connector
 =========
@@ -423,6 +470,7 @@ https://kentie.net/article/sunkbd/sun%20keys.txt
 |power          |0x30           |0x66           |power          |
 
 Blank key located between Help and F1 on Sun USB keyboard is not confirmed. Let me know if you know HID usage the key uses.
+
 
 
 Resources
