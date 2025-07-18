@@ -225,10 +225,11 @@ Scan codes
 |-------|  |-----------------------------------------------------------|  `-----------' |-----------|  +|
 |Frt|Cpy|  |Ctrl  |  A|  S|  D|  F|  G|  H|  J|  K|  L|  ;|  '|  Return|                |  4|  5|  6|   |
 |-------|  |-----------------------------------------------------------|      ,---.     |-----------|---|
-|Opn|Pst|  |Shft| +\|  Z|  X|  C|  V|  B|  N|  M|  ,|  .|  /| RO| Shift|      | 14|     |  1|  2|  3|   |
+|Opn|Pst|  |Shft| +\|  Z|  X|  C|  V|  B|  N|  M|  ,|  .|  /| RO| Shift|      | Up|     |  1|  2|  3|   |
 |-------|  |-----------------------------------------------------------|  .-----------. |-----------|Ent|
-|Fnd|Cut|  |Caps  |Alt|Met|Kaku|        Space    |Henk|Niho|Met|Cmp|Alt|  | 18| 1B| 1C| |     0 |  .|   |
+|Fnd|Cut|  |Caps  |Alt|Met|Kaku|        Space    |Henk|Niho|Met|Cmp|Alt|  |Lef|Dow|Rig| |     0 |  .|   |
 `-------'  `-----------------------------------------------------------'  `-----------' `---------------'
+
 ```
 
 * Japanese specific keys*, ISO key+: https://vtda.org/docs/computing/Sun/hardware/800-6802-12_Type5KeyboardandMouseProductNotes_RevA_Oct93.pdf
