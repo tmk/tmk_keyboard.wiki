@@ -235,7 +235,7 @@ https://geekhack.org/index.php?topic=110094.msg3164146#msg3164146
 |vf5             |半角/全角 Grave   |
 
 - [Scan Codes](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n167)
-- [Scan Codes(Win, App)](https://ixsvr.dyndns.org/wp-content/uploads/2020/10/PC-9821W_CODE.png)
+- [Scan Codes(Win, App)](https://web.archive.org/web/20230817001956/ixsvr.dyndns.org/wp-content/uploads/2020/10/PC-9821W_CODE.png)
 
 
 ### PC-9821
