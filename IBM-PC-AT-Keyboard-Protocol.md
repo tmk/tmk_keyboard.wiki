@@ -773,32 +773,44 @@ The 'System Request' key(0x84) was introduced on IBM PC/AT 84-key and integrated
 
 https://en.wikipedia.org/wiki/System_request
 
+
+### Japanese keys
+|Key                     |Scan Code   |HID                     |TMK             |
+|------------------------|------------|------------------------|-----------     |
+|半角/全角               |0E          |35  ` Grave             |GRAVE           |
+|]                       |5D          |31  \ Backslash         |BSLASH          |
+|ろ                      |51          |87  ろ(Intl1)           |RO              |
+|ひらがな                |13          |88  ひらがな(Intl2)     |KANA            |
+|￥                      |6A          |89  ￥(Intl3)           |JPY             |
+|変換                    |1F          |8A  変換(Intl4)         |HENK            |
+|無変換                  |17          |8B  無変換(Intl5)       |MHEN            |
+
+
 ### Media keys
-```
-Key                     Scan Code   HID
-----------------------------------------------
-Scan Next Track         E0 4D       0C 00B5
-Scan Previous Track     E0 15       0C 00B6
-Stop                    E0 3B       0C 00B7
-Play/ Pause             E0 34       0C 00CD
-Mute                    E0 23       0C 00E2
-Volume Up               E0 32       0C 00E9
-Volume Down             E0 21       0C 00EA
-Media Select            E0 50       0C 0183
-Mail                    E0 48       0C 018A
-Calculator              E0 2B       0C 0192
-My Computer             E0 40       0C 0194
-WWW Search              E0 10       0C 0221
-WWW Home                E0 3A       0C 0223
-WWW Back                E0 38       0C 0224
-WWW Forward             E0 30       0C 0225
-WWW Stop                E0 28       0C 0226
-WWW Refresh             E0 20       0C 0227
-WWW Favorites           E0 18       0C 022A
-System Power            E0 37       01 81
-System Sleep            E0 3F       01 82
-System Wake             E0 5E       01 83
-```
+|Key                     |Scan Code   |HID                     |TMK             |                                      
+|------------------------|------------|------------------------|----------------|
+|Scan Next Track         |E0 4D       |0C 00B5                 |F16             |                                      
+|Scan Previous Track     |E0 15       |0C 00B6                 |F15             |
+|Stop                    |E0 3B       |0C 00B7                 |F14             |
+|Play/ Pause             |E0 34       |0C 00CD                 |F13             |
+|Mute                    |E0 23       |0C 00E2                 |MUTE            |                                      
+|Volume Up               |E0 32       |0C 00E9                 |VOLU            |
+|Volume Down             |E0 21       |0C 00EA                 |VOLD            |                                      
+|Media Select            |E0 50       |0C 0183                 |F17             |
+|Mail                    |E0 48       |0C 018A                 |F21             |
+|Calculator              |E0 2B       |0C 0192                 |F22             |
+|My Computer             |E0 40       |0C 0194                 |F20             |
+|WWW Search              |E0 10       |0C 0221                 |F13             |
+|WWW Home                |E0 3A       |0C 0223                 |F19             |
+|WWW Back                |E0 38       |0C 0224                 |F18             |
+|WWW Forward             |E0 30       |0C 0225                 |F17             |
+|WWW Stop                |E0 28       |0C 0226                 |F16             |
+|WWW Refresh             |E0 20       |0C 0227                 |F15             |
+|WWW Favorites           |E0 18       |0C 022A                 |F14             |
+|System Power            |E0 37       |01 81                   |F24             |
+|System Sleep            |E0 3F       |01 82                   |F23             |
+|System Wake             |E0 5E       |01 83                   |F22             |
+
 - http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
 
 
@@ -1039,16 +1051,16 @@ https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527
 *: E0-prefixed
 ```
 
-|AX     |Scan Code |TMK converter|
+|AX     |Scan Code |TMK          |
 |-      |-         |-            |
-|AX     |27        |App          |
-|無変換 |17        |LGui         |
-|変換   |1F        |RGui         |
-|漢字   |E0 11     |RAlt         |
-|カナ   |E0 14     |RCtl         |
+|AX     |27        |APP          |
+|無変換 |17        |LGUI         |
+|変換   |1F        |RGUI         |
+|漢字   |E0 11     |RALT         |
+|カナ   |E0 14     |RCTL         |
 |ロ     |61        |NUBS         |
-|JPY    |5D        |Backslash    |
-|`~ ム  |0E        |Grave        |
+|￥     |5D        |BSLASH       |
+|`~ ム  |0E        |GRAVE        | 
 
 AX keyboard doesn't comform to standard code set 2 and uses ID:AB83 as other normal keyboards.
 
