@@ -31,6 +31,9 @@ Default mapping:
 
 Stop key is assigned to [Magic key](https://github.com/tmk/tmk_keyboard/wiki#magic-commands-for-debug).
 
+[PC/AT mapping](https://www.tmk-kbd.com/tmk_keyboard/editor/unimap/?pc98_usb#456C4oOW4Kmg6biL5oKGcOOOiNeA5rWM4YaA7LCD5oCG6ICG5oiK7IG247Gw1oDtqIXmgLDviIjOgOiEuOykq+KziOCmjOi4suuSs+2Ai+qBneGZguGTi+uLhe2+iee5ve+oj+6wv+q1vui3uuGfou2+u+e5nOeCkeyWkueonOiJs+CmoOSco+exjuWjp+aOi+uUku2Tu+WQluqYluqWpuqRpuqQpuqcpuuap+aaou6Ep+qPp+qQlOShpOaepemcsOKep+aeou6PgeKPg+6PhOGKpuuPheqPhOaPhOKPgeaPh+aPgu6coeKEpeafleqcpuGcou6xpOqAp+KFp+Kdp+KDpuuVp+avoO60peaWpeaRpeaQpeaFp+aroO6EoO6PoO6QkO6YkO6WoO6CkumDpOKDoeaDp+aDoOS7o+6XhuGLguKYleaHruS4k+a0o+a6sO+jveyFpeyRou6AlOW4guOqh+Supd+p4oar5KGN7Y2F5pqz5KOI7KK76Kit4aqI7JKj6rKY6bG64ryR6LuH7oqJ66KC5ZKE6bGI6pWY7KaU6amp4qSe5KGn7oyJ6LKW5Zi66auI7p6J4YSc7amZ4aab7KWn74m54LKh5IK46aiu4ZSz7aWi6YW064mS5KKU7K+R5bKp47Sp5YKr6Z6r6Zaa76W26rWb6qeG4qiN57Kd5Zqu7pGr45Ga4LSq7rCZ6qmf6q636a2N7Jqq5I6l7Ymr55i66req7r2865+T4qa256md77uh5KGg5Zic7py74rWR7q2M5p+X4a+354yd56u35oah44Cf5LqH44+h7rOk5qC94b+P5aqT6qa25oW+45mb75un5qSR7quV54GX5bKk7ZyF5bKA4r6Q)
+
+
 ## Connection order
 Converter doesn't support hotplugging basically due to limitation of PC-9801 keyboard.
 You will have to connect keyboard with converter first, and then plug them into USB port.
