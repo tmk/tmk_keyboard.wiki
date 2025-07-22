@@ -305,6 +305,15 @@ https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-2.html
 
 
 
+# PC98-NX USB keyboard
+#### PK-KB002
+https://imgur.com/a/VDwXr2g
+
+#### PK-KB011
+https://tfmt.saleparts.top/index.php?main_page=product_info&products_id=17298
+
+
+
 # References
 - [Technical DataBook - Keyboard Protocol](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n151)
 - [Technical DataBook - Keyboard Interface](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n355)
