@@ -474,7 +474,7 @@ Blank key located between Help and F1 on Sun USB keyboard is not confirmed. Let 
 
 
 #### Keyboard Return
-`0x9E` Keyboard Return is refered in this file.
+`0x9E` Keyboard Return is refered in this file. which key?
 
 https://github.com/illumos/illumos-gate/blob/12dabefaaaccfb35350ebc99220facfd6866d6be/usr/src/cmd/loadkeys/type_6/reset#L188
 
