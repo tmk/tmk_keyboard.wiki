@@ -332,13 +332,13 @@ Key legend difference with PC-9801-106:
 |Print Screen |COPY      |
 |F11          |vf1       |
 |F12          |vf2       |
+|Num Lock     |vf3       |
+|Scroll Lock  |vf4       |
+|半角/全角     |vf5       |
 
 These keys are specific to PC-9801-116. Scan codes for them are unknown.(TODO)
 - 右CTRL
-- Num Lock
 - 右Atl
-- 半角/全角
-- Scroll Lock
 
 https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-2.html
 
