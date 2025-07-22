@@ -473,6 +473,10 @@ https://kentie.net/article/sunkbd/sun%20keys.txt
 Blank key located between Help and F1 on Sun USB keyboard is not confirmed. Let me know if you know HID usage the key uses.
 
 
+`0x9E` Keyboard Return is refered in this file.
+
+https://github.com/illumos/illumos-gate/blob/12dabefaaaccfb35350ebc99220facfd6866d6be/usr/src/cmd/loadkeys/type_6/reset#L188
+
 
 Resources
 =========
