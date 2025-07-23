@@ -1062,7 +1062,7 @@ https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527
 |￥     |5D        |BSLASH       |
 |`~ ム  |0E        |GRAVE        | 
 
-AX keyboard doesn't comform to standard code set 2 and uses ID:AB83 as other normal keyboards.
+AX keyboard doesn't comform to standard code set 2 but uses ID:AB83 as other normal keyboards.
 
 https://i.imgur.com/dhCaTfN.jpg?1
 </details>
