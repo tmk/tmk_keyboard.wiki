@@ -116,15 +116,16 @@ If you prefer graphical inteface you can try **QMK Toolbox** or **Atmel FLIP**.
 - Atmel FLIP
 
 ## Flash on Web
-https://www.tmk-kbd.com/AVRFlashOnWeb/
 
-You can flash AVR microcontroller direclty in web browser. [Keymap Editor](#tmk-keymap-editor) has this feature also.
+
+You can flash AVR microcontroller direclty in web browser at [Keymap Editor](#tmk-keymap-editor) or [here](https://www.tmk-kbd.com/AVRFlashOnWeb/).
 
 0. Turn your microcontroller into flash/programming mode by pressing button on converter/controller device
 1. Select firmware Hex file 
 2. Click 'Flash on Web' button
+3. Select your device in dialog
 
-This freature is supported only on **Chrome** and **Edge**, not on Firefox and Safari unfortunately.
+This freature is supported on Chromium-based browsers like **Google Chrome**, **Brave** or **Microsoft Edge**, not on **Firefox** and **Safari** unfortunately.
 
 Note that this support only AVR with Atmel proprietary bootloader. This is not for Arduino Leonardo and Pro Micro.
 All TMK products should be supported.
