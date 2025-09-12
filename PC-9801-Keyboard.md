@@ -368,11 +368,11 @@ https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-2.html
 https://ja.wikipedia.org/wiki/PC98-NX%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA#%E6%A6%82%E8%A6%81
 
 #### PK-KB002
-https://imgur.com/a/VDwXr2g
+- https://imgur.com/a/VDwXr2g
 
 #### PK-KB011
-https://tfmt.saleparts.top/index.php?main_page=product_info&products_id=17298
-
+- https://tfmt.saleparts.top/index.php?main_page=product_info&products_id=17298
+- https://sairama.livedoor.blog/archives/9746510.html
 
 
 # References
