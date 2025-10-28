@@ -425,6 +425,9 @@ N860-8701-T110 with DIP-SW: 00000000
 
 `\` is not registered with other than Layout 22h
 
+#### Compact 1 Keyboard DIP SW
+https://shrubbery.net/~heas/sun-feh-2_1/Systems/SSVygr/INPUT_Compact1_Keyboard.html
+
 
 USB HID usages for Sun
 ======================
