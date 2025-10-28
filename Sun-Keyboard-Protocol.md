@@ -428,6 +428,15 @@ N860-8701-T110 with DIP-SW: 00000000
 #### Compact 1 Keyboard DIP SW
 https://shrubbery.net/~heas/sun-feh-2_1/Systems/SSVygr/INPUT_Compact1_Keyboard.html
 
+#### Type-5 DIP SW
+https://shrubbery.net/~heas/sun-feh-2_1/Systems/Sun4/INPUT_Type5_Keyboard.html
+
+#### Type-5c DIP SW
+https://shrubbery.net/~heas/sun-feh-2_1/Systems/Sun4/INPUT_Type5c_Keyboard.html
+
+#### Type-4 DIP SW
+https://shrubbery.net/~heas/sun-feh-2_1/Systems/Sun4/INPUT_Type4_Keyboard.html
+
 
 USB HID usages for Sun
 ======================
