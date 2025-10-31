@@ -515,4 +515,16 @@ http://www.rosenau-ka.de/ps2sun/
 with Japanese layout support
 http://shikasan.net/sunkey/sunkey_e.html
 
+## Compact1 keyboard
+<details>
 
+### JP layout
+![](https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0106/user/d39dbdafe6be8c2afa586ed55f33af013f8b05298683a10af462f017ece31c0e/i-img1167x562-174883204552503t8wew7325.jpg)
+
+### US/UNIX layout
+![](https://cdn-ak.f.st-hatena.com/images/fotolife/k/khiker/20120716/20120716213040.jpg)
+
+### ISO layout
+![](https://deskthority.net/download/file.php?id=52432)
+
+</details>
