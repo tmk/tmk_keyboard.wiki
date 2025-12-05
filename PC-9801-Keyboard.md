@@ -94,8 +94,8 @@ PC98 host keeps RDY line high to prevent keyboard from sending data while proces
 
 PC-9801V keyboard requires RDY pulse as acknowledgement from host, it doesn't next data without this. Dboard doesn't need this.
 
-https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n359
-
+- https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n359
+- https://radioc.web.fc2.com/column/pc98bas/pc98kbdio_en.htm
 
 ## Commands
 http://www.webtech.co.jp/company/doc/undocumented_mem/io_kb.txt
