@@ -84,7 +84,7 @@ Asynchronous, Positive logic, 19200baud, Least bit first
 
 - DATA - high at idle
 - ~RDY - 0:Ready
-- ~RTY - 0:Resend
+- ~RTY - 0:Retry/Resend
 - ~RST - 0:Reset
 
 Data format: 1 start bit, 8 data bit, odd parity, 1 stop bit
