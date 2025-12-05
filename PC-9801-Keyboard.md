@@ -299,9 +299,13 @@ Not confirmed.
 
 
 # PC98 Keyboards
+Many of PC98 keyboards seem to have NKRO ability. PC-9801V, Dboard sono1 and 
+
 - PC-9801 First Gen. (DIN-8P, not Mini-DIN)
 - PC-9801 Keyboard (dark cable, without NFER)
 - PC-9801V Keyboard
+- [PC-9801C Keyboard](https://radioc.web.fc2.com/column/pc98bas/ptpc98kbdcv.htm)
+- [PC-9801R Keyboard](https://radioc.web.fc2.com/column/pc98bas/ptpc98kbdra.htm)
 - [PC-9801-106](https://support.nec-lavie.jp/support/product/data/spec/acb/95010028-1.html) - 標準キーボード
 - [PC-9801-114 KBDP03 PC-PTOS](https://imgur.com/a/3Zq7nyV) - [PC-PTOS specific keys are not supported](https://support.nec-lavie.jp/support/product/data/spec/acb/95074002-1.html) by TMK PC98-USB converter at this point.
 - PC-9801-115 文豪DPキーボード - not confirmed.
@@ -311,6 +315,7 @@ Not confirmed.
 - [NEC FC-9801-KB6](https://github.com/tmk/tmk_keyboard/issues/666)
 - PC-9801N-23 TEN KEYBOARD
 - [ELSA Notekey 106](https://github.com/tmk/tmk_keyboard/issues/715#issuecomment-1015877835)
+- EPSON PCKB4, 5, 6, 7, 8, 9, 10
 
 ## Digital Wave Dboard sono1
 - [Digital Wave Dboard sono1](https://i.imgur.com/bmZ7V8Z.jpg)
