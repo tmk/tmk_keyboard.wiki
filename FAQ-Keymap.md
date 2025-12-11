@@ -220,8 +220,7 @@ Dual-role key: https://en.wikipedia.org/wiki/Modifier_key#Dual-role_keys
 
 
 ## Eject on Mac OSX
-TMK `KC_EJCT` and `AC_EJCT` was actually 'Stop/Eject - 0xCC of Consumer Page 0x08' until 2024-03.
-Windows 10 ignores the code and Linux/Xorg recognizes but has no mapping by default.
+Just use `KC_EJCT` or `AC_EJCT`. The keycodes indicate 'Eject 0xB8 of Consumer Page 0x08' that Apple Magic Keyboard uses for Eject key.
 
 See this issue also. https://github.com/tmk/tmk_keyboard/issues/774
 
@@ -229,7 +228,10 @@ Apple Magic Keyboard Eject key is 'Eject 0xB8 of Consumer Page 0x08'. https://ve
 
 HHKB pro/pro2(PD-KB300/400) uses 'F20 - 0x6F of Keyboard Page 0x07' for its Eject key(`Fn+f`). https://github.com/tmk/tmk_keyboard/issues/250
 
-HHKB classic(PD-KB401) uses 'Eject - 0xB8 of Consumer Page 0x08'.
+while HHKB classic(PD-KB401) uses 'Eject - 0xB8 of Consumer Page 0x08'.
+
+TMK `KC_EJCT` and `AC_EJCT` was actually 'Stop/Eject 0xCC of Consumer Page 0x08' until 2024-03.
+Windows 10 ignores the codes and Linux/Xorg recognizes but has no mapping by default.
 
 
 ## What's weak_mods and real_mods in action_util.c
