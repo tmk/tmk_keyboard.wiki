@@ -82,12 +82,12 @@ Sun Type-6/7:
 |Usage_ID       |Usage_Name                         |Usage_Type |AT-101  |PC-AT |Mac    |Unix   |Desc        |
 |-              |-                                  |-          |-       |-     |-      |-      |-           |
 |00-00          |Reserved                           |           |        |      |       |       |            |
-|01             |Keyboard ErrorRollOver[1](#note-1) |Sel        | N/A    |✓     | ✓     | ✓     |84/101/104  |
-|02             |Keyboard POSTFail[1](#note-1)      |Sel        | N/A    |✓     | ✓     | ✓     |84/101/104  |
-|03             |Keyboard ErrorUndefined[1](#note-1)|Sel        | N/A    |✓     | ✓     | ✓     |84/101/104  |
-|04             |Keyboard a and A[2](#note-2)       |Sel        | 31     |✓     | ✓     | ✓     |84/101/104  |
+|01             |Keyboard ErrorRollOver<sup>[1](#note-1)</sup> |Sel        | N/A    |✓     | ✓     | ✓     |84/101/104  |
+|02             |Keyboard POSTFail<sup>[1](#note-1)</sup>      |Sel        | N/A    |✓     | ✓     | ✓     |84/101/104  |
+|03             |Keyboard ErrorUndefined<sup>[1](#note-1)</sup>|Sel        | N/A    |✓     | ✓     | ✓     |84/101/104  |
+|04             |Keyboard a and A<sup>[2](#note-2)</sup>       |Sel        | 31     |✓     | ✓     | ✓     |84/101/104  |
 |05             |Keyboard b and B                   |Sel        | 50     |✓     | ✓     | ✓     |84/101/104  |
-|06             |Keyboard c and C[2](#note-2)       |Sel        | 48     |✓     | ✓     | ✓     |84/101/104  |
+|06             |Keyboard c and C<sup>[2](#note-2)</sup>       |Sel        | 48     |✓     | ✓     | ✓     |84/101/104  |
 |07             |Keyboard d and D                   |Sel        | 33     |✓     | ✓     | ✓     |84/101/104  |
 |08             |Keyboard e and E                   |Sel        | 19     |✓     | ✓     | ✓     |84/101/104  |
 |09             |Keyboard f and F                   |Sel        | 34     |✓     | ✓     | ✓     |84/101/104  |
@@ -97,48 +97,48 @@ Sun Type-6/7:
 |0D             |Keyboard j and J                   |Sel        | 37     |✓     | ✓     | ✓     |84/101/104  |
 |0E             |Keyboard k and K                   |Sel        | 38     |✓     | ✓     | ✓     |84/101/104  |
 |0F             |Keyboard l and L                   |Sel        | 39     |✓     | ✓     | ✓     |84/101/104  |
-|10             |Keyboard m and M[2](#note-2)       |Sel        | 52     |✓     | ✓     | ✓     |84/101/104  |
+|10             |Keyboard m and M<sup>[2](#note-2)</sup>       |Sel        | 52     |✓     | ✓     | ✓     |84/101/104  |
 |11             |Keyboard n and N                   |Sel        | 51     |✓     | ✓     | ✓     |84/101/104  |
-|12             |Keyboard o and O[2](#note-2)       |Sel        | 25     |✓     | ✓     | ✓     |84/101/104  |
-|13             |Keyboard p and P[2](#note-2)       |Sel        | 26     |✓     | ✓     | ✓     |84/101/104  |
-|14             |Keyboard q and Q[2](#note-2)       |Sel        | 17     |✓     | ✓     | ✓     |84/101/104  |
+|12             |Keyboard o and O<sup>[2](#note-2)</sup>       |Sel        | 25     |✓     | ✓     | ✓     |84/101/104  |
+|13             |Keyboard p and P<sup>[2](#note-2)</sup>       |Sel        | 26     |✓     | ✓     | ✓     |84/101/104  |
+|14             |Keyboard q and Q<sup>[2](#note-2)</sup>       |Sel        | 17     |✓     | ✓     | ✓     |84/101/104  |
 |15             |Keyboard r and R                   |Sel        | 20     |✓     | ✓     | ✓     |84/101/104  |
 |16             |Keyboard s and S                   |Sel        | 32     |✓     | ✓     | ✓     |84/101/104  |
 |17             |Keyboard t and T                   |Sel        | 21     |✓     | ✓     | ✓     |84/101/104  |
 |18             |Keyboard u and U                   |Sel        | 23     |✓     | ✓     | ✓     |84/101/104  |
 |19             |Keyboard v and V                   |Sel        | 49     |✓     | ✓     | ✓     |84/101/104  |
-|1A             |Keyboard w and W[2](#note-2)       |Sel        | 18     |✓     | ✓     | ✓     |84/101/104  |
-|1B             |Keyboard x and X[2](#note-2)       |Sel        | 47     |✓     | ✓     | ✓     |84/101/104  |
-|1C             |Keyboard y and Y[2](#note-2)       |Sel        | 22     |✓     | ✓     | ✓     |84/101/104  |
-|1D             |Keyboard z and Z[2](#note-2)       |Sel        | 46     |✓     | ✓     | ✓     |84/101/104  |
-|1E             |Keyboard 1 and ![2](#note-2)       |Sel        | 2      |✓     | ✓     | ✓     |84/101/104  |
-|1F             |Keyboard 2 and @[2](#note-2)       |Sel        | 3      |✓     | ✓     | ✓     |84/101/104  |
-|20             |Keyboard 3 and #[2](#note-2)       |Sel        | 4      |✓     | ✓     | ✓     |84/101/104  |
-|21             |Keyboard 4 and $[2](#note-2)       |Sel        | 5      |✓     | ✓     | ✓     |84/101/104  |
-|22             |Keyboard 5 and %[2](#note-2)       |Sel        | 6      |✓     | ✓     | ✓     |84/101/104  |
-|23             |Keyboard 6 and ∧[2](#note-2)       |Sel        | 7      |✓     | ✓     | ✓     |84/101/104  |
-|24             |Keyboard 7 and &[2](#note-2)       |Sel        | 8      |✓     | ✓     | ✓     |84/101/104  |
-|25             |Keyboard 8 and *[2](#note-2)       |Sel        | 9      |✓     | ✓     | ✓     |84/101/104  |
-|26             |Keyboard 9 and ([2](#note-2)       |Sel        | 10     |✓     | ✓     | ✓     |84/101/104  |
-|27             |Keyboard 0 and )[2](#note-2)       |Sel        | 11     |✓     | ✓     | ✓     |84/101/104  |
-|28             |Keyboard Return (ENTER)[3](#note-3)|Sel        | 43     |✓     | ✓     | ✓     |84/101/104  |
+|1A             |Keyboard w and W<sup>[2](#note-2)</sup>       |Sel        | 18     |✓     | ✓     | ✓     |84/101/104  |
+|1B             |Keyboard x and X<sup>[2](#note-2)</sup>       |Sel        | 47     |✓     | ✓     | ✓     |84/101/104  |
+|1C             |Keyboard y and Y<sup>[2](#note-2)</sup>       |Sel        | 22     |✓     | ✓     | ✓     |84/101/104  |
+|1D             |Keyboard z and Z<sup>[2](#note-2)</sup>       |Sel        | 46     |✓     | ✓     | ✓     |84/101/104  |
+|1E             |Keyboard 1 and !<sup>[2](#note-2)</sup>       |Sel        | 2      |✓     | ✓     | ✓     |84/101/104  |
+|1F             |Keyboard 2 and @<sup>[2](#note-2)</sup>       |Sel        | 3      |✓     | ✓     | ✓     |84/101/104  |
+|20             |Keyboard 3 and #<sup>[2](#note-2)</sup>       |Sel        | 4      |✓     | ✓     | ✓     |84/101/104  |
+|21             |Keyboard 4 and $<sup>[2](#note-2)</sup>       |Sel        | 5      |✓     | ✓     | ✓     |84/101/104  |
+|22             |Keyboard 5 and %<sup>[2](#note-2)</sup>       |Sel        | 6      |✓     | ✓     | ✓     |84/101/104  |
+|23             |Keyboard 6 and ∧<sup>[2](#note-2)</sup>       |Sel        | 7      |✓     | ✓     | ✓     |84/101/104  |
+|24             |Keyboard 7 and &<sup>[2](#note-2)</sup>       |Sel        | 8      |✓     | ✓     | ✓     |84/101/104  |
+|25             |Keyboard 8 and *<sup>[2](#note-2)</sup>       |Sel        | 9      |✓     | ✓     | ✓     |84/101/104  |
+|26             |Keyboard 9 and (<sup>[2](#note-2)</sup>       |Sel        | 10     |✓     | ✓     | ✓     |84/101/104  |
+|27             |Keyboard 0 and )<sup>[2](#note-2)</sup>       |Sel        | 11     |✓     | ✓     | ✓     |84/101/104  |
+|28             |Keyboard Return (ENTER)<sup>[3](#note-3)</sup>|Sel        | 43     |✓     | ✓     | ✓     |84/101/104  |
 |29             |Keyboard ESCAPE                    |Sel        | 110    |✓     | ✓     | ✓     |84/101/104  |
-|2A             |Keyboard DELETE (Backspace)[4](#note-4)|Sel        | 15     |✓     | ✓     | ✓     |84/101/104  |
+|2A             |Keyboard DELETE (Backspace)<sup>[4](#note-4)</sup>|Sel        | 15     |✓     | ✓     | ✓     |84/101/104  |
 |2B             |Keyboard Tab                       |Sel        | 16     |✓     | ✓     | ✓     |84/101/104  |
 |2C             |Keyboard Spacebar                  |Sel        | 61     |✓     | ✓     | ✓     |84/101/104  |
 |2D             |Keyboard - and (underscore)[2]     |Sel        | 12     |✓     | ✓     | ✓     |84/101/104  |
-|2E             |Keyboard = and +[2](#note-2)       |Sel        | 13     |✓     | ✓     | ✓     |84/101/104  |
-|2F             |Keyboard [ and {[2](#note-2)       |Sel        | 27     |✓     | ✓     | ✓     |84/101/104  |
-|30             |Keyboard ] and }[2](#note-2)       |Sel        | 28     |✓     | ✓     | ✓     |84/101/104  |
+|2E             |Keyboard = and +<sup>[2](#note-2)</sup>       |Sel        | 13     |✓     | ✓     | ✓     |84/101/104  |
+|2F             |Keyboard [ and {<sup>[2](#note-2)</sup>       |Sel        | 27     |✓     | ✓     | ✓     |84/101/104  |
+|30             |Keyboard ] and }<sup>[2](#note-2)</sup>       |Sel        | 28     |✓     | ✓     | ✓     |84/101/104  |
 |31             |Keyboard \and \|                   |Sel        | 29     |✓     | ✓     | ✓     |84/101/104  |
-|32             |Keyboard Non-US # and ˜[5](#note-5)|Sel        | 42     |✓     | ✓     | ✓     |84/101/104  |
-|33             |Keyboard ; and :[2](#note-2)       |Sel        | 40     |✓     | ✓     | ✓     |84/101/104  |
-|34             |Keyboard ‘ and “[2](#note-2)       |Sel        | 41     |✓     | ✓     | ✓     |84/101/104  |
-|35             |Keyboard Grave Accent and Tilde[2](#note-2)|Sel        | 1      |✓     | ✓     | ✓     |84/101/104  |
-|36             |Keyboard , and <[2](#note-2)       |Sel        | 53     |✓     | ✓     | ✓     |84/101/104  |
-|37             |Keyboard . and >[2](#note-2)       |Sel        | 54     |✓     | ✓     | ✓     |84/101/104  |
-|38             |Keyboard / and ?[2](#note-2)       |Sel        | 55     |✓     | ✓     | ✓     |84/101/104  |
-|39             |Keyboard Caps Lock[6](#note-6)     |Sel        | 30     |✓     | ✓     | ✓     |84/101/104  |
+|32             |Keyboard Non-US # and ˜<sup>[5](#note-5)</sup>|Sel        | 42     |✓     | ✓     | ✓     |84/101/104  |
+|33             |Keyboard ; and :<sup>[2](#note-2)</sup>       |Sel        | 40     |✓     | ✓     | ✓     |84/101/104  |
+|34             |Keyboard ‘ and “<sup>[2](#note-2)</sup>       |Sel        | 41     |✓     | ✓     | ✓     |84/101/104  |
+|35             |Keyboard Grave Accent and Tilde<sup>[2](#note-2)</sup>|Sel        | 1      |✓     | ✓     | ✓     |84/101/104  |
+|36             |Keyboard , and <<sup>[2](#note-2)</sup>       |Sel        | 53     |✓     | ✓     | ✓     |84/101/104  |
+|37             |Keyboard . and ><sup>[2](#note-2)</sup>       |Sel        | 54     |✓     | ✓     | ✓     |84/101/104  |
+|38             |Keyboard / and ?<sup>[2](#note-2)</sup>       |Sel        | 55     |✓     | ✓     | ✓     |84/101/104  |
+|39             |Keyboard Caps Lock<sup>[6](#note-6)</sup>     |Sel        | 30     |✓     | ✓     | ✓     |84/101/104  |
 |3A             |Keyboard F1                        |Sel        | 112    |✓     | ✓     | ✓     |84/101/104  |
 |3B             |Keyboard F2                        |Sel        | 113    |✓     | ✓     | ✓     |84/101/104  |
 |3C             |Keyboard F3                        |Sel        | 114    |✓     | ✓     | ✓     |84/101/104  |
@@ -151,25 +151,25 @@ Sun Type-6/7:
 |43             |Keyboard F10                       |Sel        | 121    |✓     | ✓     | ✓     |84/101/104  |
 |44             |Keyboard F11                       |Sel        | 122    |✓     | ✓     | ✓     |84/101/104  |
 |45             |Keyboard F12                       |Sel        | 123    |✓     | ✓     | ✓     |84/101/104  |
-|46             |Keyboard PrintScreen[7](#note-7)   |Sel        | 124    |✓     | ✓     | ✓     |84/101/104  |
-|47             |Keyboard Scroll Lock[6](#note-6)   |Sel        | 125    |✓     | ✓     | ✓     |84/101/104  |
-|48             |Keyboard Pause[7](#note-7)         |Sel        | 126    |✓     | ✓     | ✓     |84/101/104  |
-|49             |Keyboard Insert[7](#note-7)        |Sel        | 75     |✓     | ✓     | ✓     |84/101/104  |
+|46             |Keyboard PrintScreen<sup>[7](#note-7)</sup>   |Sel        | 124    |✓     | ✓     | ✓     |84/101/104  |
+|47             |Keyboard Scroll Lock<sup>[6](#note-6)</sup>   |Sel        | 125    |✓     | ✓     | ✓     |84/101/104  |
+|48             |Keyboard Pause<sup>[7](#note-7)</sup>         |Sel        | 126    |✓     | ✓     | ✓     |84/101/104  |
+|49             |Keyboard Insert<sup>[7](#note-7)</sup>        |Sel        | 75     |✓     | ✓     | ✓     |84/101/104  |
 |4A             |Keyboard Home[7]                   |Sel        | 80     |✓     | ✓     | ✓     |84/101/104  |
-|4B             |Keyboard PageUp[7](#note-7)        |Sel        | 85     |✓     | ✓     | ✓     |84/101/104  |
-|4C             |Keyboard Delete Forward[7](#note-7),[8](#note-8)|Sel        | 76     |✓     | ✓     | ✓     |84/101/104  |
-|4D             |Keyboard End[7](#note-7)           |Sel        | 81     |✓     | ✓     | ✓     |84/101/104  |
-|4E             |Keyboard PageDown[7](#note-7)      |Sel        | 86     |✓     | ✓     | ✓     |84/101/104  |
-|4F             |Keyboard RightArrow[7](#note-7)    |Sel        | 89     |✓     | ✓     | ✓     |84/101/104  |
-|50             |Keyboard LeftArrow[7](#note-7)     |Sel        | 79     |✓     | ✓     | ✓     |84/101/104  |
-|51             |Keyboard DownArrow[7](#note-7)     |Sel        | 84     |✓     | ✓     | ✓     |84/101/104  |
-|52             |Keyboard UpArrow[7](#note-7)       |Sel        | 83     |✓     | ✓     | ✓     |84/101/104  |
-|53             |Keypad Num Lock and Clear[6](#note-6)|Sel        | 90     |✓     | ✓     | ✓     |84/101/104  |
-|54             |Keypad /[7](#note-7)               |Sel        | 95     |✓     | ✓     | ✓     |84/101/104  |
+|4B             |Keyboard PageUp<sup>[7](#note-7)</sup>        |Sel        | 85     |✓     | ✓     | ✓     |84/101/104  |
+|4C             |Keyboard Delete Forward<sup>[7](#note-7)</sup>,<sup>[8](#note-8)</sup>|Sel        | 76     |✓     | ✓     | ✓     |84/101/104  |
+|4D             |Keyboard End<sup>[7](#note-7)</sup>           |Sel        | 81     |✓     | ✓     | ✓     |84/101/104  |
+|4E             |Keyboard PageDown<sup>[7](#note-7)</sup>      |Sel        | 86     |✓     | ✓     | ✓     |84/101/104  |
+|4F             |Keyboard RightArrow<sup>[7](#note-7)</sup>    |Sel        | 89     |✓     | ✓     | ✓     |84/101/104  |
+|50             |Keyboard LeftArrow<sup>[7](#note-7)</sup>     |Sel        | 79     |✓     | ✓     | ✓     |84/101/104  |
+|51             |Keyboard DownArrow<sup>[7](#note-7)</sup>     |Sel        | 84     |✓     | ✓     | ✓     |84/101/104  |
+|52             |Keyboard UpArrow<sup>[7](#note-7)</sup>       |Sel        | 83     |✓     | ✓     | ✓     |84/101/104  |
+|53             |Keypad Num Lock and Clear<sup>[6](#note-6)</sup>|Sel        | 90     |✓     | ✓     | ✓     |84/101/104  |
+|54             |Keypad /<sup>[7](#note-7)</sup>               |Sel        | 95     |✓     | ✓     | ✓     |84/101/104  |
 |55             |Keypad *                           |Sel        | 100    |✓     | ✓     | ✓     |84/101/104  |
 |56             |Keypad -                           |Sel        | 105    |✓     | ✓     | ✓     |84/101/104  |
 |57             |Keypad +                           |Sel        | 106    |✓     | ✓     | ✓     |84/101/104  |
-|58             |Keypad ENTER[3](#note-3)           |Sel        | 108    |✓     | ✓     | ✓     |84/101/104  |
+|58             |Keypad ENTER<sup>[3](#note-3)</sup>           |Sel        | 108    |✓     | ✓     | ✓     |84/101/104  |
 |59             |Keypad 1 and End                   |Sel        | 93     |✓     | ✓     | ✓     |84/101/104  |
 |5A             |Keypad 2 and Down Arrow            |Sel        | 98     |✓     | ✓     | ✓     |84/101/104  |
 |5B             |Keypad 3 and PageDn                |Sel        | 103    |✓     | ✓     | ✓     |84/101/104  |
@@ -181,9 +181,9 @@ Sun Type-6/7:
 |61             |Keypad 9 and PageUp                |Sel        | 101    |✓     | ✓     | ✓     |84/101/104  |
 |62             |Keypad 0 and Insert                |Sel        | 99     |✓     | ✓     | ✓     |84/101/104  |
 |63             |Keypad . and Delete                |Sel        | 104    |✓     | ✓     | ✓     |84/101/104  |
-|64             |Keyboard Non-US \and \|[9](#note-9),[10](#note-10)|Sel        | 45     |✓     | ✓     | ✓     |84/101/104  |
-|65             |Keyboard Application[11](#note-11) |Sel        | 129    |✓     |       | ✓     |104         |
-|66             |Keyboard Power[1](#note-1)        |Sel        |        |      | ✓     | ✓     |            |
+|64             |Keyboard Non-US \and \|<sup>[9](#note-9)</sup>,<sup>[10](#note-10)</sup>|Sel        | 45     |✓     | ✓     | ✓     |84/101/104  |
+|65             |Keyboard Application<sup>[11](#note-11)</sup> |Sel        | 129    |✓     |       | ✓     |104         |
+|66             |Keyboard Power<sup>[1](#note-1)</sup>        |Sel        |        |      | ✓     | ✓     |            |
 |67             |Keypad =                           |Sel        |        |      | ✓     |       |            |
 |68             |Keyboard F13                       |Sel        |        |      | ✓     |       |            |
 |69             |Keyboard F14                       |Sel        |        |      | ✓     |       |            |
@@ -211,31 +211,31 @@ Sun Type-6/7:
 |7F             |Keyboard Mute                      |Sel        |        |      |       | ✓     |            |
 |80             |Keyboard Volume Up                 |Sel        |        |      |       | ✓     |            |
 |81             |Keyboard Volume Down               |Sel        |        |      |       | ✓     |            |
-|82             |Keyboard Locking Caps Lock[12](#note-12)|Sel        |        |      |       | ✓     |            |
-|83             |Keyboard Locking Num Lock[12](#note-12)|Sel        |        |      |       | ✓     |            |
-|84             |Keyboard Locking Scroll Lock[12](#note-12)|Sel        |        |      |       | ✓     |            |
-|85             |Keypad Comma[13](#note-13)         |Sel        | 107    |      |       |       |            |
-|86             |Keypad Equal Sign[14](#note-14)    |Sel        |        |      |       | ✓     |            |
-|87             |Keyboard International1[15](#note-15),[16](#note-16)|Sel        | 56     |      |       |       |ろ          |
-|88             |Keyboard International2[17](#note-17)|Sel        | 72     |      |       |       |かたかな        |
-|89             |Keyboard International3[18](#note-18)|Sel        | 14     |      |       |       |￥         |
-|8A             |Keyboard International4[19](#note-19)|Sel        | 71     |      |       |       |変換  XFER(PC98)       |
-|8B             |Keyboard International5[20](#note-20)|Sel        | 70     |      |       |       |無変換 NFER(PC98)     |
-|8C             |Keyboard International6[21](#note-21)|Sel        |        |      |       |       |Keypad ,(PC98)            |
-|8D             |Keyboard International7[22](#note-22)|Sel        |        |      |       |       |            |
-|8E             |Keyboard International8[23](#note-23)|Sel        |        |      |       |       |            |
-|8F             |Keyboard International9[23](#note-23)|Sel        |        |      |       |       |            |
-|90             |Keyboard LANG1[24](#note-24)       |Sel        |        |      |       |       |Hangul/English, かな(Mac)|
-|91             |Keyboard LANG2[25](#note-25)       |Sel        |        |      |       |       |Hanja conversion, 英数(Mac)|
-|92             |Keyboard LANG3[26](#note-26)       |Sel        |        |      |       |       |            |
-|93             |Keyboard LANG4[27](#note-27)       |Sel        |        |      |       |       |            |
-|94             |Keyboard LANG5[28](#note-28)       |Sel        |        |      |       |       |            |
-|95             |Keyboard LANG6[29](#note-29)       |Sel        |        |      |       |       |            |
-|96             |Keyboard LANG7[29](#note-29)       |Sel        |        |      |       |       |            |
-|97             |Keyboard LANG8[29](#note-29)       |Sel        |        |      |       |       |            |
-|98             |Keyboard LANG9[29](#note-29)       |Sel        |        |      |       |       |            |
-|99             |Keyboard Alternate Erase[30](#note-30)|Sel        |        |      |       |       |            |
-|9A             |Keyboard SysReq/Attention[7](#note-7)|Sel        |        |      |       |       |            |
+|82             |Keyboard Locking Caps Lock<sup>[12](#note-12)</sup>|Sel        |        |      |       | ✓     |            |
+|83             |Keyboard Locking Num Lock<sup>[12](#note-12)</sup>|Sel        |        |      |       | ✓     |            |
+|84             |Keyboard Locking Scroll Lock<sup>[12](#note-12)</sup>|Sel        |        |      |       | ✓     |            |
+|85             |Keypad Comma<sup>[13](#note-13)</sup>         |Sel        | 107    |      |       |       |            |
+|86             |Keypad Equal Sign<sup>[14](#note-14)</sup>    |Sel        |        |      |       | ✓     |            |
+|87             |Keyboard International1<sup>[15](#note-15)</sup>,<sup>[16](#note-16)</sup>|Sel        | 56     |      |       |       |ろ          |
+|88             |Keyboard International2<sup>[17](#note-17)</sup>|Sel        | 72     |      |       |       |かたかな        |
+|89             |Keyboard International3<sup>[18](#note-18)</sup>|Sel        | 14     |      |       |       |￥         |
+|8A             |Keyboard International4<sup>[19](#note-19)</sup>|Sel        | 71     |      |       |       |変換  XFER(PC98)       |
+|8B             |Keyboard International5<sup>[20](#note-20)</sup>|Sel        | 70     |      |       |       |無変換 NFER(PC98)     |
+|8C             |Keyboard International6<sup>[21](#note-21)</sup>|Sel        |        |      |       |       |Keypad ,(PC98)            |
+|8D             |Keyboard International7<sup>[22](#note-22)</sup>|Sel        |        |      |       |       |            |
+|8E             |Keyboard International8<sup>[23](#note-23)</sup>|Sel        |        |      |       |       |            |
+|8F             |Keyboard International9<sup>[23](#note-23)</sup>|Sel        |        |      |       |       |            |
+|90             |Keyboard LANG1<sup>[24](#note-24)</sup>       |Sel        |        |      |       |       |Hangul/English, かな(Mac)|
+|91             |Keyboard LANG2<sup>[25](#note-25)</sup>       |Sel        |        |      |       |       |Hanja conversion, 英数(Mac)|
+|92             |Keyboard LANG3<sup>[26](#note-26)</sup>       |Sel        |        |      |       |       |            |
+|93             |Keyboard LANG4<sup>[27](#note-27)</sup>       |Sel        |        |      |       |       |            |
+|94             |Keyboard LANG5<sup>[28](#note-28)</sup>       |Sel        |        |      |       |       |            |
+|95             |Keyboard LANG6<sup>[29](#note-29)</sup>       |Sel        |        |      |       |       |            |
+|96             |Keyboard LANG7<sup>[29](#note-29)</sup>       |Sel        |        |      |       |       |            |
+|97             |Keyboard LANG8<sup>[29](#note-29)</sup>       |Sel        |        |      |       |       |            |
+|98             |Keyboard LANG9<sup>[29](#note-29)</sup>       |Sel        |        |      |       |       |            |
+|99             |Keyboard Alternate Erase<sup>[30](#note-30)</sup>|Sel        |        |      |       |       |            |
+|9A             |Keyboard SysReq/Attention<sup>[7](#note-7)</sup>|Sel        |        |      |       |       |            |
 |9B             |Keyboard Cancel                    |Sel        |        |      |       |       |            |
 |9C             |Keyboard Clear                     |Sel        |        |      |       |       |            |
 |9D             |Keyboard Prior                     |Sel        |        |      |       |       |            |
@@ -249,10 +249,10 @@ Sun Type-6/7:
 |A5-AF          |Reserved                           |           |        |      |       |       |            |
 |B0             |Keypad 00                          |Sel        |        |      |       |       |            |
 |B1             |Keypad 000                         |Sel        |        |      |       |       |            |
-|B2             |Thousands Separator[31](#note-31)  |Sel        |        |      |       |       |            |
-|B3             |Decimal Separator[31](#note-31)    |Sel        |        |      |       |       |            |
-|B4             |Currency Unit[32](#note-32)        |Sel        |        |      |       |       |            |
-|B5             |Currency Sub-unit[32](#note-32)    |Sel        |        |      |       |       |            |
+|B2             |Thousands Separator<sup>[31](#note-31)</sup>  |Sel        |        |      |       |       |            |
+|B3             |Decimal Separator<sup>[31](#note-31)</sup>    |Sel        |        |      |       |       |            |
+|B4             |Currency Unit<sup>[32](#note-32)</sup>        |Sel        |        |      |       |       |            |
+|B5             |Currency Sub-unit<sup>[32](#note-32)</sup>    |Sel        |        |      |       |       |            |
 |B6             |Keypad (                           |Sel        |        |      |       |       |            |
 |B7             |Keypad )                           |Sel        |        |      |       |       |            |
 |B8             |Keypad {                           |Sel        |        |      |       |       |            |
@@ -297,11 +297,11 @@ Sun Type-6/7:
 |E0             |Keyboard LeftControl               |DV         | 58     |✓     | ✓     | ✓     |84/101/104  |
 |E1             |Keyboard LeftShift                 |DV         | 44     |✓     | ✓     | ✓     |84/101/104  |
 |E2             |Keyboard LeftAlt                   |DV         | 60     |✓     | ✓     | ✓     |84/101/104  |
-|E3             |Keyboard Left GUI[11](#note-11),[33](#note-33)|DV         | 127    |✓     | ✓     | ✓     |104         |
+|E3             |Keyboard Left GUI<sup>[11](#note-11)</sup>,<sup>[33](#note-33)</sup>|DV         | 127    |✓     | ✓     | ✓     |104         |
 |E4             |Keyboard RightControl              |DV         | 64     |✓     | ✓     | ✓     |101/104     |
 |E5             |Keyboard RightShift                |DV         | 57     |✓     | ✓     | ✓     |84/101/104  |
 |E6             |Keyboard RightAlt                  |DV         | 62     |✓     | ✓     | ✓     |101/104     |
-|E7             |Keyboard Right GUI[11](#note-11),[34](#note-34)|DV         | 128    |✓     | ✓     | ✓     |104         |
+|E7             |Keyboard Right GUI<sup>[11](#note-11)</sup>,<sup>[34](#note-34)</sup>|DV         | 128    |✓     | ✓     | ✓     |104         |
 |E8-FFFF        |Reserved                           |           |        |      |       |       |            |
 
 
@@ -470,3 +470,4 @@ Button mapping on major OS:
 |06         |Button 6                       |button 10(???)                 |???            |           |
 |07         |Button 7                       |button 11(???)                 |???            |           |
 |08         |Button 8                       |button 12(???)                 |???            |           |
+
