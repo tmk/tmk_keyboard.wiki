@@ -410,6 +410,9 @@ Windowing environment key, examples are Microsoft®RIGHT WIN key, Macintosh®RIG
 
 ![](https://i.imgur.com/VB6gJQN.png)
 
+## TMK keycode symbols
+https://github.com/tmk/tmk_keyboard/wiki/Keycode
+
 ## Japanese keys
 |Key|USB HID Usage| TMK name |
 |-|-|-|
