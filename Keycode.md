@@ -2,7 +2,7 @@ Keycode Symbol Table
 ====================
 Keycodes are defined in source code file [`tmk_core/common/keycode.h`](https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/common/keycode.h).
 
-Range of 04-A4 and E0-E7 are identical to HID Usage of [Keyboard/Keypad Page(0x07)](https://usb.org/sites/default/files/hut1_22.pdf). TMK specific keycodes are defined outside of the range to support special actions.
+Range of 04-A4 and E0-E7 are identical to HID Usage of [Keyboard/Keypad Page(0x07)](https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Usage-Table#keyboard-keypad-page-0x07). TMK specific keycodes are defined outside of the range to support special actions.
 
 
 
