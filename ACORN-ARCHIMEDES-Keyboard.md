@@ -199,6 +199,15 @@ debounce period is 20 ms minimum.
 Confirmed that SW1/2/3 on A300 keyboard with TMK converter. Proper key data appeared when the pins were pulled down with 1K ohm resistor. 2023-10-25
 
 
+# Keyboard Rollover
+A3000 Technical Reference Manual says:
+> Eight keys have N key roll over. The operating
+system is responsible for implementing two-key
+rollover, therefore the keyboard controller transmits all
+key changes (when enabled).
+
+[A300? keyboard](https://imgur.com/a/1DNHK9C) with red function keys has N-key rollover(NKRO) feature.
+
 
 # Resources
 - Acorn Manuals
