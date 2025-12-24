@@ -206,7 +206,7 @@ system is responsible for implementing two-key
 rollover, therefore the keyboard controller transmits all
 key changes (when enabled).
 
-[A300? keyboard](https://imgur.com/a/1DNHK9C) with red function keys has N-key rollover(NKRO) feature.
+[A300](https://chrisacorns.computinghistory.org.uk/32bit_UpgradesA2G/Acorn_A300_Keyboard.html) [keyboard](https://imgur.com/a/1DNHK9C) with red function keys has full N-key rollover(NKRO) feature.
 
 
 # Resources
@@ -216,8 +216,11 @@ https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Manuals.html
 - Bitsavers
 https://bitsavers.org/pdf/acorn/
 
-- Photos
+- Photos of my keyboard
 https://imgur.com/a/1DNHK9C
 
 - Archimedes to PS/2 adapter
 https://stardot.org.uk/forums/viewtopic.php?t=9334
+
+- A300 keyboard
+https://chrisacorns.computinghistory.org.uk/32bit_UpgradesA2G/Acorn_A300_Keyboard.html
