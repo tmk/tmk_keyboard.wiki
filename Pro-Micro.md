@@ -5,8 +5,6 @@ Sparkfun is really reliable company and have made great contribution to hobby el
 
 They have good documentation for troubleshooting.
 
-https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/all#troubleshooting-and-faq
-
 https://learn.sparkfun.com/tutorials/qwiic-pro-micro-usb-c-atmega32u4-hookup-guide/all#troubleshooting-and-faq
 
 You can support by getting Pro Micro from them, instead of clone manufacturers.
