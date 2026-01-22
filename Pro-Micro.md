@@ -9,7 +9,9 @@ https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/all#troubles
 
 You can support by getting Pro Micro from them, instead of clone manufacturers.
 
-https://www.sparkfun.com/products/12640
+Original: https://www.sparkfun.com/products/12640
+
+USB-C: https://www.sparkfun.com/products/15795
 
 
 
@@ -107,6 +109,8 @@ Note that ATmega32u4 pinout **PD0, PD1 and PB6** are maked on Pro Micro PCB as *
 Schematic
 =========
 ![](https://i.imgur.com/hXHxz8X.png)
+
+[SparkFun USB-C](https://cdn.sparkfun.com/assets/4/4/f/2/a/Qwiic_Pro_Micro_V2_0_USB_C_Schematic.pdf)
 
 cf. [Teensy 2.0 schematic](https://github.com/tmk/tmk_keyboard/wiki/PJRC-Teensy-2.0#teensy-20)
 
