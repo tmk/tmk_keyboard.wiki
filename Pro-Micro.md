@@ -85,7 +85,7 @@ With J1 solder bridge
 Type-C
 ======
 Some of clones seem to be not fully compatible to Type-C port. They don't have required resiters on CC pins for some reason.
-Use Type-A port with Type-C to Type-A cable, instead.
+Try Type-A port using Type-C to Type-A cable.
 
 https://www.reddit.com/r/UsbCHardware/comments/17maa3b/noob_confused_over_placing_51k_resistor/
 
