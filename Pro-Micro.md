@@ -89,7 +89,10 @@ You may not draw current enough from Type-C port for some applications.
 
 **Instead of Type-C port, try Type-A port using Type-C to Type-A cable for those faulty clones.**
 
+<img width="480" alt="image" src="https://github.com/user-attachments/assets/94f4f688-479b-499e-9eb4-1e13030f0aa1" />
+
 https://www.reddit.com/r/UsbCHardware/comments/17maa3b/noob_confused_over_placing_51k_resistor/
+
 
 Pinout
 ======
