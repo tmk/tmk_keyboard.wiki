@@ -82,10 +82,12 @@ With J1 solder bridge
 |IBM 122-key Model F|4.73|4.60|
 
 
-Type-C
-======
-Some of clones seem to be not fully compatible to Type-C port. They don't have required resiters on CC pins for some reason.
-Try Type-A port using Type-C to Type-A cable.
+Type-C clones
+=============
+Some of USB-C clones seem to be not fully compatible to Type-C port. They don't have required resiters on CC pins for some reason.
+You may not draw current enough from Type-C port for some applications.
+
+**Try Type-A port using Type-C to Type-A cable.**
 
 https://www.reddit.com/r/UsbCHardware/comments/17maa3b/noob_confused_over_placing_51k_resistor/
 
