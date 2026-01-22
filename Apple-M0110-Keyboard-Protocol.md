@@ -313,6 +313,7 @@ Protocol:
 
 Connector:
 - Page 20 of Tech Info for 128K/512K
+- Amphenol Modular Jack 66010-004LF https://www.amphenol-cs.com/product/66010004lf.html
 
 Signaling:
 - http://www.kbdbabel.org/signaling/kbd_signaling_mac.png
