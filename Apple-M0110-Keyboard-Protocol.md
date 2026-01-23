@@ -1,16 +1,16 @@
+For Macintosh 128k/512k/Plus
+
 # Pinouts
 ```
-Mac 128k/512k/Plus Keyboard pinout
-.---------, 
-| 1 2 3 4 | 1 GND
-|         | 2 Clock
-|         | 3 Data
-`---___---' 4 5V
-from front of connector
+Keyboard side     Macintosh side
+.---------,       .___---___.      1 GND
+| 1 2 3 4 |       |         |      2 Clock
+|         |       |         |      3 Data
+|         |       | 4 3 2 1 |      4 5V
+`---___---'       `---------'
+from front of socket
 ```
 ![](http://www.kbdbabel.org/conn/kbd_connector_macplus.png)
-
-
 
 
 
