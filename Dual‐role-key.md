@@ -13,7 +13,7 @@
 - keydouble[X11](https://github.com/baskerville/keydouble)
 - tmk firmware Tapping[AVR] (https://github.com/tmk/tmk_keyboard/blob/master/doc/keymap.md#4-tapping)
 - evdev-spacefn[X11/evdev] (http://www.ljosa.com/~ljosa/software/spacefn-xorg/ https://geekhack.org/index.php?topic=51069.msg2540818#msg2540818)
-
+- SpaceFn[MAC] (https://github.com/ljosa/spacefn-mac?tab=readme-ov-file#how-it-works)
 
 ## Matias half keyboard
 - [One-Handed Touch-Typing on a QWERTY Keyboard, Edgar Matias 1996](http://edgarmatias.com/papers/hci96/)
