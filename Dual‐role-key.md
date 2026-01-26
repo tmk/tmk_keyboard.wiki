@@ -2,6 +2,7 @@
 - forum thread    https://geekhack.org/index.php?topic=41685.0
 - https://en.wikipedia.org/wiki/Modifier_key#Dual-role_keys
 
+
 ## Implementations
 - TouchCursor [WIN] (http://touchcursor.sourceforge.net/)
 - xcape[X11] (https://github.com/alols/xcape)
