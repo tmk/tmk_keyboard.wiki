@@ -1,5 +1,7 @@
-
-
+# one-handed keyboard
+- https://abilitynet.org.uk/factsheet/keyboard-single-handed-use
+- https://en.wikipedia.org/wiki/One-hand_typing
+- https://en.wikipedia.org/wiki/Dvorak_keyboard_layout#One-handed_versions
 
 
 
