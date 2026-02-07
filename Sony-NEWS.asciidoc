@@ -30,6 +30,8 @@ Target microcontroller is Atmel ATMega32U2 by default but porting this project t
 = Keyboard
 
 == Connector Pinouts
+Its connecotr is D-sub 9pin(DE-9) with M2.6 threads instead of common UNC #4-40.
+
 image::https://i.imgur.com/hJn4sDC.png[,600]
 
 ----
