@@ -106,7 +106,7 @@ for ARM Cortex-M:
 # Flash firmware
 
 
-If you are using TMK keymap editor you can use 'Flash on Web'. This would be effortless in most cases.
+If you are using TMK keymap editor you can use **Flash on Web**. This would be effortless in most cases.
 
 If you are familiar with command line interface **dfu-programmer** is recommended. Newer version of **avrdude** can be used also.
 
