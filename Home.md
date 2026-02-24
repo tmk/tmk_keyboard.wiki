@@ -104,12 +104,17 @@ for ARM Cortex-M:
 
 
 # Flash firmware
-To flash firmware you can use one of following tools.
+
+
+If you are using TMK keymap editor you can use 'Flash on Web'. This would be effortless in most cases.
 
 If you are familiar with command line interface **dfu-programmer** is recommended. Newer version of **avrdude** can be used also.
 
 If you prefer graphical inteface you can try **QMK Toolbox** or **Atmel FLIP**.
 
+To flash firmware you can use one of following methods:
+
+- Flash on Web
 - dfu-programmer
 - avrdude
 - QMK Toolbox
