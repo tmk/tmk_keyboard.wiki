@@ -8,7 +8,9 @@ Keyboard Interface:
 - http://amigadev.elowar.com/read/ADCD_2.1/Hardware_Manual_guide/node0173.html
 
 Code:
+- https://github.com/jklof/amigakb
 - https://github.com/tkoecker/amigakb
+- https://github.com/MMcM/qmk_firmware/tree/mmcm-working/keyboards/converter/amiga
 
 ## Scan Codes
 https://archive.org/details/amiga-hardware-reference-manual-3rd-edition/page/254/mode/1up?view=theater
