@@ -75,8 +75,6 @@ Mini-DIN-6P female socket from the front:
 https://allpinouts.org/pinouts/connectors/input_device/keyboard-amiga-6-pin/
 
 
-## Resource and Project
-- https://github.com/tkoecker/amigakb
 
 
 # SGI Keyboard
