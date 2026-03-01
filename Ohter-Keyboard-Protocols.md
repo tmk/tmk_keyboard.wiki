@@ -53,7 +53,7 @@ https://androidarts.com/Amiga/A500top.jpg
 
                                                                                                  
 ## Pinouts
-compatible to IBM PC AT and PS/2
+Amiga connector is compatible to IBM PC AT and PS/2 electrically.
 
 | model | connector|
 | - | - |
