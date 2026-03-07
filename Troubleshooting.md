@@ -1,3 +1,15 @@
+# Default firmware
+First, try prebuilt default firmware without any changes.
+
+You can get it from Keymap Editor, just do not edit keymap.
+
+- https://www.tmk-kbd.com/tmk_keyboard/editor/
+
+It is also located at github repository under coverter/<name>/binary/ or keyboard/<name>/binary/ folder.
+ 
+- https://github.com/tmk/tmk_keyboard
+
+
 # USB cable
 First, check if your cable is all right or just try other cable. 
 
