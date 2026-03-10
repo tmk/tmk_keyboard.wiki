@@ -326,7 +326,7 @@ Mouse is plugged into keyboard and host queries to keyboard for mouse data.
 ##### NeXT Computer Keyboard to USB HID with CircuitPython: https://learn.adafruit.com/next-computer-keyboard-to-usb-hid-with-circuitpython
 
 ## Keyboard Interface
-- NeXT Computer(N1000) have non-ADB interface on Display(N4000).
+- [NeXTcube(N1000)](https://www.computinghistory.org.uk/det/196/next-cube-n1000/) have non-ADB interface on MegaPixel Display(N4000).
 - NeXTcube(N1000A) seems to have non-ADB interface on Display(N4000A).
 - NeXTstation seems to have ADB interface on SoundBox and Display. 
 - NeXTstation Turbo(N1100)
