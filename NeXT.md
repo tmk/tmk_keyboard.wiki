@@ -88,7 +88,7 @@ Response to QUERY_KEYBOARD command
         g: R-Alt
 
 #### Key only event
-0x0KK, 0x080
+0x0KK, 0x080 (KK: keycode)
 
 Key with no modifiers
 
@@ -97,7 +97,7 @@ Key with no modifiers
           S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
 
 #### Key event with modifiers
-0x0KK, 0x0MM
+0x0KK, 0x0MM (KK: keycode, MM: mods)
 
 Note that modifiers state is not changed(h=1)
 
@@ -106,7 +106,7 @@ Note that modifiers state is not changed(h=1)
           S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
 
 #### Modifiers only event
-0x080, 0x0MM
+0x080, 0x0MM (MM: mods)
 
 No other key is pressed
 
