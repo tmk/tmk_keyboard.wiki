@@ -141,7 +141,7 @@ Response to QUERY_MOUSE command
         \_/_______________\_/ \_/_______________\_/
          S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
 
-          L: Left Button        R: Right Button
+          L: Left Button        R: Right Button     (0 when button is depressed)
           0-6: X-movement       0-6: Y-movement
 
 This [code](https://github.com/jepler/Adafruit_Learning_System_Guides/commit/b5807737bd60602d3198fcb0036e7e565c785a4b#diff-f9ee1b496e8a8f431e21f57ce1608cc633102c0ad296750d57ec6d3982d0acbdR175-R178
