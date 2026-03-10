@@ -1,5 +1,5 @@
 # NeXT Keyboard Converter
-With this converter you can use [NeXT non-ADB Keyboard](https://web.archive.org/web/20240202041001/https://deskthority.net/wiki/NeXT_non-ADB) on modern computer with USB ports.
+With this converter you can use [NeXT non-ADB Keyboard](https://web.archive.org/web/20240202041001/https://deskthority.net/wiki/NeXT_non-ADB) on modern computer with USB port.
 
 For [NeXT ADB Keyboard](https://web.archive.org/web/20240201173720/https://deskthority.net/wiki/NeXT_ADB) see [TMK ADB Converter](https://github.com/tmk/tmk_keyboard/wiki/Apple-Desktop-Bus), instead.
 
