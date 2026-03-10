@@ -323,20 +323,21 @@ Mouse is plugged into keyboard and host queries to keyboard for mouse data.
 ##### NeXT Keyboard: https://deskthority.net/wiki/NeXT
 
 ## Projects
-##### NeXT Computer Keyboard to USB HID with CircuitPython: https://learn.adafruit.com/next-computer-keyboard-to-usb-hid-with-circuitpython
+- NeXT Computer Keyboard to USB HID with CircuitPython: https://learn.adafruit.com/next-computer-keyboard-to-usb-hid-with-circuitpython
 
-## Computer
+## NeXT Computer
 - [NeXTcube(N1000)](https://www.computinghistory.org.uk/det/196/next-cube-n1000/) have **non-ADB interface** on MegaPixel Display(N4000).
-- NeXTcube(N1000A) seems to have **non-ADB interface** on Display(N4000A).
-- NeXTstation seems to have **ADB interface** on SoundBox and Display. 
+- NeXTcube(N1000A) have **non-ADB interface** on Display(N4000A).
+
+NeXTstation have **ADB interface** on SoundBox and Display. 
 - NeXTstation Turbo(N1100)
 - NeXTstation Turbo Color(N1200)
 - SoundBox(N4004)
 
-- https://www.okqubit.net/machines/next.html
 
-## MegaPixel Display
-- https://apple.fandom.com/wiki/NeXT_MegaPixel_Display
+### MegaPixel Display
+https://apple.fandom.com/wiki/NeXT_MegaPixel_Display
+
 - N4000 17-inch 1120x832 monochrome
 - N4000A 17-inch 1120x832 monochrome
 - N4001 17-inch color
