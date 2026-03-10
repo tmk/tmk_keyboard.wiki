@@ -323,7 +323,8 @@ Mouse is plugged into keyboard and host queries to keyboard for mouse data.
 ##### NeXT Keyboard: https://deskthority.net/wiki/NeXT
 
 ## Projects
-- NeXT Computer Keyboard to USB HID with CircuitPython: https://learn.adafruit.com/next-computer-keyboard-to-usb-hid-with-circuitpython
+- [adafruit NeXT Computer Keyboard to USB HID with CircuitPython](https://learn.adafruit.com/next-computer-keyboard-to-usb-hid-with-circuitpython)
+- [spenczar usb-next](https://github.com/spenczar/usb-next/)
 
 ## NeXT Computer
 - [NeXTcube(N1000)](https://www.computinghistory.org.uk/det/196/next-cube-n1000/) have **non-ADB interface** on MegaPixel Display(N4000).
