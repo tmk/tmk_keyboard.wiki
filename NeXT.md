@@ -115,7 +115,7 @@ No other key is pressed
          S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
 
 #### Modifiers with key pressed
-0x0KK, 0x0MM
+0x0KK, 0x0MM (KK: keycode, MM: mods)
 
 when modifiers is changed with a key already pressed
 
@@ -124,7 +124,7 @@ when modifiers is changed with a key already pressed
           S 0 1 2 3 4 5 6 F x T S a b c d e f g h x T
 
 #### Modifiers with keycode released
-0x0KK, 0x0MM
+0x0KK, 0x0MM (KK: keycode, MM: mods)
 
 when modifiers is changed with a key released. This cannot seem to be happened.
 
