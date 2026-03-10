@@ -141,7 +141,7 @@ Response to QUERY_MOUSE command
         \_/_______________\_/ \_/_______________\_/
          S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
 
-          L: Left Button        R: Right Button     (0 when button is depressed)
+          L: Left Button        R: Right Button  (0 when button is depressed)
           0-6: X-movement       0-6: Y-movement
 
 This [code](https://github.com/jepler/Adafruit_Learning_System_Guides/commit/b5807737bd60602d3198fcb0036e7e565c785a4b#diff-f9ee1b496e8a8f431e21f57ce1608cc633102c0ad296750d57ec6d3982d0acbdR175-R178
@@ -151,7 +151,7 @@ This [code](https://github.com/jepler/Adafruit_Learning_System_Guides/commit/b58
 
 
 #### MOUSE button event
-0x10l, 0x00r
+0x00l, 0x00r
 
 without no movement
 
@@ -160,7 +160,7 @@ without no movement
          S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
 
 #### MOUSE move event
-0x1xx, 0x0yy
+0x0XXl, 0x0YYr
 
 with button state being retained
 
@@ -169,7 +169,7 @@ with button state being retained
          S L 0 1 2 3 4 5 6 x T S R 0 1 2 3 4 5 6 x T
 
 #### MOUSE two buttons depressed with no movement
-0x000, 0x000
+0x00l, 0x00r
 
 Note that this is just difrent from no event at 'x' bit.
 
