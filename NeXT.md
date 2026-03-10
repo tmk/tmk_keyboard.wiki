@@ -52,7 +52,7 @@ Some UART engines and libraries have 9-bit data and/or address bit support. You 
 Confirmed that on 'SET_LED' command interval between first and second byte can be prolonged. This also indicates the command is consisted of two 9-bit data, not one long bit sequence.
 
 - https://github.com/RishiGupta12/SerialPundit/blob/master/applications/9-bit-data.md
-- https://assets.maxlinear.com/web/documents/dan200_040709.pdf
+- https://www.maxlinear.com/appnote/dan200_040709.pdf
 
 
 ## Responses
