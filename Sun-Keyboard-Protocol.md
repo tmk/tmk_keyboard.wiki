@@ -529,3 +529,6 @@ https://sammlungen.uni-goettingen.de/objekt/record_kuniweb_1295083/
 ![](https://i.imgur.com/pdHRVcY.jpeg)
 
 </details>
+
+## Type-6
+https://wiki.themk.org/index.php/Sun_Type_6
