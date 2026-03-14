@@ -499,10 +499,10 @@ https://archive.org/details/bitsavers_sunsparcSPationVer11999_166667/
 ## Sun keyboard to USB Converter
 http://kentie.net/article/sunkbd/page2.htm
 
-## Type 3
+## Type-3
 https://web.archive.org/web/20190815152626/blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
 
-## CTCSP SHORT TYPE KEYBOARD(Type 5)
+## CTCSP SHORT TYPE KEYBOARD(Type-5)
 http://imgur.com/a/QIv6p
 
 ## suniversal
