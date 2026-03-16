@@ -516,6 +516,7 @@ with Japanese layout support
 http://shikasan.net/sunkey/sunkey_e.html
 
 ## Compact1 keyboard
+Confirmed Comapct1 works with TMK converter.(2025-10)
 <details>
 
 ### JP layout
@@ -531,4 +532,6 @@ https://sammlungen.uni-goettingen.de/objekt/record_kuniweb_1295083/
 </details>
 
 ## Type-6
+Type-6(non-USB) seems to be equivalent to Type-5 from perspective of converter.
+
 https://wiki.themk.org/index.php/Sun_Type_6
