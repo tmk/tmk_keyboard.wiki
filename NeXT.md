@@ -292,7 +292,8 @@ NeXT keyboard has socket for mouse on its back. NeXT mouse is a kind of bus mous
 
 ![](https://i.imgur.com/31IXT1b.png?1)
 
-- http://www.nextcomputers.org/NeXTfiles/Docs/Hardware/replacement_non-adb__mouse.pdf
+- [replacement_non-adb__mouse.pdf
+](https://web.archive.org/web/20210328232010/https://www.nextcomputers.org/NeXTfiles/Docs/Hardware/replacement_non-adb__mouse.pdf)
 
 Mouse is plugged into keyboard and host queries to keyboard for mouse data.
 
