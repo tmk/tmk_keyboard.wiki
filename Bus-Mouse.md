@@ -16,6 +16,41 @@
 |2|1|1|
 |3|1|0|
 
+
+## Quadrature output code
+
+```
+    // Quadrature output
+    static const uint8_t mode = 1;      // steps per count  x4:1, x2:2, x1:4
+    static uint8_t state_x = 0;         // state: 0-3 { 00, 01, 11, 10 }
+    static uint8_t state_y = 0;
+    uint8_t dir_x = (x > 0) ? 1 : -1;   // 0: clockwise, 1: counter-clockwise
+    uint8_t dir_y = (y > 0) ? 1 : -1;
+    uint16_t step_x = (x > 0) ? x : -x;
+    uint16_t step_y = (y > 0) ? y : -y;
+    for (uint16_t i = 0; i < step_x * mode; i++) {
+        for (uint8_t j = 0; j < mode; j++) {
+            state_x = (state_x + dir_x + 4) % 4;
+            int q = state_x ^ (state_x >> 1);
+            PORTB = (PORTB & 0xF3) | ((q & 0x3) << 2);
+            wait_us(60);
+        }
+    }
+    for (uint16_t i = 0; i < step_y * mode; i++) {
+        for (uint8_t j = 0; j < mode; j++) {
+            state_y = (state_y + dir_y + 4) % 4;
+            int q = state_y ^ (state_y >> 1);
+            PORTB = (PORTB & 0xFC) | (q & 0x3);
+            wait_us(60);
+        }
+    }
+    //if (buttons & MOUSE_BTN1) PORTB |=  (1<<4); else PORTB &= ~(1<<4);
+    if (buttons & MOUSE_BTN1) PORTB &= ~(1<<4); else PORTB |= (1<<4);
+    if (buttons & MOUSE_BTN2) PORTB &= ~(1<<5); else PORTB |= (1<<5);
+    if (buttons & MOUSE_BTN3) PORTB &= ~(1<<6); else PORTB |= (1<<6);
+    if (buttons & MOUSE_BTN4) PORTB &= ~(1<<7); else PORTB |= (1<<7);
+```
+
 # Pinout
 ### Mini-DIN-9P
 ### Mini-DIN-8P
