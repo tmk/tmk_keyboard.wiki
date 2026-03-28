@@ -20,6 +20,9 @@
 ## Quadrature output code
 
 ```
+    // X:PB0,PB1  Y:PB2,PB3  B1:PB4  B2:PB5  B3:PB6
+    DDRB |= (1<<6) | (1<<5) | (1<<4) | (1<<3) | (1<<2) | (1<<1) | (1<<0);
+
     // Quadrature output
     static const uint8_t mode = 1;      // steps per count  x4:1, x2:2, x1:4
     static uint8_t state_x = 0;         // state: 0-3 { 00, 01, 11, 10 }
