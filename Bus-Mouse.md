@@ -68,7 +68,8 @@
 https://radioc.web.fc2.com/column/pc98bas/pc98kbdmouse_en.htm
 #### DE-9
 ```
-.-----------,   1 5V        6 LEFT
+PC-9801 mouse DE-9 plug/male
+,-----------.   1 5V        6 LEFT
 \ 1 2 3 4 5 /   2 XA        7 NC
  \ 6 7 8 9 /    3 XB        8 RIGHT
   `-------'     4 YA        9 GND
@@ -76,7 +77,14 @@ https://radioc.web.fc2.com/column/pc98bas/pc98kbdmouse_en.htm
 
 ```
 #### Mini-DIN-9P
-
+```
+PC-9801 mouse Mini-DIN-9P plug/male
+   ,-___-.      1 5V        6 LEFT
+  / 7 8 9 \     2 XA        7 NC   
+ | 3 4 5 6 |    3 XB        8 RIGHT
+  \  1 2  /     4 YA        9 GND
+   `-----'      5 YB
+```
 
 
 ### Atari
@@ -84,7 +92,8 @@ https://radioc.web.fc2.com/column/pc98bas/pc98kbdmouse_en.htm
 ### M0100
 #### DE-9
 ```
-.-----------,   1 GND       6 NC
+M0100 mouse DE-9 plug/male
+,-----------.   1 GND       6 NC
 \ 1 2 3 4 5 /   2 5V        7 BTN
  \ 6 7 8 9 /    3 GND       8 Y
   `-------'     4 X         9 Y
