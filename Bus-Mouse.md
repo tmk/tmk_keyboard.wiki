@@ -63,6 +63,15 @@ https://web.archive.org/web/20250115003301/https://deskthority.net/wiki/Bus_mous
 
 # Computer
 ### NeXT
+```
+NeXT mouse Mini-DIN-8P plug/male
+   ,-___-.      1 5V        6 RIGHT
+  / 6 7 8 \     2 XA        7 LEFT  
+ | 3 4   5 |    3 XB        8 GND
+  \  1 2  /     4 YA
+   `-----'      5 YB
+```
+
 ### Acorn Archimedes
 
 
@@ -91,7 +100,7 @@ PC-9801 mouse Mini-DIN-9P plug/male
 
 ### Atari
 
-### M0100
+### Apple M0100
 ```
 M0100 mouse DE-9 plug/male
 ,-----------.   1 GND       6 NC
