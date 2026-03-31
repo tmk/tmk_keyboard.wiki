@@ -107,8 +107,6 @@ PC-9801 mouse Mini-DIN-9P plug/male
 ```
 
 
-### Atari
-
 ### Apple M0100
 ```
 M0100 mouse DE-9 plug/male
@@ -118,3 +116,26 @@ M0100 mouse DE-9 plug/male
   `-------'     4 X         9 Y
                 5 X
 ```
+
+### Atari
+https://wiki.techtangents.net/wiki/Atari_520ST#Game_Controller_Support
+```
+Atari ST mouse DE-9 plug/female
+,-----------.   1 X         6 LEFT
+\ 5 4 3 2 1 /   2 X         7 5V  
+ \ 9 8 7 6 /    3 Y         8 GND
+  `-------'     4 Y         9 RIGHT
+                5 MIDDLE
+```
+
+### Amiga
+https://allpinouts.org/pinouts/connectors/input_device/mouse-joystick-amiga-9-pin/
+```
+Amiga mouse DE-9 plug/female
+,-----------.   1 V         6 LEFT
+\ 5 4 3 2 1 /   2 H         7 5V
+ \ 9 8 7 6 /    3 VQ        8 GND
+  `-------'     4 HQ        9 RIGHT
+                5 MIDDLE
+```
+
