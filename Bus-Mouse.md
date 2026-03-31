@@ -55,6 +55,8 @@
 ```
 
 # Pinout
+https://web.archive.org/web/20250115003301/https://deskthority.net/wiki/Bus_mouse#9-pin_mini-DIN
+
 ### Mini-DIN-9P
 ### Mini-DIN-8P
 ### DE-9
@@ -66,7 +68,7 @@
 
 ### NEC PC-9801
 https://radioc.web.fc2.com/column/pc98bas/pc98kbdmouse_en.htm
-#### DE-9
+
 ```
 PC-9801 mouse DE-9 plug/male
 ,-----------.   1 5V        6 LEFT
@@ -76,7 +78,7 @@ PC-9801 mouse DE-9 plug/male
                 5 YB
 
 ```
-#### Mini-DIN-9P
+
 ```
 PC-9801 mouse Mini-DIN-9P plug/male
    ,-___-.      1 5V        6 LEFT
@@ -90,7 +92,6 @@ PC-9801 mouse Mini-DIN-9P plug/male
 ### Atari
 
 ### M0100
-#### DE-9
 ```
 M0100 mouse DE-9 plug/male
 ,-----------.   1 GND       6 NC
