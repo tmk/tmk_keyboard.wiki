@@ -62,5 +62,31 @@
 # Computer
 ### NeXT
 ### Acorn Archimedes
-### NEC PC-98
+
+
+### NEC PC-9801
+https://radioc.web.fc2.com/column/pc98bas/pc98kbdmouse_en.htm
+#### DE-9
+```
+.-----------,   1 5V        6 LEFT
+\ 1 2 3 4 5 /   2 XA        7 NC
+ \ 6 7 8 9 /    3 XB        8 RIGHT
+  `-------'     4 YA        9 GND
+                5 YB
+
+```
+#### Mini-DIN-9P
+
+
+
 ### Atari
+
+### M0100
+#### DE-9
+```
+.-----------,   1 GND       6 NC
+\ 1 2 3 4 5 /   2 5V        7 BTN
+ \ 6 7 8 9 /    3 GND       8 Y
+  `-------'     4 X         9 Y
+                5 X
+```
