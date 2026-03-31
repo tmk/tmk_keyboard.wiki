@@ -138,5 +138,5 @@ Amiga mouse DE-9 plug/female
 ```
 
 # Resources
-## SmallyMouse2 – Universal USB to Quadrature Mouse Adapter
+## SmallyMouse2
 https://www.waitingforfriday.com/?p=827
