@@ -57,12 +57,10 @@
 # Pinout
 https://web.archive.org/web/20250115003301/https://deskthority.net/wiki/Bus_mouse#9-pin_mini-DIN
 
-### Mini-DIN-9P
-### Mini-DIN-8P
-### DE-9
+https://www.waitingforfriday.com/?p=827#Example_cables
 
-# Computer
-### NeXT
+
+## NeXT
 https://github.com/tmk/tmk_keyboard/wiki/NeXT#mouse-pinouts
 ```
 NeXT mouse Mini-DIN-8P plug/male
@@ -73,7 +71,7 @@ NeXT mouse Mini-DIN-8P plug/male
    `-----'      5 YB
 ```
 
-### Acorn Archimedes
+## Acorn Archimedes
 https://github.com/tmk/tmk_keyboard/wiki/ACORN-ARCHIMEDES-Keyboard#mouse
 ```
 Archimedes mouse Mini-DIN-9P plug/male
@@ -84,7 +82,7 @@ Archimedes mouse Mini-DIN-9P plug/male
    `-----'      5 XA
 ```
 
-### NEC PC-9801
+## NEC PC-9801
 https://radioc.web.fc2.com/column/pc98bas/pc98kbdmouse_en.htm
 
 ```
@@ -107,7 +105,7 @@ PC-9801 mouse Mini-DIN-9P plug/male
 ```
 
 
-### Apple M0100
+## Apple M0100
 ```
 M0100 mouse DE-9 plug/male
 ,-----------.   1 GND       6 NC
@@ -117,7 +115,7 @@ M0100 mouse DE-9 plug/male
                 5 X
 ```
 
-### Atari
+## Atari
 https://wiki.techtangents.net/wiki/Atari_520ST#Game_Controller_Support
 ```
 Atari ST mouse DE-9 plug/female
@@ -128,7 +126,7 @@ Atari ST mouse DE-9 plug/female
                 5 MIDDLE
 ```
 
-### Amiga
+## Amiga
 https://allpinouts.org/pinouts/connectors/input_device/mouse-joystick-amiga-9-pin/
 ```
 Amiga mouse DE-9 plug/female
@@ -139,3 +137,6 @@ Amiga mouse DE-9 plug/female
                 5 MIDDLE
 ```
 
+# Resources
+## SmallyMouse2 – Universal USB to Quadrature Mouse Adapter
+https://www.waitingforfriday.com/?p=827
