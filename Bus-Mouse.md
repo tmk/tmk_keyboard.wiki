@@ -63,6 +63,7 @@ https://web.archive.org/web/20250115003301/https://deskthority.net/wiki/Bus_mous
 
 # Computer
 ### NeXT
+https://github.com/tmk/tmk_keyboard/wiki/NeXT#mouse-pinouts
 ```
 NeXT mouse Mini-DIN-8P plug/male
    ,-___-.      1 5V        6 RIGHT
@@ -73,7 +74,15 @@ NeXT mouse Mini-DIN-8P plug/male
 ```
 
 ### Acorn Archimedes
-
+https://github.com/tmk/tmk_keyboard/wiki/ACORN-ARCHIMEDES-Keyboard#mouse
+```
+Archimedes mouse Mini-DIN-9P plug/male
+   ,-___-.      1 XB        6 5V
+  / 7 8 9 \     2 LEFT      7 YB
+ | 3 4 5 6 |    3 MIDDLE    8 RIGHT
+  \  1 2  /     4 GND       9 YA 
+   `-----'      5 XA
+```
 
 ### NEC PC-9801
 https://radioc.web.fc2.com/column/pc98bas/pc98kbdmouse_en.htm
