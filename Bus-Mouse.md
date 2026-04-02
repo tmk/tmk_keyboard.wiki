@@ -94,7 +94,7 @@ https://github.com/tmk/tmk_keyboard/wiki/ACORN-ARCHIMEDES-Keyboard#mouse
 ```
 Archimedes mouse Mini-DIN-9P plug/male
    ,-___-.      1 XB        6 5V
-  / 7 8 9 \     2 LEFT      7 YB
+  / 7  89 \     2 LEFT      7 YB
  | 3 4 5 6 |    3 MIDDLE    8 RIGHT
   \  1 2  /     4 GND       9 YA 
    `-----'      5 XA
