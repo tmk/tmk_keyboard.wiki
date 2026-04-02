@@ -59,6 +59,24 @@ https://web.archive.org/web/20250115003301/https://deskthority.net/wiki/Bus_mous
 
 https://www.waitingforfriday.com/?p=827#Example_cables
 
+## Microsoft
+https://en.wikipedia.org/wiki/Bus_mouse
+```
+Microsoft mouse Mini-DIN-9P plug/male
+   ,-___-.      1 5V        6 Button1
+  / 7  89 \     2 XA        7 Button3
+ | 3 4 5 6 |    3 XB        8 Button2
+  \  1 2  /     4 YA        9 GND 
+   `-----'      5 YB
+```
+```
+Microsoft mouse DE-9 plug/male
+,-----------.   1 5V        6 Button1
+\ 1 2 3 4 5 /   2 XA        7 NC
+ \ 6 7 8 9 /    3 XB        8 Button2
+  `-------'     4 YA        9 GND
+                5 YB
+```
 
 ## NeXT
 https://github.com/tmk/tmk_keyboard/wiki/NeXT#mouse-pinouts
@@ -98,7 +116,7 @@ PC-9801 mouse DE-9 plug/male
 ```
 PC-9801 mouse Mini-DIN-9P plug/male
    ,-___-.      1 5V        6 LEFT
-  / 7 8 9 \     2 XA        7 NC   
+  / 7  89 \     2 XA        7 NC   
  | 3 4 5 6 |    3 XB        8 RIGHT
   \  1 2  /     4 YA        9 GND
    `-----'      5 YB
