@@ -1068,7 +1068,13 @@ https://i.imgur.com/dhCaTfN.jpg?1
 </details>
 
 
-### TI BUSINESS-PRO Professinal Computer
+### Texas Instruments TI BUSINESS-PRO Professinal Computer
+https://bitsavers.org/pdf/ti/professional/2241092-0001_Business-Pro_Professional_Computer_Hardware_Technical_Reference_Apr86.pdf
+
+- Keyboard ID: None(just reply with 0xFA)
+
+This is based on AT 84-key but exteded with lots of TI specific keys. This was designed before IBM enhanced keyboard probably and scan codes of those keys were not defined by IBM yet.
+
 <details><summary>Open</summary>
 
 ```
@@ -1103,7 +1109,20 @@ https://i.imgur.com/dhCaTfN.jpg?1
 * not exist on AT84-key
 ^ 0x02 is translated into F7(0x41 of CS1) on i8042 keyboard controller. AT84-key uses 0x83 for F7.
 ```
-https://bitsavers.org/pdf/ti/professional/2241092-0001_Business-Pro_Professional_Computer_Hardware_Technical_Reference_Apr86.pdf
+
+#### Key click Volume
+|Command|Hex Value|
+|-|-|
+|Set Key click Volume|EC|
+
+|Bit|key click volume|
+|-|-|
+|00|Key click off|
+|01|Low key click volume|
+|10|Medium key click volume|
+|11|High key click volume|
+
+
 
 </details>
 
