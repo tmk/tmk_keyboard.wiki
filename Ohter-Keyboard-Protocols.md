@@ -1,3 +1,41 @@
+# TIPC Texas Instruments Professional Computer
+Note that differences between this and TIBPC Texas Instruments Business-PRO Professional Computer. TIBPC is compatible with IBM PC/AT while TIPC is not.
+
+## TIPC Keyboard
+It is supplied with 12V on power line. It has phone-type coiled cord.
+
+pinouts:
+- 12V
+- Ground
+- Test request
+- Data to keyboard(305 baud)
+- Data to system(2440 baud)
+- Shield
+
+Data lines are TTL level UART. It is 2440 baud from keyboard and 300 baud from system.
+
+P.3-5
+
+> At power-up, the system unit transmits a request
+for a keyboard test. The keyboard initiates the
+self-test and sends a status to the system unit of
+OK or Not OK. 
+
+p.3-17
+- https://www.bitsavers.org/pdf/ti/professional/2223200-001_TIPC_Maintenance_Handbook_020183.pdf
+
+- https://telcontar.net/KBK/KAref/Texas_Instruments_2230528-0001/
+
+## TIBPC Keyboard
+It seems to be compatible with both TPIC and PC/AT. But how?
+
+> The BUSINESS-PRO keyboard provides both TI Professional Computer
+(TIPC) and IBM Personal Computer AT (PC-AT) capabilities. This
+easy-to-use keyboard includes the following advanced design
+features
+
+- p.4-1 of 
+https://bitsavers.org/pdf/ti/professional/2241092-0001_Business-Pro_Professional_Computer_Hardware_Technical_Reference_Apr86.pdf
 
 
 # AMIGA Keyboard
