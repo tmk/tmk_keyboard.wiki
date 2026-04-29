@@ -24,6 +24,8 @@ OK or Not OK.
 p.3-17
 - https://www.bitsavers.org/pdf/ti/professional/2223200-001_TIPC_Maintenance_Handbook_020183.pdf
 
+
+- https://deskthority.net/viewtopic.php?f=64&t=19112
 - https://telcontar.net/KBK/KAref/Texas_Instruments_2230528-0001/
 
 ## TIBPC Keyboard
