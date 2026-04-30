@@ -1,5 +1,5 @@
 # TIPC Texas Instruments Professional Computer
-Note that differences between this and TIBPC Texas Instruments Business-PRO Professional Computer. TIBPC is compatible with IBM PC/AT while TIPC is not.
+Note differences between TIPC and TIBPC(Texas Instruments Business-PRO Professional Computer). TIBPC is compatible with IBM PC/AT while TIPC is not.
 
 ## TIPC Keyboard
 It is supplied with 12V on power line. It has phone-type coiled cord.
