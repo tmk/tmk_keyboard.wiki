@@ -1972,6 +1972,9 @@ https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850761559
 
 
 ## Translation to Set 1 of i8042
+
+<details><summary>Open</summary>
+
 ```
 |SC|00|01|02|03|04|05|06|07|08|09|0a|0b|0c|0d|0e|0f|
 |--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
@@ -1992,6 +1995,8 @@ https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850761559
 |e0|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 |f0|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 ```
+</details>
+
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#ss10.3
 
 Translation table is found at 0x0300 and 0x017F of keyboard controller 8042 ROM on IBM 5170(1983).
