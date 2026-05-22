@@ -32,7 +32,7 @@ Signal Capture prints signal data in text format on [`hid_listen`](https://githu
 ```
 
 ### Convert into VCD format
-Capture records need to be convertered into [Value Change Dump(VCD)](https://en.wikipedia.org/wiki/Value_change_dump) format using [capture2vcd.py](capture2vcdpy) script to see signal.
+Capture records need to be convertered into [Value Change Dump(VCD)](https://en.wikipedia.org/wiki/Value_change_dump) format using [capture2vcd.py](#capture2vcdpy) script to see signal.
 
 You need to install [pyvcd](https://github.com/westerndigitalcorporation/pyvcd) before using the script.
 
