@@ -7,9 +7,9 @@ This can be used by users who don't have such equipments to see signal of their 
 
 'Signal Capture' firmwares code is available for converters listed below.
 
-- IBMPC converter: https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/ibmpc_usb
-
-- PC98 converter: https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/pc98_usb
+- for TMK IBMPC converter: https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/ibmpc_usb
+- for TMK PC98 converter: https://github.com/tmk/tmk_keyboard/tree/signal_capture/converter/pc98_usb
+- for TMK ADB converter: Not available
 
 ## Prebuilt firmware
 Download proper firmware `*_capture_*.hex` for your converter.
