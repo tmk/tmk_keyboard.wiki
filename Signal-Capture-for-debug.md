@@ -32,7 +32,7 @@ Signal Capture prints signal data in text format on [`hid_listen`](https://githu
 ```
 
 ### Convert into VCD format
-Capture records need to be convertered into [Value Change Dump(VCD)](https://en.wikipedia.org/wiki/Value_change_dump) format using [capture2vcd.py](#capture2vcdpy) script to see signal.
+Capture records need to be convertered into [Value Change Dump(VCD)](https://en.wikipedia.org/wiki/Value_change_dump) format using [capture2vcd.py](#capture2vcdpy) script to see signal. The script is located at tmk_core/tool/ in repository.
 
 You need to install [pyvcd](https://github.com/westerndigitalcorporation/pyvcd) before using the script.
 
@@ -79,6 +79,7 @@ Captured data are stored in ring buffer at AVR SRAM(0x100-2FF) temporarily and t
 #   this indicates time elapsed:    256 * 1000h(4096), around 1sec
 ```
 ### capture2vcd.py
+[tmk_core/tool/capture2vcd.py](https://github.com/tmk/tmk_keyboard/blob/signal_capture/tmk_core/tool/capture2vcd.py)
 ```
 #!/usr/bin/python3
 # -*- Mode: Python; coding: utf-8; indent-tabs-mode: nil; tab-width: 4 -*-
