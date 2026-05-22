@@ -644,9 +644,9 @@ https://www.seasip.info/VintagePC/ibm_1501105.html
 </details>
 
 ### Table of Code Set 1
+From [Microsoft Scan Code Table](#translation-to-hid-usages-of-microsoft)
+
 <details><summary>Open</summary>
-
-
 | Key Name | Make Code (Hex) | Break Code (Hex) |
 | :--- | :--- | :--- |
 | A | `1E` | `9E` |
@@ -841,6 +841,157 @@ Scan Code Set 2:
 ^: ISO hash key uses identical scancode 5D to US backslash.
 51, 63, 68, 6A, 6D: Hidden keys in IBM model M [6]
 ```
+### Table of Code Set 2
+From [Microsoft Scan Code Table](#translation-to-hid-usages-of-microsoft)
+
+<details><summary>Open</summary>
+
+| Key Name | Make Code (Hex) | Break Code (Hex) |
+| :--- | :--- | :--- |
+| A | `1C` | `F0 1C` |
+| B | `32` | `F0 32` |
+| C | `21` | `F0 21` |
+| D | `23` | `F0 23` |
+| E | `24` | `F0 24` |
+| F | `2B` | `F0 2B` |
+| G | `34` | `F0 34` |
+| H | `33` | `F0 33` |
+| I | `43` | `F0 43` |
+| J | `3B` | `F0 3B` |
+| K | `42` | `F0 42` |
+| L | `4B` | `F0 4B` |
+| M | `3A` | `F0 3A` |
+| N | `31` | `F0 31` |
+| O | `44` | `F0 44` |
+| P | `4D` | `F0 4D` |
+| Q | `15` | `F0 15` |
+| R | `2D` | `F0 2D` |
+| S | `1B` | `F0 1B` |
+| T | `2C` | `F0 2C` |
+| U | `3C` | `F0 3C` |
+| V | `2A` | `F0 2A` |
+| W | `1D` | `F0 1D` |
+| X | `22` | `F0 22` |
+| Y | `35` | `F0 35` |
+| Z | `1A` | `F0 1A` |
+| 1 | `16` | `F0 16` |
+| 2 | `1E` | `F0 1E` |
+| 3 | `26` | `F0 26` |
+| 4 | `25` | `F0 25` |
+| 5 | `2E` | `F0 2E` |
+| 6 | `36` | `F0 36` |
+| 7 | `3D` | `F0 3D` |
+| 8 | `3E` | `F0 3E` |
+| 9 | `46` | `F0 46` |
+| 0 | `45` | `F0 45` |
+| Enter | `5A` | `F0 5A` |
+| Escape | `76` | `F0 76` |
+| Backspace | `66` | `F0 66` |
+| Tab | `0D` | `F0 0D` |
+| Spacebar | `29` | `F0 29` |
+| - | `4E` | `F0 4E` |
+| = | `55` | `F0 55` |
+| [ | `54` | `F0 54` |
+| ] | `5B` | `F0 5B` |
+| \ | `5D` | `F0 5D` |
+| ; | `4C` | `F0 4C` |
+| ' | `52` | `F0 52` |
+| ` | `0E` | `F0 0E` |
+| , | `41` | `F0 41` |
+| . | `49` | `F0 49` |
+| / | `4A` | `F0 4A` |
+| CapsLock | `58` | `F0 58` |
+| F1 | `05` | `F0 05` |
+| F2 | `06` | `F0 06` |
+| F3 | `04` | `F0 04` |
+| F4 | `0C` | `F0 0C` |
+| F5 | `03` | `F0 03` |
+| F6 | `0B` | `F0 0B` |
+| F7 | `83` | `F0 83` |
+| F8 | `0A` | `F0 0A` |
+| F9 | `01` | `F0 01` |
+| F10 | `09` | `F0 09` |
+| F11 | `78` | `F0 78` |
+| F12 | `07` | `F0 07` |
+| F13 | `08` | `F0 08` |
+| F14 | `10` | `F0 10` |
+| F15 | `18` | `F0 18` |
+| F16 | `20` | `F0 20` |
+| F17 | `28` | `F0 28` |
+| F18 | `30` | `F0 30` |
+| F19 | `38` | `F0 38` |
+| F20 | `40` | `F0 40` |
+| F21 | `48` | `F0 48` |
+| F22 | `50` | `F0 50` |
+| F23 | `57` | `F0 57` |
+| F24 | `5F` | `F0 5F` |
+| PrintScreen | `E0 12 E0 7C` | `E0 F0 7C E0 F0 12` |
+| ScrollLock | `7E` | `F0 7E` |
+| Pause | `E1 14 77 E1 F0 14 F0 77` | None |
+| Insert | `E0 70` | `E0 F0 70` |
+| Home | `E0 6C` | `E0 F0 6C` |
+| PageUp | `E0 7D` | `E0 F0 7D` |
+| Delete | `E0 71` | `E0 F0 71` |
+| End | `E0 69` | `E0 F0 69` |
+| PageDown | `E0 7A` | `E0 F0 7A` |
+| RightArrow | `E0 74` | `E0 F0 74` |
+| LeftArrow | `E0 6B` | `E0 F0 6B` |
+| DownArrow | `E0 72` | `E0 F0 72` |
+| UpArrow | `E0 75` | `E0 F0 75` |
+| NumLock | `76` | `F0 76` |
+| Keypad / | `E0 4A` | `E0 F0 4A` |
+| Keypad * | `7C` | `F0 7C` |
+| Keypad - | `7B` | `F0 7B` |
+| Keypad + | `79` | `F0 79` |
+| Keypad Enter | `E0 5A` | `E0 F0 5A` |
+| Keypad 1 | `69` | `F0 69` |
+| Keypad 2 | `72` | `F0 72` |
+| Keypad 3 | `7A` | `F0 7A` |
+| Keypad 4 | `6B` | `F0 6B` |
+| Keypad 5 | `73` | `F0 73` |
+| Keypad 6 | `74` | `F0 74` |
+| Keypad 7 | `6C` | `F0 6C` |
+| Keypad 8 | `75` | `F0 75` |
+| Keypad 9 | `7D` | `F0 7D` |
+| Keypad 0 | `70` | `F0 70` |
+| Keypad . | `71` | `F0 71` |
+| Non-US \ | `61` | `F0 61` |
+| Application | `E0 2F` | `E0 F0 2F` |
+| Left Control | `14` | `F0 14` |
+| Left Shift | `12` | `F0 12` |
+| Left Alt | `11` | `F0 11` |
+| Left GUI (Win) | `E0 1F` | `E0 F0 1F` |
+| Right Control | `E0 14` | `E0 F0 14` |
+| Right Shift | `59` | `F0 59` |
+| Right Alt | `E0 11` | `E0 F0 11` |
+| Right GUI (Win) | `E0 27` | `E0 F0 27` |
+| International 1 (JIS _) | `51` | `F0 51` |
+| International 2 (JIS Katakana/Hiragana) | `13` | `F0 13` |
+| International 3 (JIS ¥) | `6A` | `F0 6A` |
+| International 4 (JIS Henkan) | `64` | `F0 64` |
+| International 5 (JIS Muhenkan) | `67` | `F0 67` |
+| System Power | `E0 37` | `E0 F0 37` |
+| System Sleep | `E0 3F` | `E0 F0 3F` |
+| System Wake | `E0 5E` | `E0 F0 5E` |
+| Scan Next Track | `E0 4D` | `E0 F0 4D` |
+| Scan Previous Track | `E0 15` | `E0 F0 15` |
+| Stop | `E0 3B` | `E0 F0 3B` |
+| Play/Pause | `E0 34` | `E0 F0 34` |
+| Mute | `E0 23` | `E0 F0 23` |
+| Volume Increment | `E0 32` | `E0 F0 32` |
+| Volume Decrement | `E0 21` | `E0 F0 21` |
+| AL Browser (Home) | `E0 3A` | `E0 F0 3A` |
+| AL Mail | `E0 4C` | `E0 F0 4C` |
+| AL Calculator | `E0 21` | `E0 F0 21` |
+| AL Local Browser | `E0 40` | `E0 F0 40` |
+| AC Search | `E0 10` | `E0 F0 10` |
+| AC Home | `E0 3A` | `E0 F0 3A` |
+| AC Back | `E0 38` | `E0 F0 38` |
+| AC Forward | `E0 30` | `E0 F0 30` |
+| AC Stop | `E0 28` | `E0 F0 28` |
+| AC Refresh | `E0 20` | `E0 F0 20` |
+| AC Bookmarks | `E0 18` | `E0 F0 18` |
+</details>
 
 ### Exceptional Key Handling
 [Microsoft Keyboard Scan Code Specification](https://si.blaisepascal.fr/wp-content/uploads/2024/06/scancode.pdf)
