@@ -185,8 +185,8 @@ Just place decoder holder in `~/.local/share/libsigrokdecode/decoders` on Linux 
 `%ProgramData%\libsigrokdecode\decoders` on Windows.
 
 ### IBMPC AT/XT
-- https://github.com/tmk/decoder-ibmpc_atxt
-- https://github.com/tmk/decoder-ibmpc_kbd
+- https://github.com/tmk/decoder-ibmpc_atxt (AT/XT including mouse)
+- https://github.com/tmk/decoder-ibmpc_kbd (AT/XT with scan code decoder)
 
 ![](https://user-images.githubusercontent.com/424590/169610559-9e1c3042-5500-4f4f-b546-53718c959a38.png)
 
