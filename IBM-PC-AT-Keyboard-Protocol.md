@@ -622,7 +622,7 @@ https://web.archive.org/web/20090206085854/http://download.microsoft.com/downloa
 
 'Keyboard Scan Code Specification Appendix A' of Microsoft gives really details for Scan Code Set 1 and 2.
 
-https://babbage.cs.qc.cuny.edu/courses/cs345/Manuals/ms_scancode.pdf
+https://si.blaisepascal.fr/wp-content/uploads/2024/06/scancode.pdf
 
 https://web.archive.org/web/20201112031338/download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
 
@@ -643,6 +643,156 @@ https://www.seasip.info/VintagePC/ibm_1501105.html
 ![](https://www.seasip.info/VintagePC/Images/1501105_xlated.svg)
 </details>
 
+### Table of Code Set 1
+<details><summary>Open</summary>
+
+
+| Key Name | Make Code (Hex) | Break Code (Hex) |
+| :--- | :--- | :--- |
+| A | `1E` | `9E` |
+| B | `30` | `B0` |
+| C | `2E` | `AE` |
+| D | `20` | `A0` |
+| E | `12` | `92` |
+| F | `21` | `A1` |
+| G | `22` | `A2` |
+| H | `23` | `A3` |
+| I | `17` | `97` |
+| J | `24` | `A4` |
+| K | `25` | `A5` |
+| L | `26` | `A6` |
+| M | `32` | `B2` |
+| N | `31` | `B1` |
+| O | `18` | `98` |
+| P | `19` | `99` |
+| Q | `10` | `90` |
+| R | `13` | `93` |
+| S | `1F` | `9F` |
+| T | `14` | `94` |
+| U | `16` | `96` |
+| V | `2F` | `AF` |
+| W | `11` | `91` |
+| X | `2D` | `AD` |
+| Y | `15` | `95` |
+| Z | `2C` | `AC` |
+| 1 | `02` | `82` |
+| 2 | `03` | `83` |
+| 3 | `04` | `84` |
+| 4 | `05` | `85` |
+| 5 | `06` | `86` |
+| 6 | `07` | `87` |
+| 7 | `08` | `88` |
+| 8 | `09` | `89` |
+| 9 | `0A` | `8A` |
+| 0 | `0B` | `8B` |
+| Enter | `1C` | `9C` |
+| Escape | `01` | `81` |
+| Backspace | `0E` | `8E` |
+| Tab | `0F` | `8F` |
+| Spacebar | `39` | `B9` |
+| - | `0C` | `8C` |
+| = | `0D` | `8D` |
+| [ | `1A` | `9A` |
+| ] | `1B` | `9B` |
+| \ | `2B` | `AB` |
+| ; | `27` | `A7` |
+| ' | `28` | `A8` |
+| ` | `29` | `A9` |
+| , | `33` | `B3` |
+| . | `34` | `B4` |
+| / | `35` | `B5` |
+| CapsLock | `3A` | `BA` |
+| F1 | `3B` | `BB` |
+| F2 | `3C` | `BC` |
+| F3 | `3D` | `BD` |
+| F4 | `3E` | `BE` |
+| F5 | `3F` | `BF` |
+| F6 | `40` | `C0` |
+| F7 | `41` | `C1` |
+| F8 | `42` | `C2` |
+| F9 | `43` | `C3` |
+| F10 | `44` | `C4` |
+| F11 | `57` | `D7` |
+| F12 | `58` | `D8` |
+| F13 | `64` | `E4` |
+| F14 | `65` | `E5` |
+| F15 | `66` | `E6` |
+| F16 | `67` | `E7` |
+| F17 | `68` | `E8` |
+| F18 | `69` | `E9` |
+| F19 | `6A` | `EA` |
+| F20 | `6B` | `EB` |
+| F21 | `6C` | `EC` |
+| F22 | `6D` | `ED` |
+| F23 | `6E` | `EE` |
+| F24 | `76` | `F6` |
+| PrintScreen | `E0 2A E0 37` | `E0 B7 E0 AA` |
+| ScrollLock | `46` | `C6` |
+| Pause | `E1 1D 45 E1 9D C5` | None |
+| Insert | `E0 52` | `E0 D2` |
+| Home | `E0 47` | `E0 C7` |
+| PageUp | `E0 49` | `E0 C9` |
+| Delete | `E0 53` | `E0 D3` |
+| End | `E0 4F` | `E0 CF` |
+| PageDown | `E0 51` | `E0 D1` |
+| RightArrow | `E0 4D` | `E0 CD` |
+| LeftArrow | `E0 4B` | `E0 CB` |
+| DownArrow | `E0 50` | `E0 D0` |
+| UpArrow | `E0 48` | `E0 C8` |
+| NumLock | `45` | `C5` |
+| Keypad / | `E0 35` | `E0 B5` |
+| Keypad * | `37` | `B7` |
+| Keypad - | `4A` | `CA` |
+| Keypad + | `4E` | `CE` |
+| Keypad Enter | `E0 1C` | `E0 9C` |
+| Keypad 1 | `4F` | `CF` |
+| Keypad 2 | `50` | `D0` |
+| Keypad 3 | `51` | `D1` |
+| Keypad 4 | `4B` | `CB` |
+| Keypad 5 | `4C` | `CC` |
+| Keypad 6 | `4D` | `CD` |
+| Keypad 7 | `47` | `C7` |
+| Keypad 8 | `48` | `C8` |
+| Keypad 9 | `49` | `C9` |
+| Keypad 0 | `52` | `D2` |
+| Keypad . | `53` | `D3` |
+| Non-US \ | `56` | `D6` |
+| Application | `E0 5D` | `E0 DD` |
+| Left Control | `1D` | `9D` |
+| Left Shift | `2A` | `AA` |
+| Left Alt | `38` | `B8` |
+| Left GUI (Win) | `E0 5B` | `E0 DB` |
+| Right Control | `E0 1D` | `E0 9D` |
+| Right Shift | `36` | `B6` |
+| Right Alt | `E0 38` | `E0 B8` |
+| Right GUI (Win) | `E0 5C` | `E0 DC` |
+| International 1 (JIS _) | `73` | `F3` |
+| International 2 (JIS Katakana/Hiragana) | `70` | `F0` |
+| International 3 (JIS ¥) | `7D` | `FD` |
+| International 4 (JIS Henkan) | `79` | `F9` |
+| International 5 (JIS Muhenkan) | `7B` | `FB` |
+| System Power | `E0 5E` | `E0 DE` |
+| System Sleep | `E0 5F` | `E0 DF` |
+| System Wake | `E0 63` | `E0 E3` |
+| Scan Next Track | `E0 19` | `E0 99` |
+| Scan Previous Track | `E0 10` | `E0 90` |
+| Stop | `E0 24` | `E0 A4` |
+| Play/Pause | `E0 22` | `E0 A2` |
+| Mute | `E0 20` | `E0 A0` |
+| Volume Increment | `E0 30` | `E0 B0` |
+| Volume Decrement | `E0 2E` | `E0 AE` |
+| AL Browser (Home) | `E0 32` | `E0 B2` |
+| AL Mail | `E0 6C` | `E0 EC` |
+| AL Calculator | `E0 21` | `E0 A1` |
+| AL Local Browser | `E0 6B` | `E0 EB` |
+| AC Search | `E0 65` | `E0 E5` |
+| AC Home | `E0 32` | `E0 B2` |
+| AC Back | `E0 6A` | `E0 EA` |
+| AC Forward | `E0 69` | `E0 E9` |
+| AC Stop | `E0 68` | `E0 E8` |
+| AC Refresh | `E0 67` | `E0 E7` |
+| AC Bookmarks | `E0 66` | `E0 E6` |
+</details>
 
 ## Scan Code Set 2
 The break code consists of 2 bytes, the first of which is the break code prefix, hex F0; the
@@ -693,7 +843,7 @@ Scan Code Set 2:
 ```
 
 ### Exceptional Key Handling
-[Microsoft Keyboard Scan Code Specification](https://babbage.cs.qc.cuny.edu/courses/cs345/Manuals/ms_scancode.pdf)
+[Microsoft Keyboard Scan Code Specification](https://si.blaisepascal.fr/wp-content/uploads/2024/06/scancode.pdf)
 
 <details><summary>Open</summary>
 
