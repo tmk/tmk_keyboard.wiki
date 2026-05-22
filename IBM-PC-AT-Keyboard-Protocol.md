@@ -644,7 +644,6 @@ https://www.seasip.info/VintagePC/ibm_1501105.html
 </details>
 
 ### Table of Code Set 1
-From [Microsoft Scan Code Table](#translation-to-hid-usages-of-microsoft)
 
 <details><summary>Open</summary>
 | Key Name | Make Code (Hex) | Break Code (Hex) |
@@ -794,6 +793,9 @@ From [Microsoft Scan Code Table](#translation-to-hid-usages-of-microsoft)
 | AC Bookmarks | `E0 66` | `E0 E6` |
 </details>
 
+From [Microsoft Scan Code Table](#translation-to-hid-usages-of-microsoft)
+
+
 ## Scan Code Set 2
 The break code consists of 2 bytes, the first of which is the break code prefix, hex F0; the
 second byte is the same as the make scan code for that key.
@@ -842,7 +844,6 @@ Scan Code Set 2:
 51, 63, 68, 6A, 6D: Hidden keys in IBM model M [6]
 ```
 ### Table of Code Set 2
-From [Microsoft Scan Code Table](#translation-to-hid-usages-of-microsoft)
 
 <details><summary>Open</summary>
 
@@ -992,6 +993,9 @@ From [Microsoft Scan Code Table](#translation-to-hid-usages-of-microsoft)
 | AC Refresh | `E0 20` | `E0 F0 20` |
 | AC Bookmarks | `E0 18` | `E0 F0 18` |
 </details>
+
+From [Microsoft Scan Code Table](#translation-to-hid-usages-of-microsoft)
+
 
 ### Exceptional Key Handling
 [Microsoft Keyboard Scan Code Specification](https://si.blaisepascal.fr/wp-content/uploads/2024/06/scancode.pdf)
