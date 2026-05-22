@@ -1088,8 +1088,14 @@ https://en.wikipedia.org/wiki/System_request
 |ろ                      |51          |87  ろ(Intl1)           |RO              |
 |ひらがな                |13          |88  ひらがな(Intl2)     |KANA            |
 |￥                      |6A          |89  ￥(Intl3)           |JPY             |
-|変換                    |1F          |8A  変換(Intl4)         |HENK            |
-|無変換                  |17          |8B  無変換(Intl5)       |MHEN            |
+|変換                    |64          |8A  変換(Intl4)         |HENK            |
+|無変換                  |67          |8B  無変換(Intl5)       |MHEN            |
+|変換 (AX)               |1F          |E7  Right GUI         |RGUI            |
+|無変換   (AX)           |17          |E3  Left GUI       |LGUI            |
+|漢字 (AX)|	E0 11 |E6 Right Alt|	RALT|
+|カナ (AX)|	E0 14 |E4 Right Control|	RCTL|
+|ロ (AX)|	61 |64 Non-US \ Backslash|	NUBS|
+|￥ (AX)|	5D |31 \ Backslash |	BSLASH|
 
 
 ### Media keys
