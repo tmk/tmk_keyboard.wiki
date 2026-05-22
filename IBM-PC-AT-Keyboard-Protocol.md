@@ -1081,6 +1081,9 @@ https://en.wikipedia.org/wiki/System_request
 
 
 ### Japanese keys
+
+<details><summary>Open</summary>
+
 |Key                     |Scan Code   |HID                     |TMK             |
 |------------------------|------------|------------------------|-----------     |
 |半角/全角               |0E          |35  ` Grave             |GRAVE           |
@@ -1096,9 +1099,12 @@ https://en.wikipedia.org/wiki/System_request
 |カナ (AX)|	E0 14 |E4 Right Control|	RCTL|
 |ロ (AX)|	61 |64 Non-US \ Backslash|	NUBS|
 |￥ (AX)|	5D |31 \ Backslash |	BSLASH|
-
+</details>
 
 ### Media keys
+
+<details><summary>Open</summary>
+
 |Key                     |Scan Code   |HID                     |TMK             |                                      
 |------------------------|------------|------------------------|----------------|
 |Scan Next Track         |E0 4D       |0C 00B5                 |F16             |                                      
@@ -1122,6 +1128,7 @@ https://en.wikipedia.org/wiki/System_request
 |System Power            |E0 37       |01 81                   |F24             |
 |System Sleep            |E0 3F       |01 82                   |F23             |
 |System Wake             |E0 5E       |01 83                   |F22             |
+</details>
 
 - http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
 
