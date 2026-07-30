@@ -438,6 +438,55 @@ https://shrubbery.net/~heas/sun-feh-2_1/Systems/Sun4/INPUT_Type5c_Keyboard.html
 https://shrubbery.net/~heas/sun-feh-2_1/Systems/Sun4/INPUT_Type4_Keyboard.html
 
 
+
+
+Resources
+=========
+## SPARC Keyboard Specification
+https://archive.org/details/bitsavers_sunsparcSPationVer11999_166667/
+
+## Sun keyboard to USB Converter
+http://kentie.net/article/sunkbd/page2.htm
+
+## Type-3
+https://web.archive.org/web/20190815152626/blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
+
+## CTCSP SHORT TYPE KEYBOARD(Type-5)
+http://imgur.com/a/QIv6p
+
+## suniversal
+https://codeberg.org/xelalexv/suniversal
+
+## mouse converter
+http://www.rosenau-ka.de/ps2sun/
+
+## SUN Type5 keyboard USB converter
+with Japanese layout support
+http://shikasan.net/sunkey/sunkey_e.html
+
+## Compact1 keyboard
+Confirmed Comapct1 works with TMK converter.(2025-10)
+<details>
+
+### JP layout
+![](https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0106/user/d39dbdafe6be8c2afa586ed55f33af013f8b05298683a10af462f017ece31c0e/i-img1167x562-174883204552503t8wew7325.jpg)
+
+### US/UNIX layout
+![](https://i.imgur.com/OUmN28Q.png)
+https://sammlungen.uni-goettingen.de/objekt/record_kuniweb_1295083/
+
+### ISO layout
+![](https://i.imgur.com/pdHRVcY.jpeg)
+
+</details>
+
+## Type-6
+Type-6(non-USB) seems to be equivalent to Type-5 from perspective of converter.
+
+https://wiki.themk.org/index.php/Sun_Type_6
+
+
+
 USB HID usages for Sun
 ======================
 ```
@@ -501,47 +550,120 @@ https://superuser.com/questions/1939133/why-are-several-keys-no-longer-emit-any-
 https://github.com/illumos/illumos-gate/blob/12dabefaaaccfb35350ebc99220facfd6866d6be/usr/src/cmd/loadkeys/type_6/reset#L188
 
 
-Resources
-=========
-## SPARC Keyboard Specification
-https://archive.org/details/bitsavers_sunsparcSPationVer11999_166667/
-
-## Sun keyboard to USB Converter
-http://kentie.net/article/sunkbd/page2.htm
-
-## Type-3
-https://web.archive.org/web/20190815152626/blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-keyboard.html
-
-## CTCSP SHORT TYPE KEYBOARD(Type-5)
-http://imgur.com/a/QIv6p
-
-## suniversal
-https://codeberg.org/xelalexv/suniversal
-
-## mouse converter
-http://www.rosenau-ka.de/ps2sun/
-
-## SUN Type5 keyboard USB converter
-with Japanese layout support
-http://shikasan.net/sunkey/sunkey_e.html
-
-## Compact1 keyboard
-Confirmed Comapct1 works with TMK converter.(2025-10)
-<details>
-
-### JP layout
-![](https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0106/user/d39dbdafe6be8c2afa586ed55f33af013f8b05298683a10af462f017ece31c0e/i-img1167x562-174883204552503t8wew7325.jpg)
-
-### US/UNIX layout
-![](https://i.imgur.com/OUmN28Q.png)
-https://sammlungen.uni-goettingen.de/objekt/record_kuniweb_1295083/
-
-### ISO layout
-![](https://i.imgur.com/pdHRVcY.jpeg)
-
-</details>
-
-## Type-6
-Type-6(non-USB) seems to be equivalent to Type-5 from perspective of converter.
-
-https://wiki.themk.org/index.php/Sun_Type_6
+### USB Descriptor of Type-6
+```
+Bus 001 Device 006: ID 0430:0005 Sun Microsystems, Inc. Type 6 Keyboard
+Device Descriptor:
+  bLength                18
+  bDescriptorType         1
+  bcdUSB               1.00
+  bDeviceClass            0 (Defined at Interface level)
+  bDeviceSubClass         0 
+  bDeviceProtocol         0 
+  bMaxPacketSize0         8
+  idVendor           0x0430 Sun Microsystems, Inc.
+  idProduct          0x0005 Type 6 Keyboard
+  bcdDevice            1.01
+  iManufacturer           0 
+  iProduct                0 
+  iSerial                 0 
+  bNumConfigurations      1
+  Configuration Descriptor:
+    bLength                 9
+    bDescriptorType         2
+    wTotalLength           34
+    bNumInterfaces          1
+    bConfigurationValue     1
+    iConfiguration          0 
+    bmAttributes         0xa0
+      (Bus Powered)
+      Remote Wakeup
+    MaxPower              100mA
+    Interface Descriptor:
+      bLength                 9
+      bDescriptorType         4
+      bInterfaceNumber        0
+      bAlternateSetting       0
+      bNumEndpoints           1
+      bInterfaceClass         3 Human Interface Device
+      bInterfaceSubClass      1 Boot Interface Subclass
+      bInterfaceProtocol      1 Keyboard
+      iInterface              0 
+        HID Device Descriptor:
+          bLength                 9
+          bDescriptorType        33
+          bcdHID               1.00
+          bCountryCode            7 Finnish
+          bNumDescriptors         1
+          bDescriptorType        34 Report
+          wDescriptorLength      64
+          Report Descriptor: (length is 64)
+            Item(Global): Usage Page, data= [ 0x01 ] 1
+                            Generic Desktop Controls
+            Item(Local ): Usage, data= [ 0x06 ] 6
+                            Keyboard
+            Item(Main  ): Collection, data= [ 0x01 ] 1
+                            Application
+            Item(Global): Usage Page, data= [ 0x07 ] 7
+                            Keyboard
+            Item(Local ): Usage Minimum, data= [ 0xe0 ] 224
+                            Control Left
+            Item(Local ): Usage Maximum, data= [ 0xe7 ] 231
+                            GUI Right
+            Item(Global): Logical Minimum, data= [ 0x00 ] 0
+            Item(Global): Logical Maximum, data= [ 0x01 ] 1
+            Item(Global): Report Size, data= [ 0x01 ] 1
+            Item(Global): Report Count, data= [ 0x08 ] 8
+            Item(Main  ): Input, data= [ 0x02 ] 2
+                            Data Variable Absolute No_Wrap Linear
+                            Preferred_State No_Null_Position Non_Volatile Bitfield
+            Item(Global): Report Count, data= [ 0x01 ] 1
+            Item(Global): Report Size, data= [ 0x08 ] 8
+            Item(Main  ): Input, data= [ 0x01 ] 1
+                            Constant Array Absolute No_Wrap Linear
+                            Preferred_State No_Null_Position Non_Volatile Bitfield
+            Item(Global): Report Count, data= [ 0x05 ] 5
+            Item(Global): Report Size, data= [ 0x01 ] 1
+            Item(Global): Usage Page, data= [ 0x08 ] 8
+                            LEDs
+            Item(Local ): Usage Minimum, data= [ 0x01 ] 1
+                            NumLock
+            Item(Local ): Usage Maximum, data= [ 0x05 ] 5
+                            Kana
+            Item(Main  ): Output, data= [ 0x02 ] 2
+                            Data Variable Absolute No_Wrap Linear
+                            Preferred_State No_Null_Position Non_Volatile Bitfield
+            Item(Global): Report Count, data= [ 0x01 ] 1
+            Item(Global): Report Size, data= [ 0x03 ] 3
+            Item(Main  ): Output, data= [ 0x01 ] 1
+                            Constant Array Absolute No_Wrap Linear
+                            Preferred_State No_Null_Position Non_Volatile Bitfield
+            Item(Global): Report Count, data= [ 0x06 ] 6
+            Item(Global): Report Size, data= [ 0x08 ] 8
+            Item(Global): Logical Minimum, data= [ 0x00 ] 0
+            Item(Global): Logical Maximum, data= [ 0x8b 0x00 ] 139
+            Item(Global): Usage Page, data= [ 0x07 ] 7
+                            Keyboard
+            Item(Local ): Usage Minimum, data= [ 0x00 ] 0
+                            No Event
+            Item(Local ): Usage Maximum, data= [ 0x8b ] 139
+                            International 5 (PC98)
+            Item(Main  ): Input, data= [ 0x00 ] 0
+                            Data Array Absolute No_Wrap Linear
+                            Preferred_State No_Null_Position Non_Volatile Bitfield
+            Item(Main  ): End Collection, data=none
+      Endpoint Descriptor:
+        bLength                 7
+        bDescriptorType         5
+        bEndpointAddress     0x81  EP 1 IN
+        bmAttributes            3
+          Transfer Type            Interrupt
+          Synch Type               None
+          Usage Type               Data
+        wMaxPacketSize     0x0008  1x 8 bytes
+        bInterval              10
+Device Status:     0x0002
+  (Bus Powered)
+  Remote Wakeup Enabled
+```
+https://www.autohotkey.com/board/topic/74666-special-keys-on-sun-keyboard-ahkhid/
