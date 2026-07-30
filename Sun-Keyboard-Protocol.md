@@ -465,7 +465,7 @@ https://kentie.net/article/sunkbd/sun%20keys.txt
 
 |name           |sun code       |usb code       |usb name       |   
 |---------------|---------------|---------------|---------------|
-|Blank          |-              |-              |-              |
+|Blank          |0x0F           |?              |?              |
 |help           |0x76           |0x75           |help           |
 |stop           |0x01           |0x78           |stop           |
 |again          |0x03           |0x79           |again          |
