@@ -482,7 +482,17 @@ https://kentie.net/article/sunkbd/sun%20keys.txt
 |vol up         |0x04           |0x80           |volume up      |
 |power          |0x30           |0x66           |power          |
 
+#### Blank key
 Blank key located between Help and F1 on Sun USB keyboard is not confirmed. Let me know if you know HID usage the key uses.
+
+
+According to this post xev indicates that Blank key on Type-6 has any HID usage at least and is assigned to F13 in Xorg. And it says that both Props and Blank key are assigned to F13 but this doesn't mean the both keys have same HID usage necessarily. 
+
+https://groups.google.com/g/comp.unix.solaris/c/FzksUEOdO9I
+
+Type-7 matrix circuit membrane sheets are shared between UNIX layout and PC layout and Blank key has compeltely functional hardware-wise.
+
+https://superuser.com/questions/1939133/why-are-several-keys-no-longer-emit-any-scancodes-on-a-sun-type-7-keyboard-on-li
 
 
 #### Keyboard Return
