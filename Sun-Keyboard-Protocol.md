@@ -487,11 +487,11 @@ https://wiki.themk.org/index.php/Sun_Type_6
 
 
 
-USB HID usages for Sun
-======================
+USB HID usages for Sun Type-6/7
+===============================
 ```
 ,-------.  ,---,    ,-------.  ,---,
-|  Help |  |   |    |   75  |  | ??|
+|  Help |  |   |    |   75  |  |  ?|
 `-------'  `---'    `-------'  `---'
 ,-------.           ,-------.
 |Stp|Agn|           | 78| 79|
@@ -512,7 +512,7 @@ USB HID usages for Sun
 
 https://kentie.net/article/sunkbd/sun%20keys.txt
 
-|name           |sun code       |usb code       |usb name       |   
+|name           |sun code       |usb usage      |usb name       |   
 |---------------|---------------|---------------|---------------|
 |Blank          |0x0F           |?              |?              |
 |help           |0x76           |0x75           |help           |
