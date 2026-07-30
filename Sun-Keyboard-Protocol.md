@@ -514,7 +514,7 @@ https://kentie.net/article/sunkbd/sun%20keys.txt
 
 |name           |sun code       |usb usage      |usb name       |   
 |---------------|---------------|---------------|---------------|
-|Blank          |0x0F           |?              |?              |
+|blank          |0x0F           |?              |?              |
 |help           |0x76           |0x75           |help           |
 |stop           |0x01           |0x78           |stop           |
 |again          |0x03           |0x79           |again          |
@@ -544,10 +544,6 @@ Type-7 matrix circuit membrane sheets are shared between UNIX layout and PC layo
 https://superuser.com/questions/1939133/why-are-several-keys-no-longer-emit-any-scancodes-on-a-sun-type-7-keyboard-on-li
 
 
-#### Keyboard Return
-`0x9E` Keyboard Return is refered in this file. which key?
-
-https://github.com/illumos/illumos-gate/blob/12dabefaaaccfb35350ebc99220facfd6866d6be/usr/src/cmd/loadkeys/type_6/reset#L188
 
 
 ### USB Descriptor of Type-6
