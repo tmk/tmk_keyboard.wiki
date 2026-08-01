@@ -539,7 +539,7 @@ According to this post xev indicates that Blank key on Type-6 has any HID usage 
 
 https://groups.google.com/g/comp.unix.solaris/c/FzksUEOdO9I
 
-Type-7 matrix circuit membrane sheets are shared between UNIX layout and PC layout and Blank key has compeltely functional hardware-wise.
+Type-7 matrix circuit membrane sheets are shared between UNIX layout and PC layout and Blank key is compeltely functional hardware-wise.
 
 https://superuser.com/questions/1939133/why-are-several-keys-no-longer-emit-any-scancodes-on-a-sun-type-7-keyboard-on-li
 
