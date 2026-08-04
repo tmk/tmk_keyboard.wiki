@@ -79,3 +79,17 @@ https://sigrok.org/wiki/PulseView
 
 ### sigrok fx2lafw
 http://sigrok.org/wiki/Fx2lafw
+
+
+# SUMP
+- https://firmware.buspirate.com/binmode-reference/protocol-sump
+
+## Metadata
+https://firmware.buspirate.com/binmode-reference/protocol-sump#metadata-format
+
+## libsigrok
+https://github.com/sigrokproject/libsigrok/tree/master/src/hardware/openbench-logic-sniffer
+
+# fx2lafw
+## libsigrok
+https://github.com/sigrokproject/libsigrok/tree/master/src/hardware/fx2lafw
