@@ -90,6 +90,11 @@ https://firmware.buspirate.com/binmode-reference/protocol-sump#metadata-format
 ## libsigrok
 https://github.com/sigrokproject/libsigrok/tree/master/src/hardware/openbench-logic-sniffer
 
+## implementations
+- https://github.com/pschatzmann/logic-analyzer
+- https://github.com/gillham/logic_analyzer
+
+
 # fx2lafw
 ## libsigrok
 https://github.com/sigrokproject/libsigrok/tree/master/src/hardware/fx2lafw
