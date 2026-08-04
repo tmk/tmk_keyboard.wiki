@@ -93,3 +93,17 @@ https://github.com/sigrokproject/libsigrok/tree/master/src/hardware/openbench-lo
 # fx2lafw
 ## libsigrok
 https://github.com/sigrokproject/libsigrok/tree/master/src/hardware/fx2lafw
+
+
+# Busprirate FALA
+Follow Along Logic Analyzer
+
+https://docs.buspirate.com/docs/binmode-reference/protocol-faladata/#protocol
+
+
+# Saleae Capture Modes
+- Timer Mode
+- Looping Mode
+- Trigger Mode
+
+https://www.saleae.com/support/logic-software/capturing-data/capture-modes
