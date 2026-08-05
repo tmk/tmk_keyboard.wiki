@@ -491,7 +491,7 @@ USB HID usages for Sun Type-6/7
 ===============================
 ```
 ,-------.  ,---,    ,-------.  ,---,
-|  Help |  |   |    |   75  |  |  ?|
+|  Help |  |   |    |   75  |  | 76|
 `-------'  `---'    `-------'  `---'
 ,-------.           ,-------.
 |Stp|Agn|           | 78| 79|
@@ -514,7 +514,7 @@ https://kentie.net/article/sunkbd/sun%20keys.txt
 
 |name           |sun code       |usb usage      |usb name       |   
 |---------------|---------------|---------------|---------------|
-|blank          |0x0F           |?              |?              |
+|blank          |0x0F           |0x76           |menu           |
 |help           |0x76           |0x75           |help           |
 |stop           |0x01           |0x78           |stop           |
 |again          |0x03           |0x79           |again          |
@@ -532,21 +532,138 @@ https://kentie.net/article/sunkbd/sun%20keys.txt
 |power          |0x30           |0x66           |power          |
 
 #### Blank key
-Blank key located between Help and F1 on UNIX layout USB keyboard is not confirmed. Let me know if you happen to know HID usage the key uses.
+Blank key located between Help and F1 on UNIX layout USB keyboard sends usage 0x76. Note that it is identical to Props key for some reason unfortunately. This was confirmed on US UNIX layout Type-7 keyboard(N860-8708-T010/21).
 
-
-According to this post xev indicates that Blank key on Type-6 has any HID usage at least and is assigned to F13 in Xorg. And it says that both Props and Blank key are assigned to F13 but this doesn't mean the both keys have same HID usage necessarily. 
-
+According to this post it seems to be same on Type-6.
 https://groups.google.com/g/comp.unix.solaris/c/FzksUEOdO9I
 
-Type-7 matrix circuit membrane sheets are shared between UNIX layout and PC layout and Blank key is compeltely functional hardware-wise.
+Type-7 matrix circuit membrane sheets are shared between UNIX layout and PC layout and Blank key is independently functional hardware-wise.
 
 https://superuser.com/questions/1939133/why-are-several-keys-no-longer-emit-any-scancodes-on-a-sun-type-7-keyboard-on-li
 
 
 
 
-### USB Descriptor of Type-6
+### USB Descriptor
+#### Type-7
+```
+
+Bus 003 Device 024: ID 0430:00a2 Fujitsu Component Limited Type 7 Keyboard
+Device Descriptor:
+  bLength                18
+  bDescriptorType         1
+  bcdUSB               2.00
+  bDeviceClass            0 [unknown]
+  bDeviceSubClass         0 [unknown]
+  bDeviceProtocol         0 
+  bMaxPacketSize0         8
+  idVendor           0x0430 Fujitsu Component Limited
+  idProduct          0x00a2 Type 7 Keyboard
+  bcdDevice            1.05
+  iManufacturer           0 
+  iProduct                1 Sun USB Keyboard
+  iSerial                 0 
+  bNumConfigurations      1
+  Configuration Descriptor:
+    bLength                 9
+    bDescriptorType         2
+    wTotalLength       0x0022
+    bNumInterfaces          1
+    bConfigurationValue     1
+    iConfiguration          0 
+    bmAttributes         0xa0
+      (Bus Powered)
+      Remote Wakeup
+    MaxPower              100mA
+    Interface Descriptor:
+      bLength                 9
+      bDescriptorType         4
+      bInterfaceNumber        0
+      bAlternateSetting       0
+      bNumEndpoints           1
+      bInterfaceClass         3 Human Interface Device
+      bInterfaceSubClass      1 Boot Interface Subclass
+      bInterfaceProtocol      1 Keyboard
+      iInterface              0 
+        HID Device Descriptor:
+          bLength                 9
+          bDescriptorType        33
+          bcdHID               1.10
+          bCountryCode           33 US
+          bNumDescriptors         1
+          bDescriptorType        34 Report
+          wDescriptorLength      64
+          Report Descriptor: (length is 64)
+            Item(Global): Usage Page, data= [ 0x01 ] 1
+                            Generic Desktop Controls
+            Item(Local ): Usage, data= [ 0x06 ] 6
+                            Keyboard
+            Item(Main  ): Collection, data= [ 0x01 ] 1
+                            Application
+            Item(Global): Usage Page, data= [ 0x07 ] 7
+                            Keyboard
+            Item(Local ): Usage Minimum, data= [ 0xe0 ] 224
+                            Control Left
+            Item(Local ): Usage Maximum, data= [ 0xe7 ] 231
+                            GUI Right
+            Item(Global): Logical Minimum, data= [ 0x00 ] 0
+            Item(Global): Logical Maximum, data= [ 0x01 ] 1
+            Item(Global): Report Size, data= [ 0x01 ] 1
+            Item(Global): Report Count, data= [ 0x08 ] 8
+            Item(Main  ): Input, data= [ 0x02 ] 2
+                            Data Variable Absolute No_Wrap Linear
+                            Preferred_State No_Null_Position Non_Volatile Bitfield
+            Item(Global): Report Count, data= [ 0x01 ] 1
+            Item(Global): Report Size, data= [ 0x08 ] 8
+            Item(Main  ): Input, data= [ 0x01 ] 1
+                            Constant Array Absolute No_Wrap Linear
+                            Preferred_State No_Null_Position Non_Volatile Bitfield
+            Item(Global): Report Count, data= [ 0x05 ] 5
+            Item(Global): Report Size, data= [ 0x01 ] 1
+            Item(Global): Usage Page, data= [ 0x08 ] 8
+                            LEDs
+            Item(Local ): Usage Minimum, data= [ 0x01 ] 1
+                            NumLock
+            Item(Local ): Usage Maximum, data= [ 0x05 ] 5
+                            Kana
+            Item(Main  ): Output, data= [ 0x02 ] 2
+                            Data Variable Absolute No_Wrap Linear
+                            Preferred_State No_Null_Position Non_Volatile Bitfield
+            Item(Global): Report Count, data= [ 0x01 ] 1
+            Item(Global): Report Size, data= [ 0x03 ] 3
+            Item(Main  ): Output, data= [ 0x01 ] 1
+                            Constant Array Absolute No_Wrap Linear
+                            Preferred_State No_Null_Position Non_Volatile Bitfield
+            Item(Global): Report Count, data= [ 0x06 ] 6
+            Item(Global): Report Size, data= [ 0x08 ] 8
+            Item(Global): Logical Minimum, data= [ 0x00 ] 0
+            Item(Global): Logical Maximum, data= [ 0x8b 0x00 ] 139
+            Item(Global): Usage Page, data= [ 0x07 ] 7
+                            Keyboard
+            Item(Local ): Usage Minimum, data= [ 0x00 ] 0
+                            No Event
+            Item(Local ): Usage Maximum, data= [ 0x8b ] 139
+                            International 5 (PC98)
+            Item(Main  ): Input, data= [ 0x00 ] 0
+                            Data Array Absolute No_Wrap Linear
+                            Preferred_State No_Null_Position Non_Volatile Bitfield
+            Item(Main  ): End Collection, data=none
+      Endpoint Descriptor:
+        bLength                 7
+        bDescriptorType         5
+        bEndpointAddress     0x81  EP 1 IN
+        bmAttributes            3
+          Transfer Type            Interrupt
+          Synch Type               None
+          Usage Type               Data
+        wMaxPacketSize     0x0008  1x 8 bytes
+        bInterval              10
+Device Status:     0x0002
+  (Bus Powered)
+  Remote Wakeup Enabled
+```
+
+#### Type-6
 ```
 Bus 001 Device 006: ID 0430:0005 Sun Microsystems, Inc. Type 6 Keyboard
 Device Descriptor:
