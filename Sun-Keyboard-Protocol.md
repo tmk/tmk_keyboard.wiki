@@ -489,6 +489,8 @@ https://wiki.themk.org/index.php/Sun_Type_6
 
 USB HID usages for Sun Type-6/7
 ===============================
+Sun USB Type-6/7 keyboard is supported with [TMK USB-USB converter](https://geekhack.org/index.php?topic=69169.0).
+
 ```
 ,-------.  ,---,    ,-------.  ,---,
 |  Help |  |   |    |   75  |  | 76|
