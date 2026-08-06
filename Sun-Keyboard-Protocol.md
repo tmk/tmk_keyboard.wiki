@@ -512,8 +512,6 @@ Sun USB Type-6/7 keyboard is supported with [TMK USB-USB converter](https://geek
 `---------------'   `---------------'
 ```
 
-https://kentie.net/article/sunkbd/sun%20keys.txt
-
 |name           |sun code       |usb usage      |usb name       |   
 |---------------|---------------|---------------|---------------|
 |blank          |0x0F           |0x76           |menu           |
@@ -532,6 +530,10 @@ https://kentie.net/article/sunkbd/sun%20keys.txt
 |vol down       |0x02           |0x81           |volume down    |
 |vol up         |0x04           |0x80           |volume up      |
 |power          |0x30           |0x66           |power          |
+
+- https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Usage-Table
+- https://kentie.net/article/sunkbd/sun%20keys.txt
+
 
 #### Blank key
 Blank key located between Help and F1 on UNIX layout USB keyboard sends usage 0x76. Note that it is identical to Props key for some reason unfortunately. This was confirmed on US UNIX layout Type-7 keyboard(N860-8708-T010/21).
