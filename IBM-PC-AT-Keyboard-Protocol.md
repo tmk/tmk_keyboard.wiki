@@ -2827,6 +2827,9 @@ http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
 
 - https://deskthority.net/wiki/images/d/d7/G80-1220.pdf
 
+Dolch PAC64 G80-1813 has same pinouts?
+- https://deskthority.net/wiki/Cherry_G80-1813
+
 
 ## Host side schematics
 ![](https://i.imgur.com/hX4YUTN.png)
