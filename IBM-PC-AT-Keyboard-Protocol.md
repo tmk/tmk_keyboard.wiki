@@ -2822,6 +2822,12 @@ http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
 - http://www.kbdbabel.org/conn/kbd_connector_ibm3179_318x_319x.png (DIN 5P Socket)
 - http://www.kbdbabel.org/conn/kbd_connector_ibmterm.png (RJ45 Socket)
 
+### G80-1220 - 4P4C
+<img width="575" height="241" alt="image" src="https://github.com/user-attachments/assets/8d0a93dc-72f1-4781-8f4f-115be1121995" />
+
+- https://deskthority.net/wiki/images/d/d7/G80-1220.pdf
+
+
 ## Host side schematics
 ![](https://i.imgur.com/hX4YUTN.png)
 p.111 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
