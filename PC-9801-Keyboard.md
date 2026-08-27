@@ -356,6 +356,8 @@ https://support.nec-lavie.jp/support/product/data/spec/acb/95070008-2.html
 
 
 # PC98-NX USB keyboard
+PC98-USB Converter does not support PC98 keyboards. You can use [USB-USB converter](https://geekhack.org/index.php?topic=69169.0), instead.
+
 ```
 ,---.,---. ,-------------------.,-------------------.,-------------------.                                             
 |Stp||Cpy| | f1| f2| f3| f4| f5|| f6| f7| f8| f9|f10||vf1|vf2|vf3|vf4|vf5|                                             
