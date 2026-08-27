@@ -323,9 +323,12 @@ Many of PC98 keyboards seem to have NKRO ability. PC-9801V, Dboard sono1 and
 
 The keyboard has slide switch on right side to select between three modes. Two of them for NICOLA(Thumb-shift) and the last one is JIS.
 
-In NICOLA modes the two space bars in the center are hard-coded for Thumb-shift Japanese input and it is impossilbe to remap them. The right sapce bar acts just as sapce and it can be remapped. Unless you use this keyboard for Japanese input these modes won't be useful for you.
+In NICOLA modes the two space bars in the center are hard-coded for Thumb-shift Japanese input and it is impossilbe to remap them. The right sapce bar acts just as sapce and it can be remapped. You can use Thumb-shift function by selecting 'Kana' as input mode in Japanese IME settings on your computer, instead of 'Romaji'.
 
 In JIS mode all of the three space bars act just as space. They are logically identical key, you can remap them but all of them act in same way. 
+
+All LEDs on this board are controlled internally and cannot be changed from host.
+
 
 ## PC9801-116
 Key legend difference with PC-9801-106:
