@@ -123,12 +123,11 @@ To flash firmware you can use one of following methods:
 ## Flash on Web
 
 
-You can flash AVR microcontroller direclty in web browser at [Keymap Editor](#tmk-keymap-editor) or [here](https://www.tmk-kbd.com/AVRFlashOnWeb/).
+You can flash your device with AVR microcontroller directly in web browser at [Keymap Editor](#tmk-keymap-editor) or [here](https://www.tmk-kbd.com/AVRFlashOnWeb/).
 
-0. Turn your microcontroller into flash/programming mode by pressing button on converter/controller device
-1. Select firmware Hex file 
-2. Click 'Flash on Web' button
-3. Select your device in dialog
+1. Turn into flash/programming mode by pressing button on your device.
+2. Click 'Flash on Web' button. This brings up device list dialog. 
+3. Select your device in the dialog. It is listed like '**ATm32U4DFU**' or '**ATmega32U2 DFU**'.
 
 This freature is supported on Chromium-based browsers like **Google Chrome**, **Brave** or **Microsoft Edge**, not on **Firefox** and **Safari** unfortunately.
 
