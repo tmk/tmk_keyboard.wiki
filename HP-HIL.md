@@ -31,10 +31,15 @@ keyed and correspond to black receptacles.
 
 ![](https://i.imgur.com/lL8td6A.png)
 
-https://en.wikipedia.org/wiki/Shielded_data_link_connector
+- https://www.hp-series300.net/docs/HP-HIL_connectors.pdf
+
 
 ## SDL Plug
-https://www.te.com/global-en/product-1-1761184-1.html
+
+- Type-A plug: TE 1-1761184-1 / 4 SDL FLAT PLUG ASSY
+https://www.te.com/en/product-1-1761184-1.html
+- Type-E plug: TE 5-1761184-1 / 4 SDL FLAT PLUG ASSY
+https://www.te.com/en/product-5-1761184-1.html
 
 
 
