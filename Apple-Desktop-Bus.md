@@ -1039,7 +1039,9 @@ After that
     
 - After a device is replied on one of the addresses
     - Start polling only on the address
-    
+
+iMate VCD data: https://github.com/tmk/tmk_keyboard/issues/732
+
 ## Set LED
 - Read current key status- Talk Addr2:Reg2
 - Write LED status(and key status as read) - Listen Addr2:Reg2 
