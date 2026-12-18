@@ -180,6 +180,8 @@ You can use this command like below:
 
     $ avrdude -patmega32u2 -cflip1 -Uflash:w:example.hex
 
+As of 2026-12 `flip1` support seems to be broken in ubuntu 26.04 package at least. You can still download avrdude from [official release](https://github.com/avrdudes/avrdude/releases).
+
 
 ## QMK Toolbox
 This probably works for TMK also. https://github.com/qmk/qmk_toolbox
