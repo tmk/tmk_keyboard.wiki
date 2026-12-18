@@ -168,7 +168,7 @@ dfu-programmer <controller> launch
 - `<your_firmware.hex>` part should be file path to firmware hex file. You can copy file path by draging the firmware file from Finder or Explorer into terminal window like [this](https://lifehacker.com/5382503/quickly-copy-file-paths-to-your-command-prompt-via-drag-and-drop).
 
 ### Permission
-On Linux and Mac OSX you will need proper permission to control your device and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#cant-program-on-linux-and-mac) command for this purpose probably. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
+On Linux and Mac OSX you will need proper permission to operate your device and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#cant-program-on-linux-and-mac) command for this purpose. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
 
 
 ## avrdude
