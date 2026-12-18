@@ -157,11 +157,13 @@ For Windows see [this](https://github.com/tmk/tmk_keyboard/wiki/dfu-programmer-f
 ```
 dfu-programmer <controller> erase --force
 dfu-programmer <controller> flash <your_firmware.hex>
-dfu-programmer <controller> reset
+dfu-programmer <controller> launch
 ```
-- Remove `--force` if you use older **0.6.x** version.
+- Remove `--force` and use `reset` instead of `launch` if you use older **0.6.x** version.
 
-- `<controller>` part will be **atmega32u4**(for HHKB/FC660C/FC980C Alt Controllers and USB-USB Conveter) or **atmega32u2**(for other Converters and Alps64). 
+- Third command is optional. Just replug to start up your device with new firmware.
+
+- `<controller>` part will be **atmega32u4**(for HHKB/FC660C/FC980C Alt Controllers and USB-USB Converter) or **atmega32u2**(for other Converters and Alps64). 
 
 - `<your_firmware.hex>` part should be file path to firmware hex file. You can copy file path by draging the firmware file from Finder or Explorer into terminal window like [this](https://lifehacker.com/5382503/quickly-copy-file-paths-to-your-command-prompt-via-drag-and-drop).
 
