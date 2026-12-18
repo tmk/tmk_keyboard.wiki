@@ -159,7 +159,7 @@ dfu-programmer <controller> erase --force
 dfu-programmer <controller> flash <your_firmware.hex>
 dfu-programmer <controller> launch
 ```
-- Remove `--force` and use `reset` instead of `launch` if you use older **0.6.x** version.
+- Remove `--force` and use `reset` instead of `launch` if you use older versions like **0.6.x**.
 
 - Third command is optional. Just replug to start up your device with new firmware.
 
