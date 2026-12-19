@@ -79,6 +79,10 @@ You can download from: https://www.microchip.com/developmenttools/ProductDetails
 Check [this](https://github.com/tmk/tmk_keyboard/wiki/FLIP) for usage.
 
 
+## QMK Toolbox
+This should work with TMK also. https://github.com/qmk/qmk_toolbox
+
+You can download from: https://github.com/qmk/qmk_toolbox/releases
 
 
 
