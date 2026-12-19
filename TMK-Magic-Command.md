@@ -28,6 +28,18 @@ Following commands can be also executed with `Magic` + key. In console mode `Mag
     Paus:   jump to bootloader
 
 
+#### Magic keybind
+To change magic keybind you have to change it in `config.h` and build firmware. You can't change in Keymap Editor.
+```
+#define IS_COMMAND() ( \
+    keyboard_report->mods == (MOD_BIT(KC_LSHIFT) | MOD_BIT(KC_RSHIFT)) || \
+    keyboard_report->mods == (MOD_BIT(KC_LALT) | MOD_BIT(KC_RALT)) \
+)
+```
+
+
+
+
 Boot Magic Configuration - Virtual DIP Switch
 ---------------------------------------------
 Boot Magic are executed during boot up time. Press Magic key below then plug in keyboard cable.
