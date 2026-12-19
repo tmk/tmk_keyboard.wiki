@@ -1,15 +1,19 @@
-Windows have WinUSB driver files in system folder from the begining. You don't need to download from somewhere.
 
+
+
+
+== Flash mode
+First, you need to start Flash mode to install driver for your device. To start Flash mode push button on your device.
+
+= Zadig
+You can use https://zadig.akeo.ie/[Zadig] to install WinUSB driver instead of Manual install. Refer to its https://github.com/pbatard/libwdi/wiki/Zadig[documents].
+
+
+= Manual Install
 To install WinUSB driver for your device follow steps below.
 
-== Flash(Programming) mode
-First, You need to start Flash mode and find your device in Device Manager.
-
-To start Flash mode push button on your device.
-
-
 == Open Device Manager
-Right click on Widnows start button and select 'Device Manager' from popup menu. Or press `Windows+R` and type `devmgmt.msc`.
+Right click on Windows start button and select 'Device Manager' from popup menu. Or press `Windows+R` and type `devmgmt.msc`.
 
 
 == Find Device
@@ -25,6 +29,8 @@ image::https://i.imgur.com/8ZczrmH.png[After install 2]
 
 
 == Driver Install
+Windows have WinUSB driver files in system folder from the beginning. You don't need to download it.
+
 image::https://i.imgur.com/s5CrwhCl.png[1]
 image::https://i.imgur.com/sQ7IBSbl.png[2]
 image::https://i.imgur.com/6k3Dhd5l.png?1[3]
@@ -40,4 +46,3 @@ image::https://i.imgur.com/Uj9Bd3Fl.png[8]
 On Windows 7 you may have a problem.
 https://community.silabs.com/s/article/manually-install-winusb-driver-on-windows-7?language=en_US
 
-You can install and run https://zadig.akeo.ie/[Zadig] to install WinUSB driver instead of process above.
