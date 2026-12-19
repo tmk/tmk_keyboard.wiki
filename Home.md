@@ -169,6 +169,7 @@ toggle Keyboard report print
 - `Magic + X`
 toggle Matrix state print
 
+See [this](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#magic-command) to change Magic keybind.
 
 
 # Troubleshooting
