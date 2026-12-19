@@ -11,7 +11,7 @@ In short,
 
 ## Can't program on Linux and Mac
 ## sudo
-You will need proper permission to operate a device. For Linux users see udev rules below.
+You will need proper permission to operate a device on Mac and Linux.
 Easy way is to use `sudo` command, if you are not familiar with this command check its manual with `man sudo` or this page on line.
 
 https://man7.org/linux/man-pages/man8/sudo.8.html
