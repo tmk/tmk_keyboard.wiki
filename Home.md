@@ -33,15 +33,9 @@ You can flash firmware direclty in web browser using [Flash on Web](#flash-on-we
 
 
 # Flash firmware
+If you are using TMK keymap editor you can use **Flash on Web**. This would be effortless in most cases. If you are familiar with command line interface **dfu-programmer** is recommended.
 
-If you are using TMK keymap editor you can use **Flash on Web**. This would be effortless in most cases.
-
-If you are familiar with command line interface **dfu-programmer** is recommended. Newer version of **avrdude** can be used also.
-
-If you prefer graphical inteface you can try **QMK Toolbox** or **Atmel FLIP**.
-
-To flash firmware you can use one of following methods:
-
+You can use one of following methods:
 - Flash on Web
 - dfu-programmer
 - [avrdude](https://github.com/tmk/tmk_keyboard/wiki/FAQ#avrdude)
@@ -70,17 +64,13 @@ Install **dfu-programmer** with package manager like Brew, Mac Port, pacman, apt
 dfu-programmer <controller> erase --force
 dfu-programmer <controller> flash <your_firmware.hex>
 ```
-2. Replug to start new firmware.
+2. Re-plug to startup with new firmware.
 
 - `<controller>` part will be **atmega32u4**(for HHKB/FC660C/FC980C Alt Controllers and USB-USB Converter) or **atmega32u2**(for other Converters and Alps64). 
 
 - `<your_firmware.hex>` part should be file path to firmware hex file.
 
-### Driver
-For Windows see [this](https://github.com/tmk/tmk_keyboard/wiki/dfu-programmer-for-Windows).
-
-### Permission
-On Linux and Mac OSX you will need proper permission to operate your device and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#sudo) command for this purpose. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
+For Windows see [this](https://github.com/tmk/tmk_keyboard/wiki/dfu-programmer-for-Windows). On Linux and Mac OSX you will need proper permission to operate your device and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#sudo) command for this purpose. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
 
 
 
