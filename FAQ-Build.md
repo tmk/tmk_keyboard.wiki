@@ -109,6 +109,22 @@ You can buy a really unique VID:PID here. I don't think you need this for person
 
 
 
+## Magic Command
+To change magic keybind you have to change it in `config.h` and build firmware. You can't change in Keymap Editor.
+```
+#define IS_COMMAND() ( \
+    keyboard_report->mods == (MOD_BIT(KC_LSHIFT) | MOD_BIT(KC_RSHIFT)) || \
+    keyboard_report->mods == (MOD_BIT(KC_LALT) | MOD_BIT(KC_RALT)) \
+)
+```
+
+
+
+
+
+
+
+
 ## WINAVR is obsolete
 It is no longer recommended and may cause some problem.
 See [Issue #99](https://github.com/tmk/tmk_keyboard/issues/99).
