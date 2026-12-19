@@ -86,10 +86,9 @@ Check the following:
 - Make sure *hid_listen* finds your device. See [above](#hid_listen-cant-recognize-device).
 - Enable debug by pressing **Magic**+d. See [Magic Commands](https://github.com/tmk/tmk_keyboard#magic-commands).
 - Set `debug_enable=true`, usually in `matrix_init()` in **matrix.c** in your project directory.
-- Try using the 'print' function instead of debug print. See [common/print.h](../../blob/master/tmk_core/common/print.h).
-- Disconnect other devices with console function. See [Issue #97](https://github.com/tmk/tmk_keyboard/issues/97).
-- Note that debug/print output **will not** appear in *hid_listen* during matrix_init(), or at any time prior to Boot Magic initialization.
-- make sure you have connected the pins **either** according to instructions **or** changed pin/port number **and** interrupts in config.h (see [here](https://github.com/tmk/tmk_keyboard/wiki/Using-different-pins)).
+- Disconnect other TMK devices with console function. See [Issue #97](https://github.com/tmk/tmk_keyboard/issues/97).
+- Note that debug/print output **will not** appear in *hid_listen* during startup.
+
 
 ## Linux or UNIX like system requires Super User privilege
 Just use 'sudo' to execute *hid_listen* with privilege.
@@ -105,8 +104,7 @@ File: /etc/udev/rules.d/52-tmk-keyboard.rules(in case of Ubuntu)
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="feed", MODE:="0666"
 ```
 
-## Console output lost
-Blocking main loop long may prevent console from printing message.
+Also see [this](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules).
 
 
 
