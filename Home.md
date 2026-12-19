@@ -51,7 +51,7 @@ You can flash your device with AVR microcontroller directly in web browser at [K
 
 This freature is supported on Chromium-based browsers like **Google Chrome**, **Brave** or **Microsoft Edge** but not on **Firefox** and **Safari** unfortunately.
 
-On Linux you need to setup [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules). On Windows you need to install **WinUSB** driver referring to [this instruction](https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver), or you can just use [Zadig](https://zadig.akeo.ie/) instead.
+On Linux you need to setup [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules). On Windows you need to install **WinUSB** driver referring to [this instruction](https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver).
 
 
 
