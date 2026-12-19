@@ -176,3 +176,8 @@ To change magic keybind you have to change it in `config.h` and build firmware. 
     keyboard_report->mods == (MOD_BIT(KC_LALT) | MOD_BIT(KC_RALT)) \
 )
 ```
+
+# Troubleshooting
+[[Troubleshooting]]
+
+First use the latest version of prebuilt firmware with default configuration to test. Prebuilt firmware can be found in Keymap Editor or located at `binary` directory in github repo.
