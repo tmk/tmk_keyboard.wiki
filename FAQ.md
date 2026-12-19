@@ -4,6 +4,7 @@
 
 Note that you'll need to read **both**.
 
+
 # Build
 - [[FAQ/Build]]
 
@@ -12,7 +13,8 @@ Note that you'll need to read **both**.
 - [[FAQ/Keymap]]
 - [[FAQ/Keymap-Editor]]
 
-# Debug Console
+
+# Debug
 ## hid_listen
 https://github.com/tmk/hid_listen
 
