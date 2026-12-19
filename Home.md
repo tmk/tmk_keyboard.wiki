@@ -126,7 +126,7 @@ Check [this](https://github.com/tmk/tmk_keyboard/wiki/FLIP) for usage.
 
 
 # Build
-(Build firmware)[https://github.com/tmk/tmk_keyboard/wiki/Build]
+[Build firmware](https://github.com/tmk/tmk_keyboard/wiki/Build)
 
 
 # Debug
