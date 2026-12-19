@@ -23,7 +23,7 @@ In short when your controller is ATMega32u4,
     $ sudo dfu-programmer atmega32u4 launch
 
 
-
+For Linux check [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) also.
 
 ## Linux udev rules
 On Linux you need proper privilege to access USB interface of device and you can manage the needed permission with udev.
