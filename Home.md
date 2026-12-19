@@ -151,31 +151,25 @@ $ xattr -c hid_listen.mac64
 
 
 ## Magic commands for debug
-`Magic` keybind is `LShift + RShift` on many keyboards and `Power` key on ADB converter by default.
+`Magic` keybind is `LShift + RShift` or `LAlt + RAlt` on many keyboards and `Power` key on ADB converter by default.
 But `Magic` keybind can be vary on each project, check `config.h` in project directory.
 
 - `Magic + H`
-Help
+print Help
 
 - `Magic + V`
-Version and build options
+print Version and build options
 
 - `Magic + D`
-General debug print
+toggle Debug print
 
 - `Magic + K`
-Keyboard report
+toggle Keyboard report print
 
 - `Magic + X`
-Matrix state
+toggle Matrix state print
 
-To change magic keybind you have to change it in `config.h` and build firmware. You can't change in Keymap Editor.
-```
-#define IS_COMMAND() ( \
-    keyboard_report->mods == (MOD_BIT(KC_LSHIFT) | MOD_BIT(KC_RSHIFT)) || \
-    keyboard_report->mods == (MOD_BIT(KC_LALT) | MOD_BIT(KC_RALT)) \
-)
-```
+
 
 # Troubleshooting
 [[Troubleshooting]]
