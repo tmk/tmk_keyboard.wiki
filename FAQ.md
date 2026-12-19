@@ -4,9 +4,6 @@
 
 Note that you'll need to read **both**.
 
-# Can TMK do ***?
-TMK may be not itself enough for your need but C/C++ can do anything you want :D
-
 # Build
 - [[FAQ/Build]]
 
