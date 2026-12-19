@@ -130,8 +130,7 @@ How to [Build firmware](https://github.com/tmk/tmk_keyboard/wiki/Build)
 
 
 # Debug
-## Debug Console
-Refer to [[FAQ#debug-console]] also.
+Refer to [[FAQ#debug]] also.
 
 ## hid_listen
 Use [hid_listen](https://github.com/tmk/hid_listen) command line tool to see debug outputs. Run `hid_listen` from command line interface such as [Terminal.app](https://en.wikipedia.org/wiki/Terminal_(macOS)) or [Command Prompt](https://en.wikipedia.org/wiki/Cmd.exe).
