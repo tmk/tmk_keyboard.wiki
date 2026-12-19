@@ -26,7 +26,7 @@ The first command removes existing firmware on controller you have to erase it b
 
 The second one programs new firmware actually, `your_firmware.hex` is filename or filepath of your firmware.
 
-The third one restarts your device and starts new firmware. This command is optionaly, you just can re-plung instead.
+The third one restarts your device and starts new firmware. This command is optionally, you just can re-plug instead.
 
 ----
 dfu-programmer.exe atmega32u2 erase --force
@@ -34,7 +34,7 @@ dfu-programmer.exe atmega32u2 flash your_firmware.hex
 dfu-programmer.exe atmega32u2 launch
 ----
 
-In this example `atmega32u2` part may be `atmega32u4` or other depending on your device.
+In this example `atmega32u2` part may be `atmega32u4` depending on your device.
 
 
 
