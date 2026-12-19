@@ -30,11 +30,12 @@ once the device is pluged in then *hid_listen* finds it you will get this messag
     Waiting for new device:.........................
     Listening:
 
-Check if you can't get this 'Listening:' message:
-- build with `CONSOLE_ENABLE=yes` in **Makefile**.
+If you can't get this 'Listening:' message check below.
 
-You may need privilege to access the device on OS like Linux.
-- try `sudo hid_listen`
+- Firmware should be built with `CONSOLE_ENABLE=yes` option in **Makefile**. TMK prebuilt firmwares are built with the option by default.
+
+- You will need privilege to access the device. Use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#sudo) on Mac and Linux like: 
+`sudo hid_listen`
 
 
 
