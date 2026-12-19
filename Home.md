@@ -44,9 +44,9 @@ To flash firmware you can use one of following methods:
 
 - Flash on Web
 - dfu-programmer
-- avrdude
-- QMK Toolbox
-- Atmel FLIP
+- [avrdude](https://github.com/tmk/tmk_keyboard/wiki/FAQ#avrdude)
+- [QMK Toolbox(GUI)](https://github.com/tmk/tmk_keyboard/wiki/FAQ#qmk-toolbox)
+- [Atmel FLIP(GUI)](https://github.com/tmk/tmk_keyboard/wiki/FAQ#atmel-flip)
 
 ## Flash on Web
 You can flash your device with AVR microcontroller directly in web browser at [Keymap Editor](#tmk-keymap-editor) or [here](https://www.tmk-kbd.com/AVRFlashOnWeb/).
@@ -85,10 +85,7 @@ On Linux and Mac OSX you will need proper permission to operate your device and 
 
 
 
-## QMK Toolbox
-This probably works for TMK also. https://github.com/qmk/qmk_toolbox
 
-You can download from: https://github.com/qmk/qmk_toolbox/releases
 
 
 
