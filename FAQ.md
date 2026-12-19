@@ -13,8 +13,10 @@ Note that you'll need to read **both**.
 - [[FAQ/Keymap-Editor]]
 
 # Debug Console
-## Get hid_listen
-Download it from [PJRC page](https://www.pjrc.com/teensy/hid_listen.html).
+## hid_listen
+https://github.com/tmk/hid_listen
+
+Original hid_listen information and source code can be located at [PJRC page](https://www.pjrc.com/teensy/hid_listen.html).
 
 ## hid_listen can't recognize device
 When debug console of your device is not ready you will see like this:
