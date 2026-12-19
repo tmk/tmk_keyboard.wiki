@@ -29,82 +29,10 @@ Keymap editor is available for TMK products. You can edit keymap and download fi
 You can flash firmware direclty in web browser using [Flash on Web](#flash-on-web) feature.
 
 
-# Build firmware
-Use `git clone` to get codes in this repo. 'Download ZIP' link [**won't work**](https://github.com/tmk/tmk_keyboard/issues/742) because you need to `git submodule` to get libraries.
-
-    $ git clone https://github.com/tmk/tmk_keyboard.git
-    $ cd tmk_keyboard
-    $ git submodule init
-    $ git submodule update
-
-Move to project directory.
-
-    $ {keyboard, converter}/<project_name>
-
-Build with proper makefile such as `Makefile.unimap`.
-
-    $ make clean -f Makefile.unimap
-    $ make all   -f Makefile.unimap
-
-You will see firmware HEX file in current directory, for example `<project_name>_unimap.hex`.
-
-## Build with custom keymap
-To build with your custom keymap file you need to add `KEYMAP=<keymap_name>` to the commands.
-`<keymap_name>` is `hasu` if your kemap file is `unimap_hasu.c`, for example.
-
-    $ make clean -f Makefile.unimap KEYMAP=<keymap_name>
-    $ make all   -f Makefile.unimap KEYMAP=<keymap_name> 
-
-
-## Build environment
-### AVR GCC
-Cofirmed that AVR GCC 5.4.0(ubuntu) and 7.3.0(Microchip/Atmel) works.
-
-Use [toolchain provided by Microchip/Atmel](https://www.microchip.com/en-us/tools-resources/develop/microchip-studio/gcc-compilers) if you have problem with newer versions of GCC.
-
-- With GCC 8 and newer ibmpc_usb converter has firmware size issue. [#741](https://github.com/tmk/tmk_keyboard/issues/741)
-
-GCC Release Notes: https://gcc.gnu.org/releases.html
-
-
-### Build on Windows
-Don't use WinAVR with TMK anymore unless you know what you are doing and can help yourself. Instead use one of methods below.
-
-- [[Build on VirtualBox]] (recommended)
-- [[Build on Ubuntu On Windows10]]
-- [Atmel AVR toolchain + Cygwin/MinGW](https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md#1-install-tools)
-
-
-### Build on Mac
-You can setup tools for AVR with [Homebrew](http://brew.sh/) by following commands. And refer to [build doc](https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md#build-firmware).
-
-
-```
-brew tap osx-cross/avr
-brew install avr-gcc
-brew install dfu-programmer
-```
-
-[MacPorts](https://www.macports.org/), [CrossPack](https://obdev.at/products/crosspack/index.html) or [[Build on VirtualBox]] may be option if you want.
-
-
-### Build on Linux
-If you are on Ubuntu or similar distribution you will need to install following packages.
-
-    git unzip build-essential make
-
-for AVR microcntroller:
-
-    gcc-avr avr-libc binutils-avr dfu-programmer
-
-for ARM Cortex-M:
-
-    binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib dfu-util
 
 
 
 # Flash firmware
-
 
 If you are using TMK keymap editor you can use **Flash on Web**. This would be effortless in most cases.
 
@@ -197,7 +125,8 @@ You can download from: https://www.microchip.com/developmenttools/ProductDetails
 Check [this](https://github.com/tmk/tmk_keyboard/wiki/FLIP) for usage.
 
 
-
+# Build
+(Build firmware)[https://github.com/tmk/tmk_keyboard/wiki/Build]
 
 
 # Debug
