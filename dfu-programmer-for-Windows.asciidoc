@@ -10,7 +10,7 @@ https://github.com/dfu-programmer/dfu-programmer/releases
 == Driver Install
 You will have to install *WinUSB Driver* for your device before using the tool.
 
-Follow https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver[these instructions].
+Follow https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver[these instructions] or you can just use https://zadig.akeo.ie/[Zadig] instead.
 
 
 
