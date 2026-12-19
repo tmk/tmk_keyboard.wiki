@@ -133,7 +133,7 @@ How to [Build firmware](https://github.com/tmk/tmk_keyboard/wiki/Build)
 ## Debug Console
 Refer to [[FAQ#debug-console]] also.
 
-### hid_listen
+## hid_listen
 Use [hid_listen](https://github.com/tmk/hid_listen) command line tool to see debug outputs. Run `hid_listen` from command line interface such as [Terminal.app](https://en.wikipedia.org/wiki/Terminal_(macOS)) or [Command Prompt](https://en.wikipedia.org/wiki/Cmd.exe).
 
 Download:
@@ -147,9 +147,6 @@ For Mac users, you will need run commands below in Terminal once after download 
 $ chmod +x hid_listen.mac64
 $ xattr -c hid_listen.mac64
 ```
-
-Note: You can't use QMK Toolbox for serious debug. It misses debug outputs for some reason as of 2021-09.
-**Use hid_listen directly from cmd.exe, PowerShell or Terminal.**
 
 
 
