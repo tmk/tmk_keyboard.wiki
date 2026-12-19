@@ -152,44 +152,6 @@ Note: You can't use QMK Toolbox for serious debug. It misses debug outputs for s
 **Use hid_listen directly from cmd.exe, PowerShell or Terminal.**
 
 
-### xprintf()
-You can use `xprintf()` to show values on debug console. You will need to include `print.h`.
-
-```
-#include "print.h"
-
-xprintf("key: %02X\n", key);
-```
-
-Refer to this for format of `xprintf()` on AVR.
-
-```
-%[flag][width][size]type
-
-flag
-  A '0' means filled with '0' when output is shorter than width.
-  ' ' is used in default. This is effective only numeral type.
-
-width
-  Minimum width in decimal number. This is effective only numeral type.
-  Default width is zero.
-
-size
-  A 'l' means the argument is long(32bit). Default is short(16bit).
-  This is effective only numeral type.
-
-type
-  'c' : Character, argument is the value
-  's' : String placed on the RAM, argument is the pointer
-  'S' : String placed on the ROM, argument is the pointer
-  'd' : Signed decimal, argument is the value
-  'u' : Unsigned decimal, argument is the value
-  'X' : Hexdecimal, argument is the value
-  'b' : Binary, argument is the value
-  '%' : '%'
-```
-
-https://github.com/tmk/tmk_keyboard/blob/1a02ebcc612e9a9c0d87e02295c7258de3a70ccc/tmk_core/common/avr/xprintf.h#L64-L83
 
 
 ## Magic commands for debug
