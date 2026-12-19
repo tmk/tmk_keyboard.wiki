@@ -49,28 +49,15 @@ To flash firmware you can use one of following methods:
 - Atmel FLIP
 
 ## Flash on Web
-
-
 You can flash your device with AVR microcontroller directly in web browser at [Keymap Editor](#tmk-keymap-editor) or [here](https://www.tmk-kbd.com/AVRFlashOnWeb/).
 
 1. Turn into flash/programming mode by pressing button on your device.
 2. Click 'Flash on Web' button. This brings up device list dialog. 
 3. Select your device in the dialog. It is listed like '**ATm32U4DFU**' or '**ATmega32U2 DFU**'.
 
-This freature is supported on Chromium-based browsers like **Google Chrome**, **Brave** or **Microsoft Edge**, not on **Firefox** and **Safari** unfortunately.
+This freature is supported on Chromium-based browsers like **Google Chrome**, **Brave** or **Microsoft Edge** but not on **Firefox** and **Safari** unfortunately.
 
-Note that this support only AVR with Atmel proprietary bootloader. This is not for Arduino Leonardo and Pro Micro.
-All TMK products should be supported.
-
-### prerequisites
-On Linux you need to install [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) file to get permission.
-
-On Windows you need to install WinUSB driver refering to [this instruction](https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver), or you can just use [Zadig](https://zadig.akeo.ie/) instead.
-
-Tested on Chrome on ubuntu, Chrome and Edge on Windows 11.
-
-### more info
-https://github.com/tmk/AVRFlashOnWeb
+On Linux you need to setup [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules). On Windows you need to install WinUSB driver refering to [this instruction](https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver), or you can just use [Zadig](https://zadig.akeo.ie/) instead.
 
 
 
