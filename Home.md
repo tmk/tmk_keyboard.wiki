@@ -57,45 +57,32 @@ You can flash your device with AVR microcontroller directly in web browser at [K
 
 This freature is supported on Chromium-based browsers like **Google Chrome**, **Brave** or **Microsoft Edge** but not on **Firefox** and **Safari** unfortunately.
 
-On Linux you need to setup [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules). On Windows you need to install WinUSB driver refering to [this instruction](https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver), or you can just use [Zadig](https://zadig.akeo.ie/) instead.
+On Linux you need to setup [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules). On Windows you need to install WinUSB driver referring to [this instruction](https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver), or you can just use [Zadig](https://zadig.akeo.ie/) instead.
 
 
 
 ## dfu-programmer
 Install **dfu-programmer** with package manager like Brew, Mac Port, pacman, apt or anything. Or you can just download prebuilt binary file from [here](https://github.com/dfu-programmer/dfu-programmer/releases).
 
-For Windows see [this](https://github.com/tmk/tmk_keyboard/wiki/dfu-programmer-for-Windows) also.
-
-0. Boot your device into **Flash(Programming) mode** before flashing. Usually you can start the mode by **pressing button** on the device.
-
-1. To flash firmware run three commands in terminal(cmd.exe for Windows/Terminal.app for Mac).
+0. Boot your device into **Flash(Programming) mode** by **pressing button** on your device.
+1. Execute commands below in terminal.
 ```
 dfu-programmer <controller> erase --force
 dfu-programmer <controller> flash <your_firmware.hex>
-dfu-programmer <controller> launch
 ```
-- Remove `--force` and use `reset` instead of `launch` if you use older versions like **0.6.x**.
-
-- Third command is optional. Just replug to start up your device with new firmware.
+2. Replug to start new firmware.
 
 - `<controller>` part will be **atmega32u4**(for HHKB/FC660C/FC980C Alt Controllers and USB-USB Converter) or **atmega32u2**(for other Converters and Alps64). 
 
-- `<your_firmware.hex>` part should be file path to firmware hex file. You can copy file path by draging the firmware file from Finder or Explorer into terminal window like [this](https://lifehacker.com/5382503/quickly-copy-file-paths-to-your-command-prompt-via-drag-and-drop).
+- `<your_firmware.hex>` part should be file path to firmware hex file.
+
+### Driver
+For Windows see [this](https://github.com/tmk/tmk_keyboard/wiki/dfu-programmer-for-Windows).
 
 ### Permission
 On Linux and Mac OSX you will need proper permission to operate your device and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#sudo) command for this purpose. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
 
 
-## avrdude
-Newer versoins supports AVR DFU protocol.
-
-https://manpages.debian.org/testing/avrdude/avrdude.1.en.html
-
-You can use this command like below:
-
-    $ avrdude -patmega32u2 -cflip1 -Uflash:w:example.hex
-
-As of 2026-12 `flip1` support seems to be broken in ubuntu 26.04 package at least. You can still download avrdude from [official release](https://github.com/avrdudes/avrdude/releases).
 
 
 ## QMK Toolbox
@@ -104,12 +91,7 @@ This probably works for TMK also. https://github.com/qmk/qmk_toolbox
 You can download from: https://github.com/qmk/qmk_toolbox/releases
 
 
-## Atmel FLIP
-This is official tool realeased by chip manufacturer and available for Linux and Windows.
 
-You can download from: https://www.microchip.com/developmenttools/ProductDetails/FLIP
-
-Check [this](https://github.com/tmk/tmk_keyboard/wiki/FLIP) for usage.
 
 
 # Build
