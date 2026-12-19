@@ -16,7 +16,8 @@ Note that you'll need to read **both**.
 
 # Debug
 ## hid_listen
-https://github.com/tmk/hid_listen
+- https://github.com/tmk/hid_listen
+- https://github.com/tmk/tmk_keyboard/wiki#hid_listen
 
 Original hid_listen information and source code can be located at [PJRC page](https://www.pjrc.com/teensy/hid_listen.html).
 
