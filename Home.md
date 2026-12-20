@@ -51,7 +51,7 @@ You can flash your device with AVR microcontroller directly in web browser at [K
 
 This freature is supported on Chromium-based browsers like **Google Chrome**, **Brave** or **Microsoft Edge** but not on **Firefox** and **Safari** unfortunately.
 
-On Linux you need to setup [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules). On Windows you need to install **WinUSB** driver referring to [this instruction](https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver).
+On **Linux** you need to setup [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules). On **Windows** you need to install **WinUSB** driver referring to [this instruction](https://github.com/tmk/tmk_keyboard/wiki/WinUSB-Driver).
 
 
 
@@ -70,7 +70,7 @@ dfu-programmer <controller> flash <your_firmware.hex>
 
 - `<your_firmware.hex>` part should be file path to firmware hex file.
 
-For Windows see [this](https://github.com/tmk/tmk_keyboard/wiki/dfu-programmer-for-Windows). On Linux and Mac OSX you will need proper permission to operate your device and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#sudo) command for this purpose. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
+For **Windows** see [this](https://github.com/tmk/tmk_keyboard/wiki/dfu-programmer-for-Windows). On **Linux** and **Mac** you will need proper permission to operate your device and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#sudo) command for this purpose. On **Linux** you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
 
 
 
