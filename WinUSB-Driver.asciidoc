@@ -1,12 +1,11 @@
 
-
-
-
 == Flash mode
-First, you need to start Flash mode to install driver for your device. To start Flash mode push button on your device.
+First, you need to start **Flash mode** to install driver for your device. To start Flash mode **push button** on your device.
+
+Your device should be labeled as **'ATmega32U2 DFU'** or **'ATmega32U4 DFU'** in Zadig and Device Manager now.
 
 = Zadig
-You can use https://zadig.akeo.ie/[Zadig] to install WinUSB driver instead of Manual install. Refer to its https://github.com/pbatard/libwdi/wiki/Zadig[documents].
+You can use https://zadig.akeo.ie/[Zadig] to install **WinUSB** driver instead of Manual install. Refer to its https://github.com/pbatard/libwdi/wiki/Zadig[documents].
 
 
 = Manual Install
