@@ -37,8 +37,8 @@ If you are using TMK keymap editor you can use **Flash on Web**. This would be e
 
 You can use one of following methods:
 - Flash on Web
-- dfu-programmer
-- [avrdude](https://github.com/tmk/tmk_keyboard/wiki/FAQ#avrdude)
+- dfu-programmer(CLI)
+- [avrdude](https://github.com/tmk/tmk_keyboard/wiki/FAQ#avrdude)(CLI)
 - [QMK Toolbox(GUI)](https://github.com/tmk/tmk_keyboard/wiki/FAQ#qmk-toolbox)
 - [Atmel FLIP(GUI)](https://github.com/tmk/tmk_keyboard/wiki/FAQ#atmel-flip)
 
