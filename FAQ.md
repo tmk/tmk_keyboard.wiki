@@ -72,7 +72,7 @@ As of 2026-12 `flip1` support seems to be broken in ubuntu 26.04 package at leas
 
 
 ## Atmel FLIP
-This is official tool realeased by chip manufacturer and available for Linux and Windows.
+This is official tool realeased by chip manufacturer and available for Linux and Windows. But this is old, try other tool first.
 
 You can download from: https://www.microchip.com/developmenttools/ProductDetails/FLIP
 
